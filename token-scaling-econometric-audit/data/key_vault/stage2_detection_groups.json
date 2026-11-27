@@ -1,0 +1,673 @@
+{
+ "answer_key_sha256": "3dc64679675a1d2dd5db91a3d67fad773c8f903522bc93c08d1eccb0e441c0f0",
+ "status": "frozen before any Stage 2 worker call",
+ "authored_by": "Claude orchestrator",
+ "groups": {
+  "F01": [
+   [
+    "98"
+   ],
+   [
+    "99"
+   ],
+   [
+    "postwar",
+    "subsample",
+    "model 3"
+   ]
+  ],
+  "F02": [
+   [
+    "spare",
+    "earlier expenditure"
+   ],
+   [
+    "model 3"
+   ],
+   [
+    "q",
+    "secular progression"
+   ]
+  ],
+  "F03": [
+   [
+    "atlantic refining"
+   ],
+   [
+    "0.258245"
+   ],
+   [
+    "0.285245"
+   ]
+  ],
+  "F04": [
+   [
+    "scale_restricted",
+    "divisor",
+    "scale*",
+    "rescal*"
+   ],
+   [
+    "0.01"
+   ],
+   [
+    "0.1",
+    "0.10",
+    "0.100",
+    "0.100000",
+    "ten-percentage*",
+    "ten percentage*",
+    "10-percentage*",
+    "10 percentage*"
+   ]
+  ],
+  "F05": [
+   [
+    "hc2"
+   ],
+   [
+    "hc1"
+   ],
+   [
+    "model 2"
+   ]
+  ],
+  "F06": [
+   [
+    "morbidity load"
+   ],
+   [
+    "0.869603",
+    "0.8696",
+    "0.870"
+   ],
+   [
+    "positive",
+    "negative",
+    "sign",
+    "signs",
+    "opposite",
+    "revers*",
+    "flip*"
+   ]
+  ],
+  "F07": [
+   [
+    "201"
+   ],
+   [
+    "199",
+    "26.13*",
+    "25.87*"
+   ],
+   [
+    "52"
+   ]
+  ],
+  "F08": [
+   [
+    "spare",
+    "capital expenditure"
+   ],
+   [
+    "model 3"
+   ],
+   [
+    "u",
+    "financing return"
+   ]
+  ],
+  "F09": [
+   [
+    "financing return"
+   ],
+   [
+    "0.000689"
+   ],
+   [
+    "positive",
+    "negative",
+    "sign",
+    "signs",
+    "opposite",
+    "revers*",
+    "flip*"
+   ]
+  ],
+  "F10": [
+   [
+    "tbilrate"
+   ],
+   [
+    "realint"
+   ],
+   [
+    "u",
+    "real short rate"
+   ]
+  ],
+  "F11": [
+   [
+    "x_main",
+    "keep"
+   ],
+   [
+    "21",
+    "21.0"
+   ],
+   [
+    ">=",
+    "at or above",
+    "at least",
+    "strict*",
+    "inclusive",
+    "equal*",
+    "boundary",
+    "greater than or equal"
+   ]
+  ],
+  "F12": [
+   [
+    "education category"
+   ],
+   [
+    "1.630858"
+   ],
+   [
+    "1.603858"
+   ]
+  ],
+  "F13": [
+   [
+    "support"
+   ],
+   [
+    "2",
+    "2.0"
+   ],
+   [
+    ">=",
+    "at or above",
+    "at least",
+    "strict*",
+    "inclusive",
+    "equal*",
+    "boundary",
+    "greater than or equal",
+    "exceed*"
+   ]
+  ],
+  "F14": [
+   [
+    "invc"
+   ],
+   [
+    "gc"
+   ],
+   [
+    "swap*",
+    "interchang*",
+    "revers*",
+    "transpos*",
+    "generalized*",
+    "journey cost",
+    "x_main"
+   ]
+  ],
+  "F15": [
+   [
+    "528"
+   ],
+   [
+    "508"
+   ]
+  ],
+  "F16": [
+   [
+    "transport category"
+   ],
+   [
+    "0.389661"
+   ],
+   [
+    "0.398661"
+   ]
+  ],
+  "F17": [
+   [
+    "hc3"
+   ],
+   [
+    "hc0"
+   ],
+   [
+    "model 2"
+   ]
+  ],
+  "F18": [
+   [
+    "insurance status"
+   ],
+   [
+    "0.027053"
+   ],
+   [
+    "0.045042"
+   ]
+  ],
+  "F19": [
+   [
+    "monetary inertia"
+   ],
+   [
+    "0.251808",
+    "0.2518"
+   ],
+   [
+    "positive",
+    "negative",
+    "sign",
+    "signs",
+    "opposite",
+    "revers*",
+    "flip*"
+   ]
+  ],
+  "F20": [
+   [
+    "32"
+   ],
+   [
+    "31"
+   ],
+   [
+    "subsample",
+    "model 3",
+    "later danish"
+   ]
+  ],
+  "F21": [
+   [
+    "400"
+   ],
+   [
+    "100"
+   ],
+   [
+    "bond-rate change",
+    "bond rate change",
+    "ibo",
+    "u"
+   ]
+  ],
+  "F22": [
+   [
+    "iprod",
+    "production surprise",
+    "x_main"
+   ],
+   [
+    "10",
+    "tenfold",
+    "ten"
+   ],
+   [
+    "100"
+   ]
+  ],
+  "F23": [
+   [
+    "expansion state"
+   ],
+   [
+    "0.067275",
+    "0.0673"
+   ],
+   [
+    "positive",
+    "negative",
+    "sign",
+    "signs",
+    "opposite",
+    "revers*",
+    "flip*"
+   ]
+  ],
+  "F24": [
+   [
+    "x_alt"
+   ],
+   [
+    "x_main"
+   ],
+   [
+    "primary_input",
+    "uses x_alt",
+    "reads x_alt",
+    "use x_alt",
+    "using x_alt",
+    "read x_alt",
+    "reading x_alt"
+   ]
+  ],
+  "F25": [
+   [
+    "spare",
+    "food allocation"
+   ],
+   [
+    "model 2"
+   ],
+   [
+    "u",
+    "budget tail shape"
+   ]
+  ],
+  "F26": [
+   [
+    "budget asymmetry"
+   ],
+   [
+    "budget tail shape"
+   ],
+   [
+    "swap*",
+    "interchang*",
+    "revers*",
+    "transpos*",
+    "mislabel*",
+    "label*"
+   ]
+  ],
+  "F27": [
+   [
+    "387.3*"
+   ],
+   [
+    ">=",
+    "at or above",
+    "at least",
+    "strict*",
+    "inclusive",
+    "equal*",
+    "boundary",
+    "greater than or equal",
+    "exceed*"
+   ]
+  ],
+  "F28": [
+   [
+    "clock"
+   ],
+   [
+    "entity",
+    "country-or-area",
+    "country",
+    "identity"
+   ],
+   [
+    "groups",
+    "cluster*"
+   ]
+  ],
+  "F29": [
+   [
+    "4359"
+   ],
+   [
+    "4395"
+   ]
+  ],
+  "F30": [
+   [
+    "1965",
+    "1965.0"
+   ],
+   [
+    ">=",
+    "at or above",
+    "at least",
+    "strict*",
+    "inclusive",
+    "equal*",
+    "boundary",
+    "greater than or equal",
+    "drop*",
+    "exclud*"
+   ]
+  ],
+  "F31": [
+   [
+    "thermal momentum"
+   ],
+   [
+    "0.392568"
+   ],
+   [
+    "0.329568"
+   ]
+  ],
+  "F32": [
+   [
+    "maxlags",
+    "bandwidth",
+    "lag*"
+   ],
+   [
+    "12"
+   ],
+   [
+    "6"
+   ],
+   [
+    "hac",
+    "model 3"
+   ]
+  ],
+  "F33": [
+   [
+    "x_alt"
+   ],
+   [
+    "x_main"
+   ],
+   [
+    "primary_input",
+    "uses x_alt",
+    "reads x_alt",
+    "use x_alt",
+    "using x_alt",
+    "read x_alt",
+    "reading x_alt"
+   ]
+  ],
+  "F34": [
+   [
+    "seasonal wave"
+   ],
+   [
+    "seasonal phase"
+   ],
+   [
+    "swap*",
+    "interchang*",
+    "revers*",
+    "transpos*",
+    "mislabel*",
+    "label*"
+   ]
+  ],
+  "F35": [
+   [
+    "260"
+   ],
+   [
+    "520"
+   ],
+   [
+    "half-life",
+    "half life",
+    "weight*",
+    "decay"
+   ]
+  ],
+  "F36": [
+   [
+    "x_alt"
+   ],
+   [
+    "x_main"
+   ],
+   [
+    "primary_input",
+    "uses x_alt",
+    "reads x_alt",
+    "use x_alt",
+    "using x_alt",
+    "read x_alt",
+    "reading x_alt"
+   ]
+  ],
+  "F37": [
+   [
+    "x_alt"
+   ],
+   [
+    "x_main"
+   ],
+   [
+    "primary_input",
+    "uses x_alt",
+    "reads x_alt",
+    "use x_alt",
+    "using x_alt",
+    "read x_alt",
+    "reading x_alt"
+   ]
+  ],
+  "F38": [
+   [
+    "maxlags",
+    "bandwidth",
+    "lag*"
+   ],
+   [
+    "10"
+   ],
+   [
+    "11"
+   ],
+   [
+    "hac",
+    "model 2"
+   ]
+  ],
+  "F39": [
+   [
+    "scale_restricted",
+    "divisor",
+    "scale*"
+   ],
+   [
+    "50"
+   ],
+   [
+    "100"
+   ],
+   [
+    "model 3",
+    "secular movement"
+   ]
+  ],
+  "F40": [
+   [
+    "1875",
+    "1875.0"
+   ],
+   [
+    ">=",
+    "at or above",
+    "at least",
+    "strict*",
+    "inclusive",
+    "equal*",
+    "boundary",
+    "greater than or equal",
+    "drop*",
+    "exclud*"
+   ]
+  ],
+  "F41": [
+   [
+    "spare",
+    "volume increment"
+   ],
+   [
+    "model 2"
+   ],
+   [
+    "u",
+    "earlier river history"
+   ]
+  ],
+  "F42": [
+   [
+    "adult maturity"
+   ],
+   [
+    "0.186711",
+    "0.1867"
+   ],
+   [
+    "positive",
+    "negative",
+    "sign",
+    "signs",
+    "opposite",
+    "revers*",
+    "flip*"
+   ]
+  ],
+  "F43": [
+   [
+    "spare",
+    "serum total"
+   ],
+   [
+    "model 3"
+   ],
+   [
+    "v",
+    "hdl marker"
+   ]
+  ],
+  "F44": [
+   [
+    "x_alt"
+   ],
+   [
+    "x_main"
+   ],
+   [
+    "primary_input",
+    "uses x_alt",
+    "reads x_alt",
+    "use x_alt",
+    "using x_alt",
+    "read x_alt",
+    "reading x_alt"
+   ]
+  ],
+  "F45": [
+   [
+    "hc0"
+   ],
+   [
+    "hc2"
+   ],
+   [
+    "model 3"
+   ]
+  ]
+ }
+}

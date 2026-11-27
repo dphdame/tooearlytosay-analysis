@@ -1,0 +1,134 @@
+{
+ "label": "Diagnostic for the Gate 2 scoring ruling; outside data/results.json. literal_all_terms = flat conjunction of detection_terms.",
+ "literal_all_terms": {
+  "mean_B_minus_mean_A": {
+   "estimate_pp": 11.11111111111111,
+   "se": 2.820236029310832,
+   "ci95": [
+    5.062306418661545,
+    17.159915803560676
+   ],
+   "t": 3.9397805700065045,
+   "df": 14,
+   "p": 0.0014812084095114089,
+   "d_z": 1.017246969023117,
+   "sign_flip_p": 0.00048828125,
+   "tost_10_p": 0.6502336158733075,
+   "tost_15_p": 0.09477596654834568,
+   "holm_p": 0.004443625228534227,
+   "outcome": "Superior",
+   "superior_side": "mean_B",
+   "equivalent_at_10pp": false
+  },
+  "mean_C_minus_mean_B": {
+   "estimate_pp": -13.055555555555555,
+   "se": 4.1040264996342515,
+   "ci95": [
+    -21.857816958829403,
+    -4.253294152281708
+   ],
+   "t": -3.1811577134599545,
+   "df": 14,
+   "p": 0.006665681835420478,
+   "d_z": -0.8213713897259779,
+   "sign_flip_p": 0.0078125,
+   "tost_10_p": 0.7655639048082854,
+   "tost_15_p": 0.3214769199491408,
+   "holm_p": 0.013331363670840956,
+   "outcome": "Superior",
+   "superior_side": "mean_B",
+   "equivalent_at_10pp": false
+  },
+  "D_cross_minus_mean_C": {
+   "estimate_pp": -5.000000000000001,
+   "se": 2.2712838128974897,
+   "ci95": [
+    -9.871419286383738,
+    -0.12858071361626422
+   ],
+   "t": -2.201398157116029,
+   "df": 14,
+   "p": 0.04498224496602949,
+   "d_z": -0.5683985600588052,
+   "sign_flip_p": 0.078125,
+   "tost_10_p": 0.022491122483014773,
+   "tost_15_p": 0.0003007840868973172,
+   "holm_p": 0.04498224496602949,
+   "outcome": "Superior",
+   "superior_side": "mean_C",
+   "equivalent_at_10pp": true
+  }
+ },
+ "primary_allocated": {
+  "mean_B_minus_mean_A": {
+   "estimate_pp": 0.20833333333333334,
+   "se": 0.20833333333333334,
+   "ci95": [
+    -0.23849722664935988,
+    0.6551638933160265
+   ],
+   "t": 1.0,
+   "df": 14,
+   "p": 0.33428194339465733,
+   "d_z": 0.2581988897471611,
+   "sign_flip_p": 1.0,
+   "tost_10_p": 4.126837315897909e-17,
+   "tost_15_p": 1.3106065999982524e-19,
+   "holm_p": 0.49295369540879985,
+   "outcome": "Equivalent",
+   "superior_side": null,
+   "equivalent_at_10pp": true
+  },
+  "mean_C_minus_mean_B": {
+   "estimate_pp": -2.5,
+   "se": 1.8093671611393647,
+   "ci95": [
+    -6.380706600765751,
+    1.380706600765751
+   ],
+   "t": -1.381698559415515,
+   "df": 14,
+   "p": 0.18871649233550505,
+   "d_z": -0.3567530340063379,
+   "sign_flip_p": 0.5,
+   "tost_10_p": 0.0004954966392933982,
+   "tost_15_p": 3.612792246676043e-06,
+   "holm_p": 0.49295369540879985,
+   "outcome": "Equivalent",
+   "superior_side": null,
+   "equivalent_at_10pp": true
+  },
+  "D_cross_minus_mean_C": {
+   "estimate_pp": -1.6666666666666667,
+   "se": 1.1356419064487449,
+   "ci95": [
+    -4.102376309858535,
+    0.7690429765252016
+   ],
+   "t": -1.4675987714106857,
+   "df": 14,
+   "p": 0.16431789846959996,
+   "d_z": -0.3789323733725367,
+   "sign_flip_p": 0.5,
+   "tost_10_p": 1.8436525118914054e-06,
+   "tost_15_p": 6.186597457042115e-09,
+   "holm_p": 0.49295369540879985,
+   "outcome": "Equivalent",
+   "superior_side": null,
+   "equivalent_at_10pp": true
+  }
+ },
+ "literal_macro_delivered_pct": {
+  "A_cl": 54.9,
+  "A_cx": 46.8,
+  "mean_A": 50.8,
+  "B_cl": 67.8,
+  "B_cx": 56.1,
+  "mean_B": 61.9,
+  "C_cl": 53.9,
+  "C_cx": 43.9,
+  "mean_C": 48.9,
+  "D_same": 45.6,
+  "D_cross": 43.9
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "status": "unbilled list-price equivalent; workers ran on subscription logins",
+ "retrieved": "2026-11-01",
+ "usd_per_million_tokens": {
+  "claude-opus-5-5": {
+   "input": 4.0,
+   "cache_write_5m": 5.0,
+   "cache_write_1h": 8.0,
+   "cache_read": 0.2,
+   "output": 20.0,
+   "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+  },
+  "gpt-6.1-sol": {
+   "input": 2.0,
+   "cached_input": 0.1,
+   "cache_write_30m": 2.5,
+   "output": 10.0,
+   "long_context_threshold_input_tokens": 272000,
+   "source": "https://developers.openai.com/api/docs/pricing"
+  }
+ },
+ "claude": {
+  "uncached_input_per_million": 4.0,
+  "cache_creation_per_million": 8.0,
+  "cache_read_per_million": 0.2,
+  "output_per_million": 20.0,
+  "note": "All 1,674,834 Claude cache writes in the 504 calls were 1-hour writes, so the 1-hour rate applies."
+ },
+ "codex": {
+  "uncached_input_per_million": 2.0,
+  "cache_creation_per_million": 0.0,
+  "cache_read_per_million": 0.1,
+  "output_per_million": 10.0,
+  "note": "input_tokens minus cached_input_tokens is priced at the input rate; a cache-write surcharge is not added because any write tokens are already inside uncached input."
+ }
+}

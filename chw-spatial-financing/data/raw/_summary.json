@@ -1,0 +1,3361 @@
+{
+  "lastUpdated": "2024-12",
+  "counties": {
+    "Alameda": {
+      "participationRate": 44.2,
+      "registered": 5830,
+      "active": 2577,
+      "composite_cost_index": 162.1,
+      "effective_reimbursement_index": 61.7,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1499,
+          "active": 622
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1230,
+          "active": 336
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1031,
+          "active": 369
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 685,
+          "active": 263
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 893,
+          "active": 274
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 492,
+          "active": 355
+        }
+      },
+      "medicaid_population": 312359
+    },
+    "Alpine": {
+      "participationRate": 33.3,
+      "registered": 3,
+      "active": 1,
+      "composite_cost_index": 99.3,
+      "effective_reimbursement_index": 100.7,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        },
+        "behavioral_health": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        },
+        "dental": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        }
+      },
+      "medicaid_population": 392
+    },
+    "Amador": {
+      "participationRate": 31.8,
+      "registered": 44,
+      "active": 14,
+      "composite_cost_index": 97.0,
+      "effective_reimbursement_index": 103.1,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 45.5,
+          "registered": 11,
+          "active": 5
+        },
+        "behavioral_health": {
+          "participationRate": 22.2,
+          "registered": 9,
+          "active": 2
+        },
+        "dental": {
+          "participationRate": 37.5,
+          "registered": 8,
+          "active": 3
+        },
+        "obgyn": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "other_surgical": {
+          "participationRate": 28.6,
+          "registered": 7,
+          "active": 2
+        },
+        "pharmacy_dme": {
+          "participationRate": 75.0,
+          "registered": 4,
+          "active": 3
+        }
+      },
+      "medicaid_population": 7817
+    },
+    "Butte": {
+      "participationRate": 37.5,
+      "registered": 312,
+      "active": 117,
+      "composite_cost_index": 99.5,
+      "effective_reimbursement_index": 100.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.2,
+          "registered": 80,
+          "active": 33
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 66,
+          "active": 18
+        },
+        "dental": {
+          "participationRate": 36.4,
+          "registered": 55,
+          "active": 20
+        },
+        "obgyn": {
+          "participationRate": 37.8,
+          "registered": 37,
+          "active": 14
+        },
+        "other_surgical": {
+          "participationRate": 31.2,
+          "registered": 48,
+          "active": 15
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.1,
+          "registered": 26,
+          "active": 19
+        }
+      },
+      "medicaid_population": 64439
+    },
+    "Calaveras": {
+      "participationRate": 29.4,
+      "registered": 34,
+      "active": 10,
+      "composite_cost_index": 94.6,
+      "effective_reimbursement_index": 105.7,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 44.4,
+          "registered": 9,
+          "active": 4
+        },
+        "behavioral_health": {
+          "participationRate": 28.6,
+          "registered": 7,
+          "active": 2
+        },
+        "dental": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 4,
+          "active": 2
+        },
+        "other_surgical": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "pharmacy_dme": {
+          "participationRate": 66.7,
+          "registered": 3,
+          "active": 2
+        }
+      },
+      "medicaid_population": 10361
+    },
+    "Colusa": {
+      "participationRate": 25.0,
+      "registered": 16,
+      "active": 4,
+      "composite_cost_index": 85.6,
+      "effective_reimbursement_index": 116.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 50.0,
+          "registered": 4,
+          "active": 2
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        }
+      },
+      "medicaid_population": 7443
+    },
+    "Contra Costa": {
+      "participationRate": 43.8,
+      "registered": 3210,
+      "active": 1406,
+      "composite_cost_index": 157.6,
+      "effective_reimbursement_index": 63.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 826,
+          "active": 343
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 678,
+          "active": 185
+        },
+        "dental": {
+          "participationRate": 35.7,
+          "registered": 568,
+          "active": 203
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 377,
+          "active": 145
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 492,
+          "active": 151
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 269,
+          "active": 194
+        }
+      },
+      "medicaid_population": 222625
+    },
+    "Del Norte": {
+      "participationRate": 28.6,
+      "registered": 28,
+      "active": 8,
+      "composite_cost_index": 91.2,
+      "effective_reimbursement_index": 109.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.9,
+          "registered": 7,
+          "active": 3
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "obgyn": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 25.0,
+          "registered": 4,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 66.7,
+          "registered": 3,
+          "active": 2
+        }
+      },
+      "medicaid_population": 9350
+    },
+    "El Dorado": {
+      "participationRate": 35.2,
+      "registered": 198,
+      "active": 70,
+      "composite_cost_index": 133.0,
+      "effective_reimbursement_index": 75.2,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.2,
+          "registered": 51,
+          "active": 21
+        },
+        "behavioral_health": {
+          "participationRate": 26.2,
+          "registered": 42,
+          "active": 11
+        },
+        "dental": {
+          "participationRate": 37.1,
+          "registered": 35,
+          "active": 13
+        },
+        "obgyn": {
+          "participationRate": 39.1,
+          "registered": 23,
+          "active": 9
+        },
+        "other_surgical": {
+          "participationRate": 30.0,
+          "registered": 30,
+          "active": 9
+        },
+        "pharmacy_dme": {
+          "participationRate": 70.6,
+          "registered": 17,
+          "active": 12
+        }
+      },
+      "medicaid_population": 31734
+    },
+    "Fresno": {
+      "participationRate": 35.8,
+      "registered": 1842,
+      "active": 659,
+      "composite_cost_index": 96.1,
+      "effective_reimbursement_index": 104.1,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 612,
+          "active": 245
+        },
+        "behavioral_health": {
+          "participationRate": 23.0,
+          "registered": 418,
+          "active": 96
+        },
+        "dental": {
+          "participationRate": 35.2,
+          "registered": 310,
+          "active": 109
+        },
+        "obgyn": {
+          "participationRate": 33.5,
+          "registered": 185,
+          "active": 62
+        },
+        "other_surgical": {
+          "participationRate": 27.8,
+          "registered": 198,
+          "active": 55
+        },
+        "pharmacy_dme": {
+          "participationRate": 77.3,
+          "registered": 119,
+          "active": 92
+        }
+      },
+      "medicaid_population": 391561
+    },
+    "Glenn": {
+      "participationRate": 26.7,
+      "registered": 30,
+      "active": 8,
+      "composite_cost_index": 83.7,
+      "effective_reimbursement_index": 119.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 37.5,
+          "registered": 8,
+          "active": 3
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 4,
+          "active": 2
+        },
+        "other_surgical": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "pharmacy_dme": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        }
+      },
+      "medicaid_population": 9288
+    },
+    "Humboldt": {
+      "participationRate": 33.9,
+      "registered": 186,
+      "active": 63,
+      "composite_cost_index": 103.3,
+      "effective_reimbursement_index": 96.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.7,
+          "registered": 48,
+          "active": 20
+        },
+        "behavioral_health": {
+          "participationRate": 28.2,
+          "registered": 39,
+          "active": 11
+        },
+        "dental": {
+          "participationRate": 36.4,
+          "registered": 33,
+          "active": 12
+        },
+        "obgyn": {
+          "participationRate": 36.4,
+          "registered": 22,
+          "active": 8
+        },
+        "other_surgical": {
+          "participationRate": 32.1,
+          "registered": 28,
+          "active": 9
+        },
+        "pharmacy_dme": {
+          "participationRate": 75.0,
+          "registered": 16,
+          "active": 12
+        }
+      },
+      "medicaid_population": 46034
+    },
+    "Imperial": {
+      "participationRate": 22.4,
+      "registered": 268,
+      "active": 60,
+      "composite_cost_index": 83.7,
+      "effective_reimbursement_index": 119.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 28.6,
+          "registered": 98,
+          "active": 28
+        },
+        "behavioral_health": {
+          "participationRate": 12.3,
+          "registered": 65,
+          "active": 8
+        },
+        "dental": {
+          "participationRate": 23.8,
+          "registered": 42,
+          "active": 10
+        },
+        "obgyn": {
+          "participationRate": 20.8,
+          "registered": 24,
+          "active": 5
+        },
+        "other_surgical": {
+          "participationRate": 21.4,
+          "registered": 28,
+          "active": 6
+        },
+        "pharmacy_dme": {
+          "participationRate": 27.3,
+          "registered": 11,
+          "active": 3
+        }
+      },
+      "medicaid_population": 83165
+    },
+    "Inyo": {
+      "participationRate": 30.0,
+      "registered": 20,
+      "active": 6,
+      "composite_cost_index": 95.4,
+      "effective_reimbursement_index": 104.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "behavioral_health": {
+          "participationRate": 25.0,
+          "registered": 4,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 25.0,
+          "registered": 4,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        }
+      },
+      "medicaid_population": 5002
+    },
+    "Kern": {
+      "participationRate": 31.2,
+      "registered": 1105,
+      "active": 345,
+      "composite_cost_index": 96.8,
+      "effective_reimbursement_index": 103.3,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 284,
+          "active": 118
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 233,
+          "active": 64
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 195,
+          "active": 70
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 130,
+          "active": 50
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 169,
+          "active": 52
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.3,
+          "registered": 94,
+          "active": 68
+        }
+      },
+      "medicaid_population": 346440
+    },
+    "Kings": {
+      "participationRate": 27.8,
+      "registered": 144,
+      "active": 40,
+      "composite_cost_index": 90.4,
+      "effective_reimbursement_index": 110.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.5,
+          "registered": 37,
+          "active": 15
+        },
+        "behavioral_health": {
+          "participationRate": 26.7,
+          "registered": 30,
+          "active": 8
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 25,
+          "active": 9
+        },
+        "obgyn": {
+          "participationRate": 41.2,
+          "registered": 17,
+          "active": 7
+        },
+        "other_surgical": {
+          "participationRate": 31.8,
+          "registered": 22,
+          "active": 7
+        },
+        "pharmacy_dme": {
+          "participationRate": 69.2,
+          "registered": 13,
+          "active": 9
+        }
+      },
+      "medicaid_population": 49846
+    },
+    "Lake": {
+      "participationRate": 24.1,
+      "registered": 58,
+      "active": 14,
+      "composite_cost_index": 89.8,
+      "effective_reimbursement_index": 111.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 15,
+          "active": 6
+        },
+        "behavioral_health": {
+          "participationRate": 25.0,
+          "registered": 12,
+          "active": 3
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 10,
+          "active": 4
+        },
+        "obgyn": {
+          "participationRate": 42.9,
+          "registered": 7,
+          "active": 3
+        },
+        "other_surgical": {
+          "participationRate": 33.3,
+          "registered": 9,
+          "active": 3
+        },
+        "pharmacy_dme": {
+          "participationRate": 80.0,
+          "registered": 5,
+          "active": 4
+        }
+      },
+      "medicaid_population": 27216
+    },
+    "Lassen": {
+      "participationRate": 22.2,
+      "registered": 27,
+      "active": 6,
+      "composite_cost_index": 82.1,
+      "effective_reimbursement_index": 121.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.9,
+          "registered": 7,
+          "active": 3
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 5,
+          "active": 2
+        },
+        "obgyn": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 25.0,
+          "registered": 4,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        }
+      },
+      "medicaid_population": 6352
+    },
+    "Los Angeles": {
+      "participationRate": 38.5,
+      "registered": 18230,
+      "active": 7019,
+      "composite_cost_index": 146.1,
+      "effective_reimbursement_index": 68.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.0,
+          "registered": 4521,
+          "active": 1897
+        },
+        "behavioral_health": {
+          "participationRate": 28.0,
+          "registered": 3810,
+          "active": 1067
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 3245,
+          "active": 1168
+        },
+        "obgyn": {
+          "participationRate": 38.9,
+          "registered": 2180,
+          "active": 849
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 2890,
+          "active": 896
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 1584,
+          "active": 1142
+        }
+      },
+      "medicaid_population": 2880649
+    },
+    "Madera": {
+      "participationRate": 29.5,
+      "registered": 156,
+      "active": 46,
+      "composite_cost_index": 89.8,
+      "effective_reimbursement_index": 111.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.5,
+          "registered": 40,
+          "active": 17
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 33,
+          "active": 9
+        },
+        "dental": {
+          "participationRate": 35.7,
+          "registered": 28,
+          "active": 10
+        },
+        "obgyn": {
+          "participationRate": 38.9,
+          "registered": 18,
+          "active": 7
+        },
+        "other_surgical": {
+          "participationRate": 29.2,
+          "registered": 24,
+          "active": 7
+        },
+        "pharmacy_dme": {
+          "participationRate": 69.2,
+          "registered": 13,
+          "active": 9
+        }
+      },
+      "medicaid_population": 60639
+    },
+    "Marin": {
+      "participationRate": 48.3,
+      "registered": 620,
+      "active": 299,
+      "composite_cost_index": 172.8,
+      "effective_reimbursement_index": 57.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 159,
+          "active": 66
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 131,
+          "active": 36
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 110,
+          "active": 39
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 73,
+          "active": 28
+        },
+        "other_surgical": {
+          "participationRate": 30.5,
+          "registered": 95,
+          "active": 29
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.1,
+          "registered": 52,
+          "active": 38
+        }
+      },
+      "medicaid_population": 33119
+    },
+    "Mariposa": {
+      "participationRate": 25.0,
+      "registered": 12,
+      "active": 3,
+      "composite_cost_index": 90.8,
+      "effective_reimbursement_index": 110.1,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 4620
+    },
+    "Mendocino": {
+      "participationRate": 31.4,
+      "registered": 105,
+      "active": 33,
+      "composite_cost_index": 99.7,
+      "effective_reimbursement_index": 100.3,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.7,
+          "registered": 27,
+          "active": 11
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 22,
+          "active": 6
+        },
+        "dental": {
+          "participationRate": 36.8,
+          "registered": 19,
+          "active": 7
+        },
+        "obgyn": {
+          "participationRate": 41.7,
+          "registered": 12,
+          "active": 5
+        },
+        "other_surgical": {
+          "participationRate": 31.2,
+          "registered": 16,
+          "active": 5
+        },
+        "pharmacy_dme": {
+          "participationRate": 66.7,
+          "registered": 9,
+          "active": 6
+        }
+      },
+      "medicaid_population": 31849
+    },
+    "Merced": {
+      "participationRate": 28.9,
+      "registered": 298,
+      "active": 86,
+      "composite_cost_index": 91.0,
+      "effective_reimbursement_index": 109.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.6,
+          "registered": 77,
+          "active": 32
+        },
+        "behavioral_health": {
+          "participationRate": 27.0,
+          "registered": 63,
+          "active": 17
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 53,
+          "active": 19
+        },
+        "obgyn": {
+          "participationRate": 37.1,
+          "registered": 35,
+          "active": 13
+        },
+        "other_surgical": {
+          "participationRate": 30.4,
+          "registered": 46,
+          "active": 14
+        },
+        "pharmacy_dme": {
+          "participationRate": 70.8,
+          "registered": 24,
+          "active": 17
+        }
+      },
+      "medicaid_population": 116932
+    },
+    "Modoc": {
+      "participationRate": 16.7,
+      "registered": 12,
+      "active": 2,
+      "composite_cost_index": 75.9,
+      "effective_reimbursement_index": 131.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 2297
+    },
+    "Mono": {
+      "participationRate": 28.6,
+      "registered": 14,
+      "active": 4,
+      "composite_cost_index": 111.8,
+      "effective_reimbursement_index": 89.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 50.0,
+          "registered": 4,
+          "active": 2
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 2130
+    },
+    "Monterey": {
+      "participationRate": 36.4,
+      "registered": 568,
+      "active": 207,
+      "composite_cost_index": 126.3,
+      "effective_reimbursement_index": 79.2,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.8,
+          "registered": 146,
+          "active": 61
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 120,
+          "active": 33
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 100,
+          "active": 36
+        },
+        "obgyn": {
+          "participationRate": 38.8,
+          "registered": 67,
+          "active": 26
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 87,
+          "active": 27
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.9,
+          "registered": 48,
+          "active": 35
+        }
+      },
+      "medicaid_population": 131961
+    },
+    "Napa": {
+      "participationRate": 41.2,
+      "registered": 245,
+      "active": 101,
+      "composite_cost_index": 145.1,
+      "effective_reimbursement_index": 68.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.3,
+          "registered": 63,
+          "active": 26
+        },
+        "behavioral_health": {
+          "participationRate": 26.9,
+          "registered": 52,
+          "active": 14
+        },
+        "dental": {
+          "participationRate": 34.9,
+          "registered": 43,
+          "active": 15
+        },
+        "obgyn": {
+          "participationRate": 37.9,
+          "registered": 29,
+          "active": 11
+        },
+        "other_surgical": {
+          "participationRate": 31.6,
+          "registered": 38,
+          "active": 12
+        },
+        "pharmacy_dme": {
+          "participationRate": 70.0,
+          "registered": 20,
+          "active": 14
+        }
+      },
+      "medicaid_population": 24433
+    },
+    "Nevada": {
+      "participationRate": 34.8,
+      "registered": 132,
+      "active": 46,
+      "composite_cost_index": 118.8,
+      "effective_reimbursement_index": 84.2,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.2,
+          "registered": 34,
+          "active": 14
+        },
+        "behavioral_health": {
+          "participationRate": 28.6,
+          "registered": 28,
+          "active": 8
+        },
+        "dental": {
+          "participationRate": 34.8,
+          "registered": 23,
+          "active": 8
+        },
+        "obgyn": {
+          "participationRate": 37.5,
+          "registered": 16,
+          "active": 6
+        },
+        "other_surgical": {
+          "participationRate": 30.0,
+          "registered": 20,
+          "active": 6
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.7,
+          "registered": 11,
+          "active": 8
+        }
+      },
+      "medicaid_population": 21919
+    },
+    "Orange": {
+      "participationRate": 42.7,
+      "registered": 8420,
+      "active": 3595,
+      "composite_cost_index": 154.8,
+      "effective_reimbursement_index": 64.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 2165,
+          "active": 898
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1777,
+          "active": 485
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1489,
+          "active": 533
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 989,
+          "active": 379
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 1290,
+          "active": 396
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 710,
+          "active": 512
+        }
+      },
+      "medicaid_population": 660456
+    },
+    "Placer": {
+      "participationRate": 39.1,
+      "registered": 510,
+      "active": 199,
+      "composite_cost_index": 139.1,
+      "effective_reimbursement_index": 71.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.2,
+          "registered": 131,
+          "active": 54
+        },
+        "behavioral_health": {
+          "participationRate": 26.9,
+          "registered": 108,
+          "active": 29
+        },
+        "dental": {
+          "participationRate": 35.6,
+          "registered": 90,
+          "active": 32
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 60,
+          "active": 23
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 78,
+          "active": 24
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 43,
+          "active": 31
+        }
+      },
+      "medicaid_population": 59160
+    },
+    "Plumas": {
+      "participationRate": 23.1,
+      "registered": 13,
+      "active": 3,
+      "composite_cost_index": 87.9,
+      "effective_reimbursement_index": 113.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 4898
+    },
+    "Riverside": {
+      "participationRate": 34.6,
+      "registered": 3180,
+      "active": 1100,
+      "composite_cost_index": 116.9,
+      "effective_reimbursement_index": 85.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 818,
+          "active": 339
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 671,
+          "active": 183
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 562,
+          "active": 201
+        },
+        "obgyn": {
+          "participationRate": 38.2,
+          "registered": 374,
+          "active": 143
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 487,
+          "active": 150
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 268,
+          "active": 193
+        }
+      },
+      "medicaid_population": 681593
+    },
+    "Sacramento": {
+      "participationRate": 40.3,
+      "registered": 3540,
+      "active": 1427,
+      "composite_cost_index": 134.6,
+      "effective_reimbursement_index": 74.3,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 910,
+          "active": 377
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 747,
+          "active": 204
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 626,
+          "active": 224
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 416,
+          "active": 160
+        },
+        "other_surgical": {
+          "participationRate": 30.6,
+          "registered": 542,
+          "active": 166
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 299,
+          "active": 216
+        }
+      },
+      "medicaid_population": 440394
+    },
+    "San Benito": {
+      "participationRate": 30.8,
+      "registered": 52,
+      "active": 16,
+      "composite_cost_index": 122.4,
+      "effective_reimbursement_index": 81.7,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 38.5,
+          "registered": 13,
+          "active": 5
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 11,
+          "active": 3
+        },
+        "dental": {
+          "participationRate": 33.3,
+          "registered": 9,
+          "active": 3
+        },
+        "obgyn": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "other_surgical": {
+          "participationRate": 25.0,
+          "registered": 8,
+          "active": 2
+        },
+        "pharmacy_dme": {
+          "participationRate": 80.0,
+          "registered": 5,
+          "active": 4
+        }
+      },
+      "medicaid_population": 16698
+    },
+    "San Bernardino": {
+      "participationRate": 33.1,
+      "registered": 2680,
+      "active": 887,
+      "composite_cost_index": 111.7,
+      "effective_reimbursement_index": 89.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 689,
+          "active": 286
+        },
+        "behavioral_health": {
+          "participationRate": 27.2,
+          "registered": 566,
+          "active": 154
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 474,
+          "active": 170
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 315,
+          "active": 121
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 411,
+          "active": 126
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 225,
+          "active": 162
+        }
+      },
+      "medicaid_population": 685359
+    },
+    "San Diego": {
+      "participationRate": 41.2,
+      "registered": 8903,
+      "active": 3668,
+      "composite_cost_index": 149.6,
+      "effective_reimbursement_index": 66.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 2290,
+          "active": 950
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1879,
+          "active": 513
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1574,
+          "active": 563
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 1046,
+          "active": 401
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 1364,
+          "active": 419
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 750,
+          "active": 541
+        }
+      },
+      "medicaid_population": 639009
+    },
+    "San Francisco": {
+      "participationRate": 46.8,
+      "registered": 4210,
+      "active": 1970,
+      "composite_cost_index": 186.0,
+      "effective_reimbursement_index": 53.8,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1083,
+          "active": 449
+        },
+        "behavioral_health": {
+          "participationRate": 27.2,
+          "registered": 889,
+          "active": 242
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 745,
+          "active": 267
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 494,
+          "active": 189
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 645,
+          "active": 198
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 354,
+          "active": 255
+        }
+      },
+      "medicaid_population": 155597
+    },
+    "San Joaquin": {
+      "participationRate": 32.4,
+      "registered": 865,
+      "active": 280,
+      "composite_cost_index": 104.7,
+      "effective_reimbursement_index": 95.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 222,
+          "active": 92
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 183,
+          "active": 50
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 153,
+          "active": 55
+        },
+        "obgyn": {
+          "participationRate": 38.2,
+          "registered": 102,
+          "active": 39
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 133,
+          "active": 41
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 72,
+          "active": 52
+        }
+      },
+      "medicaid_population": 246657
+    },
+    "San Luis Obispo": {
+      "participationRate": 38.5,
+      "registered": 380,
+      "active": 146,
+      "composite_cost_index": 130.8,
+      "effective_reimbursement_index": 76.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.8,
+          "registered": 98,
+          "active": 41
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 80,
+          "active": 22
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 67,
+          "active": 24
+        },
+        "obgyn": {
+          "participationRate": 37.8,
+          "registered": 45,
+          "active": 17
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 58,
+          "active": 18
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.9,
+          "registered": 32,
+          "active": 23
+        }
+      },
+      "medicaid_population": 46324
+    },
+    "San Mateo": {
+      "participationRate": 45.1,
+      "registered": 1820,
+      "active": 821,
+      "composite_cost_index": 181.1,
+      "effective_reimbursement_index": 55.2,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 468,
+          "active": 194
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 384,
+          "active": 105
+        },
+        "dental": {
+          "participationRate": 35.7,
+          "registered": 322,
+          "active": 115
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 214,
+          "active": 82
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 279,
+          "active": 86
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.9,
+          "registered": 153,
+          "active": 110
+        }
+      },
+      "medicaid_population": 108047
+    },
+    "Santa Barbara": {
+      "participationRate": 39.8,
+      "registered": 612,
+      "active": 244,
+      "composite_cost_index": 140.8,
+      "effective_reimbursement_index": 71.0,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 157,
+          "active": 65
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 129,
+          "active": 35
+        },
+        "dental": {
+          "participationRate": 36.1,
+          "registered": 108,
+          "active": 39
+        },
+        "obgyn": {
+          "participationRate": 38.9,
+          "registered": 72,
+          "active": 28
+        },
+        "other_surgical": {
+          "participationRate": 30.9,
+          "registered": 94,
+          "active": 29
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.1,
+          "registered": 52,
+          "active": 38
+        }
+      },
+      "medicaid_population": 111224
+    },
+    "Santa Clara": {
+      "participationRate": 44.9,
+      "registered": 5640,
+      "active": 2532,
+      "composite_cost_index": 176.7,
+      "effective_reimbursement_index": 56.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1450,
+          "active": 602
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1190,
+          "active": 325
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 997,
+          "active": 357
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 662,
+          "active": 254
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 864,
+          "active": 265
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 477,
+          "active": 344
+        }
+      },
+      "medicaid_population": 303897
+    },
+    "Santa Cruz": {
+      "participationRate": 37.2,
+      "registered": 348,
+      "active": 129,
+      "composite_cost_index": 153.0,
+      "effective_reimbursement_index": 65.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.6,
+          "registered": 89,
+          "active": 37
+        },
+        "behavioral_health": {
+          "participationRate": 27.4,
+          "registered": 73,
+          "active": 20
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 62,
+          "active": 22
+        },
+        "obgyn": {
+          "participationRate": 39.0,
+          "registered": 41,
+          "active": 16
+        },
+        "other_surgical": {
+          "participationRate": 30.2,
+          "registered": 53,
+          "active": 16
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.3,
+          "registered": 30,
+          "active": 22
+        }
+      },
+      "medicaid_population": 57315
+    },
+    "Shasta": {
+      "participationRate": 30.5,
+      "registered": 218,
+      "active": 66,
+      "composite_cost_index": 97.0,
+      "effective_reimbursement_index": 103.1,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.1,
+          "registered": 56,
+          "active": 23
+        },
+        "behavioral_health": {
+          "participationRate": 28.3,
+          "registered": 46,
+          "active": 13
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 39,
+          "active": 14
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 26,
+          "active": 10
+        },
+        "other_surgical": {
+          "participationRate": 30.3,
+          "registered": 33,
+          "active": 10
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 18,
+          "active": 13
+        }
+      },
+      "medicaid_population": 49407
+    },
+    "Sierra": {
+      "participationRate": 0,
+      "registered": 2,
+      "active": 0,
+      "composite_cost_index": 79.9,
+      "effective_reimbursement_index": 125.2,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 0.0,
+          "registered": 1,
+          "active": 0
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 476
+    },
+    "Siskiyou": {
+      "participationRate": 26.3,
+      "registered": 57,
+      "active": 15,
+      "composite_cost_index": 85.0,
+      "effective_reimbursement_index": 117.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 15,
+          "active": 6
+        },
+        "behavioral_health": {
+          "participationRate": 25.0,
+          "registered": 12,
+          "active": 3
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 10,
+          "active": 4
+        },
+        "obgyn": {
+          "participationRate": 42.9,
+          "registered": 7,
+          "active": 3
+        },
+        "other_surgical": {
+          "participationRate": 33.3,
+          "registered": 9,
+          "active": 3
+        },
+        "pharmacy_dme": {
+          "participationRate": 75.0,
+          "registered": 4,
+          "active": 3
+        }
+      },
+      "medicaid_population": 14250
+    },
+    "Solano": {
+      "participationRate": 36.7,
+      "registered": 520,
+      "active": 191,
+      "composite_cost_index": 137.1,
+      "effective_reimbursement_index": 72.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.8,
+          "registered": 134,
+          "active": 56
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 110,
+          "active": 30
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 92,
+          "active": 33
+        },
+        "obgyn": {
+          "participationRate": 37.7,
+          "registered": 61,
+          "active": 23
+        },
+        "other_surgical": {
+          "participationRate": 31.2,
+          "registered": 80,
+          "active": 25
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 43,
+          "active": 31
+        }
+      },
+      "medicaid_population": 90763
+    },
+    "Sonoma": {
+      "participationRate": 40.5,
+      "registered": 685,
+      "active": 277,
+      "composite_cost_index": 152.8,
+      "effective_reimbursement_index": 65.4,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 176,
+          "active": 73
+        },
+        "behavioral_health": {
+          "participationRate": 27.6,
+          "registered": 145,
+          "active": 40
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 121,
+          "active": 43
+        },
+        "obgyn": {
+          "participationRate": 38.8,
+          "registered": 80,
+          "active": 31
+        },
+        "other_surgical": {
+          "participationRate": 30.5,
+          "registered": 105,
+          "active": 32
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.4,
+          "registered": 58,
+          "active": 42
+        }
+      },
+      "medicaid_population": 91433
+    },
+    "Stanislaus": {
+      "participationRate": 32.8,
+      "registered": 612,
+      "active": 201,
+      "composite_cost_index": 99.7,
+      "effective_reimbursement_index": 100.3,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 157,
+          "active": 65
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 129,
+          "active": 35
+        },
+        "dental": {
+          "participationRate": 36.1,
+          "registered": 108,
+          "active": 39
+        },
+        "obgyn": {
+          "participationRate": 38.9,
+          "registered": 72,
+          "active": 28
+        },
+        "other_surgical": {
+          "participationRate": 30.9,
+          "registered": 94,
+          "active": 29
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.1,
+          "registered": 52,
+          "active": 38
+        }
+      },
+      "medicaid_population": 184039
+    },
+    "Sutter": {
+      "participationRate": 29.3,
+      "registered": 116,
+      "active": 34,
+      "composite_cost_index": 94.1,
+      "effective_reimbursement_index": 106.3,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 30,
+          "active": 12
+        },
+        "behavioral_health": {
+          "participationRate": 29.2,
+          "registered": 24,
+          "active": 7
+        },
+        "dental": {
+          "participationRate": 38.1,
+          "registered": 21,
+          "active": 8
+        },
+        "obgyn": {
+          "participationRate": 35.7,
+          "registered": 14,
+          "active": 5
+        },
+        "other_surgical": {
+          "participationRate": 33.3,
+          "registered": 18,
+          "active": 6
+        },
+        "pharmacy_dme": {
+          "participationRate": 66.7,
+          "registered": 9,
+          "active": 6
+        }
+      },
+      "medicaid_population": 31949
+    },
+    "Tehama": {
+      "participationRate": 25.9,
+      "registered": 58,
+      "active": 15,
+      "composite_cost_index": 85.0,
+      "effective_reimbursement_index": 117.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.0,
+          "registered": 15,
+          "active": 6
+        },
+        "behavioral_health": {
+          "participationRate": 25.0,
+          "registered": 12,
+          "active": 3
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 10,
+          "active": 4
+        },
+        "obgyn": {
+          "participationRate": 42.9,
+          "registered": 7,
+          "active": 3
+        },
+        "other_surgical": {
+          "participationRate": 33.3,
+          "registered": 9,
+          "active": 3
+        },
+        "pharmacy_dme": {
+          "participationRate": 80.0,
+          "registered": 5,
+          "active": 4
+        }
+      },
+      "medicaid_population": 24045
+    },
+    "Trinity": {
+      "participationRate": 20.0,
+      "registered": 15,
+      "active": 3,
+      "composite_cost_index": 79.6,
+      "effective_reimbursement_index": 125.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 50.0,
+          "registered": 4,
+          "active": 2
+        },
+        "behavioral_health": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "dental": {
+          "participationRate": 33.3,
+          "registered": 3,
+          "active": 1
+        },
+        "obgyn": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "other_surgical": {
+          "participationRate": 50.0,
+          "registered": 2,
+          "active": 1
+        },
+        "pharmacy_dme": {
+          "participationRate": 100.0,
+          "registered": 1,
+          "active": 1
+        }
+      },
+      "medicaid_population": 5816
+    },
+    "Tulare": {
+      "participationRate": 28.4,
+      "registered": 492,
+      "active": 140,
+      "composite_cost_index": 87.3,
+      "effective_reimbursement_index": 114.5,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.7,
+          "registered": 127,
+          "active": 53
+        },
+        "behavioral_health": {
+          "participationRate": 26.9,
+          "registered": 104,
+          "active": 28
+        },
+        "dental": {
+          "participationRate": 35.6,
+          "registered": 87,
+          "active": 31
+        },
+        "obgyn": {
+          "participationRate": 37.9,
+          "registered": 58,
+          "active": 22
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 75,
+          "active": 23
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.2,
+          "registered": 41,
+          "active": 30
+        }
+      },
+      "medicaid_population": 213887
+    },
+    "Tuolumne": {
+      "participationRate": 27.3,
+      "registered": 55,
+      "active": 15,
+      "composite_cost_index": 93.7,
+      "effective_reimbursement_index": 106.7,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.9,
+          "registered": 14,
+          "active": 6
+        },
+        "behavioral_health": {
+          "participationRate": 25.0,
+          "registered": 12,
+          "active": 3
+        },
+        "dental": {
+          "participationRate": 40.0,
+          "registered": 10,
+          "active": 4
+        },
+        "obgyn": {
+          "participationRate": 33.3,
+          "registered": 6,
+          "active": 2
+        },
+        "other_surgical": {
+          "participationRate": 25.0,
+          "registered": 8,
+          "active": 2
+        },
+        "pharmacy_dme": {
+          "participationRate": 80.0,
+          "registered": 5,
+          "active": 4
+        }
+      },
+      "medicaid_population": 12257
+    },
+    "Ventura": {
+      "participationRate": 39.4,
+      "registered": 1120,
+      "active": 441,
+      "composite_cost_index": 145.1,
+      "effective_reimbursement_index": 68.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.3,
+          "registered": 288,
+          "active": 119
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 236,
+          "active": 64
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 198,
+          "active": 71
+        },
+        "obgyn": {
+          "participationRate": 38.6,
+          "registered": 132,
+          "active": 51
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 172,
+          "active": 53
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.3,
+          "registered": 94,
+          "active": 68
+        }
+      },
+      "medicaid_population": 178438
+    },
+    "Yolo": {
+      "participationRate": 38.9,
+      "registered": 285,
+      "active": 111,
+      "composite_cost_index": 128.3,
+      "effective_reimbursement_index": 77.9,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.1,
+          "registered": 73,
+          "active": 30
+        },
+        "behavioral_health": {
+          "participationRate": 26.7,
+          "registered": 60,
+          "active": 16
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 50,
+          "active": 18
+        },
+        "obgyn": {
+          "participationRate": 39.4,
+          "registered": 33,
+          "active": 13
+        },
+        "other_surgical": {
+          "participationRate": 31.8,
+          "registered": 44,
+          "active": 14
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 25,
+          "active": 18
+        }
+      },
+      "medicaid_population": 47084
+    },
+    "Yuba": {
+      "participationRate": 26.5,
+      "registered": 68,
+      "active": 18,
+      "composite_cost_index": 91.2,
+      "effective_reimbursement_index": 109.6,
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.2,
+          "registered": 17,
+          "active": 7
+        },
+        "behavioral_health": {
+          "participationRate": 28.6,
+          "registered": 14,
+          "active": 4
+        },
+        "dental": {
+          "participationRate": 33.3,
+          "registered": 12,
+          "active": 4
+        },
+        "obgyn": {
+          "participationRate": 37.5,
+          "registered": 8,
+          "active": 3
+        },
+        "other_surgical": {
+          "participationRate": 30.0,
+          "registered": 10,
+          "active": 3
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.4,
+          "registered": 7,
+          "active": 5
+        }
+      },
+      "medicaid_population": 27875
+    }
+  },
+  "alerts": [
+    {
+      "county": "Alpine",
+      "specialty": "primary_care",
+      "rate": 0,
+      "type": "no_providers"
+    },
+    {
+      "county": "Alpine",
+      "specialty": "behavioral_health",
+      "rate": 0,
+      "type": "no_providers"
+    },
+    {
+      "county": "Alpine",
+      "specialty": "dental",
+      "rate": 0,
+      "type": "no_providers"
+    },
+    {
+      "county": "Imperial",
+      "specialty": "behavioral_health",
+      "rate": 12.3,
+      "type": "critical"
+    },
+    {
+      "county": "Mariposa",
+      "specialty": "obgyn",
+      "rate": 0,
+      "type": "no_providers"
+    },
+    {
+      "county": "Modoc",
+      "specialty": "obgyn",
+      "rate": 0,
+      "type": "no_providers"
+    },
+    {
+      "county": "Sierra",
+      "specialty": "primary_care",
+      "rate": 0,
+      "type": "no_providers"
+    }
+  ],
+  "stateMedians": {
+    "per_capita_income": 38935,
+    "healthcare_avg_weekly_wage": 932,
+    "fmr_2br": 1328,
+    "composite_cost_index": 100.0
+  },
+  "hrrs": {
+    "Alameda County": {
+      "participationRate": 44.2,
+      "registered": 5830,
+      "active": 2577,
+      "population": 1682353,
+      "counties": [
+        "Alameda"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1499,
+          "active": 622
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1230,
+          "active": 336
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1031,
+          "active": 369
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 685,
+          "active": 263
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 893,
+          "active": 274
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 492,
+          "active": 355
+        }
+      }
+    },
+    "Bakersfield": {
+      "participationRate": 30.4,
+      "registered": 1597,
+      "active": 485,
+      "population": 1386289,
+      "counties": [
+        "Kern",
+        "Tulare"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.6,
+          "registered": 411,
+          "active": 171
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 337,
+          "active": 92
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 282,
+          "active": 101
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 188,
+          "active": 72
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 244,
+          "active": 75
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.6,
+          "registered": 135,
+          "active": 98
+        }
+      }
+    },
+    "Chico": {
+      "participationRate": 34.6,
+      "registered": 413,
+      "active": 143,
+      "population": 326567,
+      "counties": [
+        "Butte",
+        "Glenn",
+        "Plumas",
+        "Tehama"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.6,
+          "registered": 106,
+          "active": 43
+        },
+        "behavioral_health": {
+          "participationRate": 27.6,
+          "registered": 87,
+          "active": 24
+        },
+        "dental": {
+          "participationRate": 37.5,
+          "registered": 72,
+          "active": 27
+        },
+        "obgyn": {
+          "participationRate": 40.0,
+          "registered": 50,
+          "active": 20
+        },
+        "other_surgical": {
+          "participationRate": 32.8,
+          "registered": 64,
+          "active": 21
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.5,
+          "registered": 34,
+          "active": 25
+        }
+      }
+    },
+    "Contra Costa County": {
+      "participationRate": 42.8,
+      "registered": 3730,
+      "active": 1597,
+      "population": 1617643,
+      "counties": [
+        "Contra Costa",
+        "Solano"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.6,
+          "registered": 960,
+          "active": 399
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 788,
+          "active": 215
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 660,
+          "active": 236
+        },
+        "obgyn": {
+          "participationRate": 38.4,
+          "registered": 438,
+          "active": 168
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 572,
+          "active": 176
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 312,
+          "active": 225
+        }
+      }
+    },
+    "Fresno": {
+      "participationRate": 34.8,
+      "registered": 2142,
+      "active": 745,
+      "population": 1327113,
+      "counties": [
+        "Fresno",
+        "Kings",
+        "Madera"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 40.2,
+          "registered": 689,
+          "active": 277
+        },
+        "behavioral_health": {
+          "participationRate": 23.5,
+          "registered": 481,
+          "active": 113
+        },
+        "dental": {
+          "participationRate": 35.3,
+          "registered": 363,
+          "active": 128
+        },
+        "obgyn": {
+          "participationRate": 34.5,
+          "registered": 220,
+          "active": 76
+        },
+        "other_surgical": {
+          "participationRate": 28.3,
+          "registered": 244,
+          "active": 69
+        },
+        "pharmacy_dme": {
+          "participationRate": 75.9,
+          "registered": 145,
+          "active": 110
+        }
+      }
+    },
+    "Los Angeles": {
+      "participationRate": 38.5,
+      "registered": 18244,
+      "active": 7023,
+      "population": 9734385,
+      "counties": [
+        "Los Angeles",
+        "Mono"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 42.0,
+          "registered": 4525,
+          "active": 1899
+        },
+        "behavioral_health": {
+          "participationRate": 28.0,
+          "registered": 3813,
+          "active": 1068
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 3247,
+          "active": 1169
+        },
+        "obgyn": {
+          "participationRate": 39.0,
+          "registered": 2182,
+          "active": 850
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 2892,
+          "active": 897
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 1585,
+          "active": 1143
+        }
+      }
+    },
+    "Modesto": {
+      "participationRate": 31.2,
+      "registered": 977,
+      "active": 305,
+      "population": 912401,
+      "counties": [
+        "Mariposa",
+        "Merced",
+        "Stanislaus",
+        "Tuolumne"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 251,
+          "active": 104
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 207,
+          "active": 56
+        },
+        "dental": {
+          "participationRate": 36.4,
+          "registered": 173,
+          "active": 63
+        },
+        "obgyn": {
+          "participationRate": 37.7,
+          "registered": 114,
+          "active": 43
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 150,
+          "active": 46
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.2,
+          "registered": 82,
+          "active": 60
+        }
+      }
+    },
+    "Napa": {
+      "participationRate": 36.3,
+      "registered": 408,
+      "active": 148,
+      "population": 298090,
+      "counties": [
+        "Lake",
+        "Mendocino",
+        "Napa"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.0,
+          "registered": 105,
+          "active": 43
+        },
+        "behavioral_health": {
+          "participationRate": 26.7,
+          "registered": 86,
+          "active": 23
+        },
+        "dental": {
+          "participationRate": 36.1,
+          "registered": 72,
+          "active": 26
+        },
+        "obgyn": {
+          "participationRate": 39.6,
+          "registered": 48,
+          "active": 19
+        },
+        "other_surgical": {
+          "participationRate": 31.7,
+          "registered": 63,
+          "active": 20
+        },
+        "pharmacy_dme": {
+          "participationRate": 70.6,
+          "registered": 34,
+          "active": 24
+        }
+      }
+    },
+    "Orange County": {
+      "participationRate": 42.7,
+      "registered": 8420,
+      "active": 3595,
+      "population": 3186989,
+      "counties": [
+        "Orange"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 2165,
+          "active": 898
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1777,
+          "active": 485
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1489,
+          "active": 533
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 989,
+          "active": 379
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 1290,
+          "active": 396
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.1,
+          "registered": 710,
+          "active": 512
+        }
+      }
+    },
+    "Palm Springs/Rancho Mira": {
+      "participationRate": 34.6,
+      "registered": 3180,
+      "active": 1100,
+      "population": 2470546,
+      "counties": [
+        "Riverside"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 818,
+          "active": 339
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 671,
+          "active": 183
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 562,
+          "active": 201
+        },
+        "obgyn": {
+          "participationRate": 38.2,
+          "registered": 374,
+          "active": 143
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 487,
+          "active": 150
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 268,
+          "active": 193
+        }
+      }
+    },
+    "Redding": {
+      "participationRate": 30.0,
+      "registered": 543,
+      "active": 163,
+      "population": 448356,
+      "counties": [
+        "Del Norte",
+        "Humboldt",
+        "Lassen",
+        "Modoc",
+        "Shasta",
+        "Siskiyou",
+        "Trinity"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 140,
+          "active": 58
+        },
+        "behavioral_health": {
+          "participationRate": 28.7,
+          "registered": 115,
+          "active": 33
+        },
+        "dental": {
+          "participationRate": 37.1,
+          "registered": 97,
+          "active": 36
+        },
+        "obgyn": {
+          "participationRate": 37.5,
+          "registered": 64,
+          "active": 24
+        },
+        "other_surgical": {
+          "participationRate": 31.7,
+          "registered": 82,
+          "active": 26
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.3,
+          "registered": 45,
+          "active": 33
+        }
+      }
+    },
+    "Sacramento": {
+      "participationRate": 39.2,
+      "registered": 4911,
+      "active": 1923,
+      "population": 2757879,
+      "counties": [
+        "Amador",
+        "Colusa",
+        "El Dorado",
+        "Nevada",
+        "Placer",
+        "Sacramento",
+        "Sierra",
+        "Sutter",
+        "Yolo",
+        "Yuba"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 1262,
+          "active": 522
+        },
+        "behavioral_health": {
+          "participationRate": 27.2,
+          "registered": 1035,
+          "active": 282
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 868,
+          "active": 311
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 577,
+          "active": 222
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 751,
+          "active": 231
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 418,
+          "active": 301
+        }
+      }
+    },
+    "Salinas": {
+      "participationRate": 36.4,
+      "registered": 568,
+      "active": 207,
+      "population": 439035,
+      "counties": [
+        "Monterey"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.8,
+          "registered": 146,
+          "active": 61
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 120,
+          "active": 33
+        },
+        "dental": {
+          "participationRate": 36.0,
+          "registered": 100,
+          "active": 36
+        },
+        "obgyn": {
+          "participationRate": 38.8,
+          "registered": 67,
+          "active": 26
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 87,
+          "active": 27
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.9,
+          "registered": 48,
+          "active": 35
+        }
+      }
+    },
+    "San Bernardino": {
+      "participationRate": 33.1,
+      "registered": 2700,
+      "active": 893,
+      "population": 2213294,
+      "counties": [
+        "Inyo",
+        "San Bernardino"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 694,
+          "active": 288
+        },
+        "behavioral_health": {
+          "participationRate": 27.2,
+          "registered": 570,
+          "active": 155
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 478,
+          "active": 171
+        },
+        "obgyn": {
+          "participationRate": 38.5,
+          "registered": 317,
+          "active": 122
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 414,
+          "active": 127
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.8,
+          "registered": 227,
+          "active": 163
+        }
+      }
+    },
+    "San Diego": {
+      "participationRate": 40.6,
+      "registered": 9171,
+      "active": 3728,
+      "population": 3478485,
+      "counties": [
+        "Imperial",
+        "San Diego"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.0,
+          "registered": 2388,
+          "active": 978
+        },
+        "behavioral_health": {
+          "participationRate": 26.8,
+          "registered": 1944,
+          "active": 521
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 1616,
+          "active": 573
+        },
+        "obgyn": {
+          "participationRate": 37.9,
+          "registered": 1070,
+          "active": 406
+        },
+        "other_surgical": {
+          "participationRate": 30.5,
+          "registered": 1392,
+          "active": 425
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.5,
+          "registered": 761,
+          "active": 544
+        }
+      }
+    },
+    "San Francisco": {
+      "participationRate": 47.0,
+      "registered": 4830,
+      "active": 2269,
+      "population": 1070758,
+      "counties": [
+        "Marin",
+        "San Francisco"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1242,
+          "active": 515
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1020,
+          "active": 278
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 855,
+          "active": 306
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 567,
+          "active": 217
+        },
+        "other_surgical": {
+          "participationRate": 30.7,
+          "registered": 740,
+          "active": 227
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 406,
+          "active": 293
+        }
+      }
+    },
+    "San Jose": {
+      "participationRate": 44.8,
+      "registered": 5692,
+      "active": 2548,
+      "population": 2002936,
+      "counties": [
+        "San Benito",
+        "Santa Clara"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 1463,
+          "active": 607
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 1201,
+          "active": 328
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 1006,
+          "active": 360
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 668,
+          "active": 256
+        },
+        "other_surgical": {
+          "participationRate": 30.6,
+          "registered": 872,
+          "active": 267
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.2,
+          "registered": 482,
+          "active": 348
+        }
+      }
+    },
+    "San Luis Obispo": {
+      "participationRate": 38.4,
+      "registered": 380,
+      "active": 146,
+      "population": 283111,
+      "counties": [
+        "San Luis Obispo"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.8,
+          "registered": 98,
+          "active": 41
+        },
+        "behavioral_health": {
+          "participationRate": 27.5,
+          "registered": 80,
+          "active": 22
+        },
+        "dental": {
+          "participationRate": 35.8,
+          "registered": 67,
+          "active": 24
+        },
+        "obgyn": {
+          "participationRate": 37.8,
+          "registered": 45,
+          "active": 17
+        },
+        "other_surgical": {
+          "participationRate": 31.0,
+          "registered": 58,
+          "active": 18
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.9,
+          "registered": 32,
+          "active": 23
+        }
+      }
+    },
+    "San Mateo County": {
+      "participationRate": 45.1,
+      "registered": 1820,
+      "active": 821,
+      "population": 764442,
+      "counties": [
+        "San Mateo"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 468,
+          "active": 194
+        },
+        "behavioral_health": {
+          "participationRate": 27.3,
+          "registered": 384,
+          "active": 105
+        },
+        "dental": {
+          "participationRate": 35.7,
+          "registered": 322,
+          "active": 115
+        },
+        "obgyn": {
+          "participationRate": 38.3,
+          "registered": 214,
+          "active": 82
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 279,
+          "active": 86
+        },
+        "pharmacy_dme": {
+          "participationRate": 71.9,
+          "registered": 153,
+          "active": 110
+        }
+      }
+    },
+    "Santa Barbara": {
+      "participationRate": 39.9,
+      "registered": 612,
+      "active": 244,
+      "population": 448229,
+      "counties": [
+        "Santa Barbara"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 157,
+          "active": 65
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 129,
+          "active": 35
+        },
+        "dental": {
+          "participationRate": 36.1,
+          "registered": 108,
+          "active": 39
+        },
+        "obgyn": {
+          "participationRate": 38.9,
+          "registered": 72,
+          "active": 28
+        },
+        "other_surgical": {
+          "participationRate": 30.9,
+          "registered": 94,
+          "active": 29
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.1,
+          "registered": 52,
+          "active": 38
+        }
+      }
+    },
+    "Santa Cruz": {
+      "participationRate": 37.1,
+      "registered": 348,
+      "active": 129,
+      "population": 270861,
+      "counties": [
+        "Santa Cruz"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.6,
+          "registered": 89,
+          "active": 37
+        },
+        "behavioral_health": {
+          "participationRate": 27.4,
+          "registered": 73,
+          "active": 20
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 62,
+          "active": 22
+        },
+        "obgyn": {
+          "participationRate": 39.0,
+          "registered": 41,
+          "active": 16
+        },
+        "other_surgical": {
+          "participationRate": 30.2,
+          "registered": 53,
+          "active": 16
+        },
+        "pharmacy_dme": {
+          "participationRate": 73.3,
+          "registered": 30,
+          "active": 22
+        }
+      }
+    },
+    "Santa Rosa": {
+      "participationRate": 40.4,
+      "registered": 685,
+      "active": 277,
+      "population": 488863,
+      "counties": [
+        "Sonoma"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.5,
+          "registered": 176,
+          "active": 73
+        },
+        "behavioral_health": {
+          "participationRate": 27.6,
+          "registered": 145,
+          "active": 40
+        },
+        "dental": {
+          "participationRate": 35.5,
+          "registered": 121,
+          "active": 43
+        },
+        "obgyn": {
+          "participationRate": 38.8,
+          "registered": 80,
+          "active": 31
+        },
+        "other_surgical": {
+          "participationRate": 30.5,
+          "registered": 105,
+          "active": 32
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.4,
+          "registered": 58,
+          "active": 42
+        }
+      }
+    },
+    "Stockton": {
+      "participationRate": 32.3,
+      "registered": 902,
+      "active": 291,
+      "population": 836835,
+      "counties": [
+        "Alpine",
+        "Calaveras",
+        "San Joaquin"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.4,
+          "registered": 232,
+          "active": 96
+        },
+        "behavioral_health": {
+          "participationRate": 27.2,
+          "registered": 191,
+          "active": 52
+        },
+        "dental": {
+          "participationRate": 35.6,
+          "registered": 160,
+          "active": 57
+        },
+        "obgyn": {
+          "participationRate": 38.7,
+          "registered": 106,
+          "active": 41
+        },
+        "other_surgical": {
+          "participationRate": 31.2,
+          "registered": 138,
+          "active": 43
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.0,
+          "registered": 75,
+          "active": 54
+        }
+      }
+    },
+    "Ventura": {
+      "participationRate": 39.4,
+      "registered": 1120,
+      "active": 441,
+      "population": 839784,
+      "counties": [
+        "Ventura"
+      ],
+      "specialties": {
+        "primary_care": {
+          "participationRate": 41.3,
+          "registered": 288,
+          "active": 119
+        },
+        "behavioral_health": {
+          "participationRate": 27.1,
+          "registered": 236,
+          "active": 64
+        },
+        "dental": {
+          "participationRate": 35.9,
+          "registered": 198,
+          "active": 71
+        },
+        "obgyn": {
+          "participationRate": 38.6,
+          "registered": 132,
+          "active": 51
+        },
+        "other_surgical": {
+          "participationRate": 30.8,
+          "registered": 172,
+          "active": 53
+        },
+        "pharmacy_dme": {
+          "participationRate": 72.3,
+          "registered": 94,
+          "active": 68
+        }
+      }
+    }
+  },
+  "medicaid_population_source": "ACS 2022 5-Year Estimates, Table C27007 (Medicaid/Means-Tested Public Coverage by Sex by Age)"
+}

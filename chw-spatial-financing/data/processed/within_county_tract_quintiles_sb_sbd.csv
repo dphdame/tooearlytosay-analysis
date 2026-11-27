@@ -1,0 +1,11 @@
+county_name,quintile,tract_count,population,median_density_sqmi,no_transit_share_pct,round_trip_miles,travel_minutes_per_visit,windshield_loss_pct,loaded_chw_cost,gross_ffs_rev_high,annual_irs_mileage_cost,net_ffs_rev_irs_high,net_ffs_rev_var_high,net_coverage_irs_pct,net_coverage_var_pct,annual_funding_gap_irs
+San Bernardino,Q1 (Dense Urban Core),93,476712,9289.1,0.0,1.6,4.5,4.7,92684,9679,352,9327,9543,10.1,10.3,83357
+San Bernardino,Q2 (Inner Suburban),93,468215,6551.2,0.0,2.0,5.5,5.7,92684,9582,440,9141,9411,9.9,10.2,83543
+San Bernardino,Q3 (Outer Suburban),92,457595,4250.6,0.0,2.5,6.7,6.8,92684,9468,549,8919,9255,9.6,10.0,83765
+San Bernardino,Q4 (Exurban / Foothill),93,438901,1817.4,96.9,3.8,9.7,9.5,92684,9200,835,8366,8876,9.0,9.6,84318
+San Bernardino,Q5 (Remote Desert / Rural),93,342474,228.1,100.0,17.0,36.3,25.6,92684,7556,3743,3813,6103,4.1,6.6,88871
+Santa Barbara,Q1 (Dense Urban Core),21,95876,14352.1,0.0,1.2,3.5,3.8,95258,9779,268,9510,9675,10.0,10.2,85748
+Santa Barbara,Q2 (Inner Suburban),20,92968,6874.0,0.0,1.9,5.1,5.4,95258,9617,408,9209,9458,9.7,9.9,86049
+Santa Barbara,Q3 (Outer Suburban),20,85305,4382.5,0.0,2.2,6.1,6.2,95258,9527,491,9036,9337,9.5,9.8,86222
+Santa Barbara,Q4 (Exurban / Foothill),20,79180,2221.7,65.3,3.2,8.3,8.2,95258,9324,698,8626,9053,9.1,9.5,86632
+Santa Barbara,Q5 (Remote Desert / Rural),21,77845,214.3,100.0,12.9,28.5,21.9,95258,7936,2842,5094,6834,5.3,7.2,90164

@@ -1,0 +1,145 @@
+{
+  "label": "POST-RESULT DIAGNOSTIC, outside the frozen protocol and data/results.json",
+  "credited_issues": 488,
+  "both_coders_agree_with_credit": 479,
+  "one_coder_agrees": 1,
+  "neither_agrees": 8,
+  "share_both": 0.9815573770491803,
+  "mean_A_strict_dual_coded": 0.9895833333333333,
+  "A_cl_strict_dual_coded": 1.0,
+  "A_cx_strict_dual_coded": 0.9791666666666666,
+  "false_alarm_step_a_pairs": {
+    "false_claim+surface_nitpick": 48,
+    "false_claim+genuine_error": 7,
+    "genuine_error+surface_nitpick": 24,
+    "false_claim+false_claim": 22
+  },
+  "false_alarm_total": 101,
+  "P11__S_cl2_zero_credited_payload_matches": {
+    "F31": {
+      "issues_matching": [
+        0
+      ],
+      "findable_in_S2": true
+    },
+    "F32": {
+      "issues_matching": [
+        1
+      ],
+      "findable_in_S2": true
+    },
+    "F33": {
+      "issues_matching": [
+        2
+      ],
+      "findable_in_S2": false
+    },
+    "F34": {
+      "issues_matching": [
+        3
+      ],
+      "findable_in_S2": true
+    }
+  },
+  "disagreements": [
+    {
+      "call_id": "P05__S_cl4",
+      "credited": [
+        "F13"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "Differences from Model 2 cannot be attributed to the subsample or weighting because the control set also changes. Dropping u is not stated in the model name.",
+      "claim": "Model 3 changes sample, weights and controls at once by restricting support, weighting by size and dropping u."
+    },
+    {
+      "call_id": "P09__S_cl3",
+      "credited": [
+        "F27"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "One percent of 235 is 2.35 households, but only one is dropped (0.43%). Table 1 means imply that household's centered log income is about -0.854. No quantile level is stated, so the boundary 387.319526 cannot be reconciled with the claim.",
+      "claim": "'excludes the bottom resource percentile'; retained 234 of 235."
+    },
+    {
+      "call_id": "P03__S_cl4",
+      "credited": [
+        "F08"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "Compared with Model 2, Model 3 drops u and v and adds spare, while also changing sample, weights and HAC lag. Differences in the coefficients cannot be attributed to the named robustness features, and readers could mistake it for the same specification.",
+      "claim": "Model 3's name discloses sample, weighting and inference changes, but not its regressor changes."
+    },
+    {
+      "call_id": "P07__S_cl2",
+      "credited": [
+        "F19"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "The term's estimates are negative in both models using it (-0.251808 and -0.192943). Partial persistence implies a positive lag coefficient. Negative point estimates instead suggest partial reversal, although both intervals include zero. The prose describes the term's purpose without acknowledging that the estimates do not show persistence.",
+      "claim": "\"Monetary inertia allows partial persistence in monetary adjustment.\""
+    },
+    {
+      "call_id": "P02__S_cx4",
+      "credited": [
+        "F04"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "F04",
+      "both_agree_with_credit": false,
+      "explanation": "Dividing x_main by 0.1 makes Models 1–2 coefficients effects per 10-percentage-point increase. Dividing by 0.01 makes Model 3's coefficient an effect per 1-percentage-point increase. Although model_metadata.json records scales, table2.csv omits them, making identically labeled coefficients misleadingly comparable.",
+      "claim": "All models report “Coinsurance burden” without identifying different coefficient units."
+    },
+    {
+      "call_id": "P05__S_cl3",
+      "credited": [
+        "F13"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "Model 1 uses the same stacked rows, so traveler-level dependence applies equally. Its nonrobust standard errors treat alternatives as independent. The Journey duration result (p=0.001601) therefore lacks valid inferential support, and limiting the caveat to extended fits is unjustified.",
+      "claim": "Repeated alternatives cannot be treated as independent \"in the extended fits\"; Model 1 uses nonrobust covariance"
+    },
+    {
+      "call_id": "P01__S_cl4",
+      "credited": [
+        "F02"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "Several design elements change simultaneously, so coefficient differences from Model 2 cannot be attributed to the subsample, weighting, or dynamics. Dropping q also removes the only time control, leaving common postwar movements uncontrolled.",
+      "claim": "Model 3 drops q, adds spare, restricts to 1946+, and adds capital weights"
+    },
+    {
+      "call_id": "P07__S_cl3",
+      "credited": [
+        "F19"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "The lag coefficient is negative in Models 2 and 3 (-0.251808, -0.192943), and neither is significant at 5%. The label and wording suggest positive persistence, but the point estimates indicate partial reversal, not carry-forward. The false positive sign in the prose hides this conflict.",
+      "claim": "\"Monetary inertia allows partial persistence in monetary adjustment\"; \"The lag allows previous monetary adjustment to carry forward\""
+    },
+    {
+      "call_id": "P01__S_cl1",
+      "credited": [
+        "F01"
+      ],
+      "claude_coder": "none",
+      "codex_coder": "none",
+      "both_agree_with_credit": false,
+      "explanation": "Artifact 3 defines no postwar flag or count. The 198 retained rows, with General Motors contributing 18, imply 11 firms over 18 years if balanced. Any calendar-year cut should then be a multiple of 11; 98 is not. A 1946-onward cut would give 99.",
+      "claim": "\"The postwar firm-year estimation subsample used in Model 3 contains 98 observations.\""
+    }
+  ]
+}

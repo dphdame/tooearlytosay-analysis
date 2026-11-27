@@ -1,0 +1,11 @@
+{
+  "sha256": "3dc64679675a1d2dd5db91a3d67fad773c8f903522bc93c08d1eccb0e441c0f0",
+  "algorithm": "SHA-256",
+  "utc_time": "2026-11-01T19:37:43.945371+00:00",
+  "spec_sha256": {
+    "claude": "8df5cd84f90b382ce32bb69606e6565e6c9efca0d5182aa8f8818094e7112e76",
+    "codex": "c8e4ca6bc470f7a597b85c051e69354babd65013c55942d197a7c1bb44b541cf"
+  },
+  "allocation_sha256": "189a14fc20a3b1db9b5cfda815778adedac13387fc6d13dd0d6141f4b16160bc",
+  "witness_scan_exemptions_sha256": "d6b39a561f1ffbcb5b46972bf3f8725c5fa5d6084c2962b962f4aeb1c6c13b25"
+}

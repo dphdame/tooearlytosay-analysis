@@ -1,0 +1,112 @@
+{
+  "manifest_version": "2026-10-09",
+  "author": "Victoria Cholette",
+  "data_sources": {
+    "edd_monthly_series": {
+      "file": "01_data/raw/edd_pfl_monthly_2026-07.csv",
+      "date_range": "2004-07 through 2026-02",
+      "checksum": "71069dae7187a788c6a4f9860cf7c0c635c4a8188c4263c2086a63f641cbcd30"
+    },
+    "di_fund_forecast": {
+      "file": "01_data/raw/may-2026-di-fund-forecast.pdf",
+      "edition": "May 2026",
+      "checksum": "bda7b7755691cdcec350cfac265300cdc96ed1bbe16323b71e7c4bf9ff4b30fc"
+    }
+  },
+  "baseline_parameters": {
+    "year_2025_actual": {
+      "pfl_first_claims_paid": 325055,
+      "avg_weekly_benefit": 1090.0,
+      "sdi_disbursements_billions": 15.892,
+      "sdi_fund_balance_billions": 3.011,
+      "reserve_ratio": 0.189
+    },
+    "year_2026_forecast": {
+      "pfl_first_claims_paid": 330000,
+      "avg_weekly_benefit": 1165.0,
+      "sdi_disbursements_billions": 17.527,
+      "sdi_fund_balance_billions": 3.484,
+      "state_plan_taxable_wages_billions": 1371.5,
+      "sdi_contribution_rate": 0.013,
+      "reserve_ratio": 0.199
+    }
+  },
+  "expansion_scenarios_2026": {
+    "floor": {
+      "take_up_rate": 0.25,
+      "extensive_margin": 0.05,
+      "crowd_out": 0.5,
+      "expanded_claims": 346500,
+      "gross_benefits_millions": 403.7,
+      "gross_admin_cost_millions": 14.1,
+      "gross_public_outlays_millions": 417.8,
+      "gross_public_outlays_billions": 0.418,
+      "employer_crowd_out_offset_millions": 201.9,
+      "net_incremental_benefits_millions": 201.8,
+      "net_incremental_benefits_billions": 0.202,
+      "required_sdi_rate": 0.0133,
+      "required_sdi_rate_unrounded": 0.0133046,
+      "rate_increase_percentage_points": 0.03,
+      "rate_increase_percentage_points_unrounded": 0.03046,
+      "cost_per_100k_wages": 30.46
+    },
+    "expected": {
+      "take_up_rate": 0.35,
+      "extensive_margin": 0.12,
+      "crowd_out": 0.3,
+      "expanded_claims": 369600,
+      "gross_benefits_millions": 602.8,
+      "gross_admin_cost_millions": 21.1,
+      "gross_public_outlays_millions": 623.9,
+      "gross_public_outlays_billions": 0.624,
+      "employer_crowd_out_offset_millions": 180.8,
+      "net_incremental_benefits_millions": 422.0,
+      "net_incremental_benefits_billions": 0.422,
+      "required_sdi_rate": 0.01345,
+      "required_sdi_rate_unrounded": 0.0134549,
+      "rate_increase_percentage_points": 0.045,
+      "rate_increase_percentage_points_unrounded": 0.04549,
+      "cost_per_100k_wages": 45.49
+    },
+    "ceiling": {
+      "take_up_rate": 1.0,
+      "extensive_margin": 0.2,
+      "crowd_out": 0.0,
+      "expanded_claims": 396000,
+      "gross_benefits_millions": 1845.4,
+      "gross_admin_cost_millions": 64.6,
+      "gross_public_outlays_millions": 1910.0,
+      "gross_public_outlays_billions": 1.91,
+      "employer_crowd_out_offset_millions": 0.0,
+      "net_incremental_benefits_millions": 1845.4,
+      "net_incremental_benefits_billions": 1.845,
+      "required_sdi_rate": 0.01439,
+      "required_sdi_rate_unrounded": 0.0143926,
+      "rate_increase_percentage_points": 0.139,
+      "rate_increase_percentage_points_unrounded": 0.13926,
+      "cost_per_100k_wages": 139.26
+    }
+  },
+  "six_year_cumulative_outlays_billions": {
+    "floor": 2.688,
+    "expected": 4.013,
+    "ceiling": 12.286
+  },
+  "six_year_cumulative_net_benefits_billions": {
+    "floor": 1.298,
+    "expected": 2.714,
+    "ceiling": 11.87
+  },
+  "reserve_adequacy_benchmarks": {
+    "edd_target_range": [
+      0.25,
+      0.5
+    ],
+    "status": "Operational adequate reserve rate target under UIC \u00a7984 formula mechanics (not statutory minimum)",
+    "current_baseline_forecast_below_target": true,
+    "years_below_target_in_baseline": [
+      2025,
+      2026
+    ]
+  }
+}

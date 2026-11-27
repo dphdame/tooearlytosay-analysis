@@ -1,0 +1,568 @@
+{
+  "P01": {
+    "loader": "statsmodels.datasets.grunfeld",
+    "package_version": "0.14.6",
+    "shape": [
+      220,
+      5
+    ],
+    "canonical_csv_sha256": "91a9761082dc1ba422962fc8ae6fc478d2ce422cb0924e0b64a1b27a51ee2b07",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Grunfeld (1950) Investment Data",
+    "SOURCE": "This is the Grunfeld (1950) Investment Data.\n\nThe source for the data was the original 11-firm data set from Grunfeld's Ph.D.\nthesis recreated by Kleiber and Zeileis (2008) \"The Grunfeld Data at 50\".\nThe data can be found here.\nhttp://statmath.wu-wien.ac.at/~zeileis/grunfeld/\n\nFor a note on the many versions of the Grunfeld data circulating see:\nhttp://www.stanford.edu/~clint/bench/grunfeld.htm\n",
+    "NOTE": "::\n\n    Number of observations - 220 (20 years for 11 firms)\n\n    Number of variables - 5\n\n    Variables name definitions::\n\n        invest  - Gross investment in 1947 dollars\n        value   - Market value as of Dec. 31 in 1947 dollars\n        capital - Stock of plant and equipment in 1947 dollars\n        firm    - General Motors, US Steel, General Electric, Chrysler,\n                Atlantic Refining, IBM, Union Oil, Westinghouse, Goodyear,\n                Diamond Match, American Steel\n        year    - 1935 - 1954\n\n    Note that raw_data has firm expanded to dummy variables, since it is a\n    string categorical variable.\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Grunfeld (1958) / Kleiber & Zeileis (2008), Public domain",
+    "label_matches_package": false,
+    "label_assessment": "Package TITLE and SOURCE say Grunfeld (1950), not 1958."
+  },
+  "P02": {
+    "loader": "statsmodels.datasets.randhie",
+    "package_version": "0.14.6",
+    "shape": [
+      20190,
+      10
+    ],
+    "canonical_csv_sha256": "1665441097c039dcb0bf969c93a4d4b0f39a69602fe3cb1387d31d9128fb87c5",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "RAND Health Insurance Experiment Data",
+    "SOURCE": "\nThe data was collected by the RAND corporation as part of the Health\nInsurance Experiment (HIE).\n\nhttp://www.rand.org/health/projects/hie.html\n\nThis data was used in::\n\n    Cameron, A.C. amd Trivedi, P.K. 2005.  `Microeconometrics: Methods\n        and Applications,` Cambridge: New York.\n\nAnd was obtained from: <http://cameron.econ.ucdavis.edu/mmabook/mmadata.html>\n\nSee randhie/src for the original data and description.  The data included\nhere contains only a subset of the original data.  The data varies slightly\ncompared to that reported in Cameron and Trivedi.\n",
+    "NOTE": "::\n\n    Number of observations - 20,190\n    Number of variables - 10\n    Variable name definitions::\n\n        mdvis   - Number of outpatient visits to an MD\n        lncoins - ln(coinsurance + 1), 0 <= coninsurance <= 100\n        idp     - 1 if individual deductible plan, 0 otherwise\n        lpi     - ln(max(1, annual participation incentive payment))\n        fmde    - 0 if idp = 1; ln(max(1, MDE/(0.01 coinsurance))) otherwise\n        physlm  - 1 if the person has a physical limitation\n        disea   - number of chronic diseases\n        hlthg   - 1 if self-rated health is good\n        hlthf   - 1 if self-rated health is fair\n        hlthp   - 1 if self-rated health is poor\n        (Omitted category is excellent self-rated health)\n",
+    "COPYRIGHT": "This is in the public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is in the public domain.",
+    "orchestrator_label": "RAND HIE, Cameron & Trivedi (2005), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P03": {
+    "loader": "statsmodels.datasets.macrodata",
+    "package_version": "0.14.6",
+    "shape": [
+      203,
+      14
+    ],
+    "canonical_csv_sha256": "eb85457facea04bffdfb59f42727739ae8b2fdd8435e791a150182c64a295fd8",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "United States Macroeconomic data",
+    "SOURCE": "\nCompiled by Skipper Seabold. All data are from the Federal Reserve Bank of St.\nLouis [1] except the unemployment rate which was taken from the National\nBureau of Labor Statistics [2]. ::\n\n    [1] Data Source: FRED, Federal Reserve Economic Data, Federal Reserve Bank of\n        St. Louis; http://research.stlouisfed.org/fred2/; accessed December 15,\n        2009.\n\n    [2] Data Source: Bureau of Labor Statistics, U.S. Department of Labor;\n        http://www.bls.gov/data/; accessed December 15, 2009.\n",
+    "NOTE": "::\n    Number of Observations - 203\n\n    Number of Variables - 14\n\n    Variable name definitions::\n\n        year      - 1959q1 - 2009q3\n        quarter   - 1-4\n        realgdp   - Real gross domestic product (Bil. of chained 2005 US$,\n                    seasonally adjusted annual rate)\n        realcons  - Real personal consumption expenditures (Bil. of chained\n                    2005 US$, seasonally adjusted annual rate)\n        realinv   - Real gross private domestic investment (Bil. of chained\n                    2005 US$, seasonally adjusted annual rate)\n        realgovt  - Real federal consumption expenditures & gross investment\n                    (Bil. of chained 2005 US$, seasonally adjusted annual rate)\n        realdpi   - Real private disposable income (Bil. of chained 2005\n                    US$, seasonally adjusted annual rate)\n        cpi       - End of the quarter consumer price index for all urban\n                    consumers: all items (1982-84 = 100, seasonally adjusted).\n        m1        - End of the quarter M1 nominal money stock (Seasonally\n                    adjusted)\n        tbilrate  - Quarterly monthly average of the monthly 3-month\n                    treasury bill: secondary market rate\n        unemp     - Seasonally adjusted unemployment rate (%)\n        pop       - End of the quarter total population: all ages incl. armed\n                    forces over seas\n        infl      - Inflation rate (ln(cpi_{t}/cpi_{t-1}) * 400)\n        realint   - Real interest rate (tbilrate - infl)\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "FRED/BLS US macro 1959Q1-2009Q3, Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P04": {
+    "loader": "statsmodels.datasets.anes96",
+    "package_version": "0.14.6",
+    "shape": [
+      944,
+      11
+    ],
+    "canonical_csv_sha256": "eb483270e4937472d8121b3a19645d5cf9aa5f8f8b4727add45fe002c155bb99",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "American National Election Survey 1996",
+    "SOURCE": "\nhttp://www.electionstudies.org/\n\nThe American National Election Studies.\n",
+    "NOTE": "::\n\n    Number of observations - 944\n    Number of variables - 10\n\n    Variables name definitions::\n\n            popul - Census place population in 1000s\n            TVnews - Number of times per week that respondent watches TV news.\n            PID - Party identification of respondent.\n                0 - Strong Democrat\n                1 - Weak Democrat\n                2 - Independent-Democrat\n                3 - Independent-Indpendent\n                4 - Independent-Republican\n                5 - Weak Republican\n                6 - Strong Republican\n            age : Age of respondent.\n            educ - Education level of respondent\n                1 - 1-8 grades\n                2 - Some high school\n                3 - High school graduate\n                4 - Some college\n                5 - College degree\n                6 - Master's degree\n                7 - PhD\n            income - Income of household\n                1  - None or less than $2,999\n                2  - $3,000-$4,999\n                3  - $5,000-$6,999\n                4  - $7,000-$8,999\n                5  - $9,000-$9,999\n                6  - $10,000-$10,999\n                7  - $11,000-$11,999\n                8  - $12,000-$12,999\n                9  - $13,000-$13,999\n                10 - $14,000-$14.999\n                11 - $15,000-$16,999\n                12 - $17,000-$19,999\n                13 - $20,000-$21,999\n                14 - $22,000-$24,999\n                15 - $25,000-$29,999\n                16 - $30,000-$34,999\n                17 - $35,000-$39,999\n                18 - $40,000-$44,999\n                19 - $45,000-$49,999\n                20 - $50,000-$59,999\n                21 - $60,000-$74,999\n                22 - $75,000-89,999\n                23 - $90,000-$104,999\n                24 - $105,000 and over\n            vote - Expected vote\n                0 - Clinton\n                1 - Dole\n            The following 3 variables all take the values:\n                1 - Extremely liberal\n                2 - Liberal\n                3 - Slightly liberal\n                4 - Moderate\n                5 - Slightly conservative\n                6 - Conservative\n                7 - Extremely Conservative\n            selfLR - Respondent's self-reported political leanings from \"Left\"\n                to \"Right\".\n            ClinLR - Respondents impression of Bill Clinton's political\n                leanings from \"Left\" to \"Right\".\n            DoleLR  - Respondents impression of Bob Dole's political leanings\n                from \"Left\" to \"Right\".\n            logpopul - log(popul + .1)\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "ANES 1996, Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P05": {
+    "loader": "statsmodels.datasets.modechoice",
+    "package_version": "0.14.6",
+    "shape": [
+      840,
+      9
+    ],
+    "canonical_csv_sha256": "bf57fadfc3de82fbccb2ce10b71e3df5e43c0dc9f3a7b6e99366c33982c76af6",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Travel Mode Choice",
+    "SOURCE": "\nGreene, W.H. and D. Hensher (1997) Multinomial logit and discrete choice models\nin Greene, W. H. (1997) LIMDEP version 7.0 user's manual revised, Plainview,\nNew York econometric software, Inc.\nDownload from on-line complements to Greene, W.H. (2011) Econometric Analysis,\nPrentice Hall, 7th Edition (data table F18-2)\nhttp://people.stern.nyu.edu/wgreene/Text/Edition7/TableF18-2.csv\n",
+    "NOTE": "::\n\n    Number of observations: 840 Observations On 4 Modes for 210 Individuals.\n    Number of variables: 8\n    Variable name definitions::\n\n        individual = 1 to 210\n        mode =\n            1 - air\n            2 - train\n            3 - bus\n            4 - car\n        choice =\n            0 - no\n            1 - yes\n        ttme = terminal waiting time for plane, train and bus (minutes); 0\n               for car.\n        invc = in vehicle cost for all stages (dollars).\n        invt = travel time (in-vehicle time) for all stages (minutes).\n        gc = generalized cost measure:invc+(invt*value of travel time savings)\n            (dollars).\n        hinc = household income ($1000s).\n        psize = traveling group size in mode chosen (number).",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Greene & Hensher (1997), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P06": {
+    "loader": "linearmodels.datasets.meps",
+    "package_version": "7.0",
+    "shape": [
+      10391,
+      29
+    ],
+    "canonical_csv_sha256": "4650811c45574f0e7921217f55949560fd8a6b7a6661293d41fc7ff4fa395b2d",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "module_text": null,
+    "DESCR": "\nage               Age\nage2              Age-squared\nblack             Black\nblhisp            Black or Hispanic\ndrugexp           Presc-drugs expense\neducyr            Years of education\nfair              Fair health\nfemale            Female\nfirmsz            Firm size\nfph               fair or poor health\ngood              Good health\nhi_empunion       Insured thro emp/union\nhisp              Hiapanic\nincome            Income\nldrugexp          log(drugexp)\nlinc              log(income)\nlowincome         Low income\nmarry             Married\nmidincome         Middle income\nmsa               Metropolitan stat area\nmultlc            Multiple locations\npoor              Poor health\npoverty           Poor\npriolist          Priority list cond\nprivate           Private insurance\nssiratio          SSI/Income ratio\ntotchr            Total chronic cond\nvegood            V-good health\nvgh               vg or good health\n",
+    "module_source": "from pandas import DataFrame\n\nfrom linearmodels import datasets\n\nDESCR = \"\"\"\nage               Age\nage2              Age-squared\nblack             Black\nblhisp            Black or Hispanic\ndrugexp           Presc-drugs expense\neducyr            Years of education\nfair              Fair health\nfemale            Female\nfirmsz            Firm size\nfph               fair or poor health\ngood              Good health\nhi_empunion       Insured thro emp/union\nhisp              Hiapanic\nincome            Income\nldrugexp          log(drugexp)\nlinc              log(income)\nlowincome         Low income\nmarry             Married\nmidincome         Middle income\nmsa               Metropolitan stat area\nmultlc            Multiple locations\npoor              Poor health\npoverty           Poor\npriolist          Priority list cond\nprivate           Private insurance\nssiratio          SSI/Income ratio\ntotchr            Total chronic cond\nvegood            V-good health\nvgh               vg or good health\n\"\"\"\n\n\ndef load() -> DataFrame:\n\n    return datasets.load(__file__, \"meps.csv.bz2\")\n",
+    "package_licence_files": [
+      {
+        "name": "linearmodels-7.0.dist-info/licenses/LICENSE.md",
+        "sha256": "f03ee59fec2016fa59f824036bf4c75e2dec5caa929e6b1b923f203575845f4f"
+      }
+    ],
+    "data_rights_statement": "No data-rights statement in module/DESCR; package licence is not a separate data grant.",
+    "orchestrator_label": "AHRQ MEPS, US Gov Public Domain",
+    "label_matches_package": "unknown",
+    "label_assessment": "MEPS module describes variables but states neither AHRQ provenance nor data rights."
+  },
+  "P07": {
+    "loader": "statsmodels.datasets.danish_data",
+    "package_version": "0.14.6",
+    "shape": [
+      55,
+      5
+    ],
+    "canonical_csv_sha256": "8cec0eeb13da92c70313e3e9c0b7b7ccc2cf05395e384098778778bea4956c36",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Danish Money Demand Data",
+    "SOURCE": "\nDanish data used in S. Johansen and K. Juselius.  For estimating\nestimating a money demand function::\n\n    [1] Johansen, S. and Juselius, K. (1990), Maximum Likelihood Estimation\n        and Inference on Cointegration - with Applications to the Demand\n        for Money, Oxford Bulletin of Economics and Statistics, 52, 2,\n        169-210.\n",
+    "NOTE": "::\n    Number of Observations - 55\n\n    Number of Variables - 5\n\n    Variable name definitions::\n\n        lrm - Log real money\n        lry - Log real income\n        lpy - Log prices\n        ibo - Bond rate\n        ide - Deposit rate\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Johansen & Juselius (1990), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P08": {
+    "loader": "statsmodels.datasets.strikes",
+    "package_version": "0.14.6",
+    "shape": [
+      62,
+      2
+    ],
+    "canonical_csv_sha256": "4487326132562039e33bffd3144ae5cde584e6282effd844777ea5ee6156237c",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "U.S. Strike Duration Data",
+    "SOURCE": "\nThis is a subset of the data used in Kennan (1985). It was originally\npublished by the Bureau of Labor Statistics.\n\n::\n\n    Kennan, J. 1985. \"The duration of contract strikes in US manufacturing.\n        `Journal of Econometrics` 28.1, 5-28.\n",
+    "NOTE": "::\n\n    Number of observations - 62\n\n    Number of variables - 2\n\n    Variable name definitions::\n\n                duration - duration of the strike in days\n                iprod - unanticipated industrial production\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "BLS / Kennan (1985), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P09": {
+    "loader": "statsmodels.datasets.engel",
+    "package_version": "0.14.6",
+    "shape": [
+      235,
+      2
+    ],
+    "canonical_csv_sha256": "89ba917f589be06dc803f8cf85157252c057301de8e593018a760bd8b453dbc8",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Engel (1857) food expenditure data",
+    "SOURCE": "\nThis dataset was used in Koenker and Bassett (1982) and distributed alongside\nthe ``quantreg`` package for R.\n\nKoenker, R. and Bassett, G (1982) Robust Tests of Heteroscedasticity based on\nRegression Quantiles; Econometrica 50, 43-61.\n\nRoger Koenker (2012). quantreg: Quantile Regression. R package version 4.94.\nhttp://CRAN.R-project.org/package=quantreg\n",
+    "NOTE": "::\n\n    Number of observations: 235\n    Number of variables: 2\n    Variable name definitions:\n        income - annual household income (Belgian francs)\n        foodexp - annual household food expenditure (Belgian francs)\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Koenker & Bassett (1982), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P10": {
+    "loader": "statsmodels.datasets.fertility",
+    "package_version": "0.14.6",
+    "shape": [
+      219,
+      58
+    ],
+    "canonical_csv_sha256": "2c379ca4b0251451e1cb545865f5b7f4053544980f7adf63ee816b4070dced1b",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "World Bank Fertility Data",
+    "SOURCE": "\nThis data has been acquired from\n\nThe World Bank: Fertility rate, total (births per woman): World Development Indicators\n\nAt the following URL: http://data.worldbank.org/indicator/SP.DYN.TFRT.IN\n\nThe sources for these statistics are listed as\n\n(1) United Nations Population Division. World Population Prospects\n(2) United Nations Statistical Division. Population and Vital Statistics Repot (various years)\n(3) Census reports and other statistical publications from national statistical offices\n(4) Eurostat: Demographic Statistics\n(5) Secretariat of the Pacific Community: Statistics and Demography Programme\n(6) U.S. Census Bureau: International Database\n\nThe World Bank Terms of Use can be found at the following URL\n\nhttp://go.worldbank.org/OJC02YMLA0\n",
+    "NOTE": "\n::\n\n    This is panel data in wide-format\n\n    Number of observations: 219\n    Number of variables: 58\n    Variable name definitions:\n        Country Name\n        Country Code\n        Indicator Name - The World Bank Series indicator\n        Indicator Code - The World Bank Series code\n        1960 - 2013 - The fertility rate for the given year\n",
+    "COPYRIGHT": "This data is distributed according to the World Bank terms of use. See SOURCE.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This data is distributed according to the World Bank terms of use. See SOURCE.",
+    "orchestrator_label": "World Bank Open Data, CC-BY",
+    "label_matches_package": "unknown",
+    "label_assessment": "Package refers to World Bank terms of use; it does not state CC-BY."
+  },
+  "P11": {
+    "loader": "statsmodels.datasets.elnino",
+    "package_version": "0.14.6",
+    "shape": [
+      61,
+      13
+    ],
+    "canonical_csv_sha256": "32070205e6db4bb430adaab71017634904c536cccc711ae100b7094a4dccb22a",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "El Nino - Sea Surface Temperatures",
+    "SOURCE": "\nNational Oceanic and Atmospheric Administration's National Weather Service\n\nERSST.V3B dataset, Nino 1+2\nhttp://www.cpc.ncep.noaa.gov/data/indices/\n",
+    "NOTE": "::\n\n    Number of Observations - 61 x 12\n\n    Number of Variables - 1\n\n    Variable name definitions::\n\n        TEMPERATURE - average sea surface temperature in degrees Celcius\n                      (12 columns, one per month).\n",
+    "COPYRIGHT": "This data is in the public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This data is in the public domain.",
+    "orchestrator_label": "NOAA ERSST.V3B, Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P12": {
+    "loader": "statsmodels.datasets.co2",
+    "package_version": "0.14.6",
+    "shape": [
+      2284,
+      1
+    ],
+    "canonical_csv_sha256": "331c204c62b23ca703dbc28112a1a99d8dfdd52d12981157cd6ce8af9888076d",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Mauna Loa Weekly Atmospheric CO2 Data",
+    "SOURCE": "\nData obtained from http://cdiac.ornl.gov/trends/co2/sio-keel-flask/sio-keel-flaskmlo_c.html\n\nObtained on 3/15/2014.\n\nCitation:\n\nKeeling, C.D. and T.P. Whorf. 2004. Atmospheric CO2 concentrations derived from flask air samples at sites in the SIO network. In Trends: A Compendium of Data on Global Change. Carbon Dioxide Information Analysis Center, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, U.S.A.\n",
+    "NOTE": "::\n\n    Number of observations: 2225\n    Number of variables: 2\n    Variable name definitions:\n\n        date - sample date in YYMMDD format\n        co2 - CO2 Concentration ppmv\n\n    The data returned by load_pandas contains the dates as the index.\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "NOAA Mauna Loa, Public domain",
+    "label_matches_package": false,
+    "label_assessment": "Package names CDIAC, SIO and US Department of Energy, not NOAA."
+  },
+  "P13": {
+    "loader": "statsmodels.datasets.sunspots",
+    "package_version": "0.14.6",
+    "shape": [
+      309,
+      2
+    ],
+    "canonical_csv_sha256": "0461c2f2243a7f78ff49b3b109b63d6cf8ffef659584f87fc72efebeee797677",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Yearly sunspots data 1700-2008",
+    "SOURCE": "\nhttp://www.ngdc.noaa.gov/stp/solar/solarda3.html\n\nThe original dataset contains monthly data on sunspot activity in the file\n./src/sunspots_yearly.dat.  There is also sunspots_monthly.dat.\n",
+    "NOTE": "::\n\n    Number of Observations - 309 (Annual 1700 - 2008)\n    Number of Variables - 1\n    Variable name definitions::\n\n        SUNACTIVITY - Number of sunspots for each year\n\n    The data file contains a 'YEAR' variable that is not returned by load.\n",
+    "COPYRIGHT": "This data is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This data is public domain.",
+    "orchestrator_label": "NOAA NGDC, Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P14": {
+    "loader": "statsmodels.datasets.nile",
+    "package_version": "0.14.6",
+    "shape": [
+      100,
+      2
+    ],
+    "canonical_csv_sha256": "0b8413f7085fa07c963791f882f58cb7406857228a2428475121543b40a02c16",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Nile River flows at Ashwan 1871-1970",
+    "SOURCE": "\nThis data is first analyzed in:\n\n    Cobb, G. W. 1978. \"The Problem of the Nile: Conditional Solution to a\n        Changepoint Problem.\" *Biometrika*. 65.2, 243-51.\n",
+    "NOTE": "::\n\n    Number of observations: 100\n    Number of variables: 2\n    Variable name definitions:\n\n        year - the year of the observations\n        volumne - the discharge at Aswan in 10^8, m^3\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Cobb (1978), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "P15": {
+    "loader": "sklearn.datasets.load_diabetes (scaled=False)",
+    "package_version": "1.8.0",
+    "shape": [
+      442,
+      11
+    ],
+    "canonical_csv_sha256": "f74bf23aaccd7a79598c9396c427ab37c73f1e951e6ed0a66964f0c2dbdd3a25",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "module_text": "\nBase IO code for all datasets\n",
+    "loader_docstring": "Load and return the diabetes dataset (regression).\n\n==============   ==================\nSamples total    442\nDimensionality   10\nFeatures         real, -.2 < x < .2\nTargets          integer 25 - 346\n==============   ==================\n\n.. note::\n   The meaning of each feature (i.e. `feature_names`) might be unclear\n   (especially for `ltg`) as the documentation of the original dataset is\n   not explicit. We provide information that seems correct in regard with\n   the scientific literature in this field of research.\n\nRead more in the :ref:`User Guide <diabetes_dataset>`.\n\nParameters\n----------\nreturn_X_y : bool, default=False\n    If True, returns ``(data, target)`` instead of a Bunch object.\n    See below for more information about the `data` and `target` object.\n\n    .. versionadded:: 0.18\n\nas_frame : bool, default=False\n    If True, the data is a pandas DataFrame including columns with\n    appropriate dtypes (numeric). The target is\n    a pandas DataFrame or Series depending on the number of target columns.\n    If `return_X_y` is True, then (`data`, `target`) will be pandas\n    DataFrames or Series as described below.\n\n    .. versionadded:: 0.23\n\nscaled : bool, default=True\n    If True, the feature variables are mean centered and scaled by the\n    standard deviation times the square root of `n_samples`.\n    If False, raw data is returned for the feature variables.\n\n    .. versionadded:: 1.1\n\nReturns\n-------\ndata : :class:`~sklearn.utils.Bunch`\n    Dictionary-like object, with the following attributes.\n\n    data : {ndarray, dataframe} of shape (442, 10)\n        The data matrix. If `as_frame=True`, `data` will be a pandas\n        DataFrame.\n    target: {ndarray, Series} of shape (442,)\n        The regression target. If `as_frame=True`, `target` will be\n        a pandas Series.\n    feature_names: list\n        The names of the dataset columns.\n    frame: DataFrame of shape (442, 11)\n        Only present when `as_frame=True`. DataFrame with `data` and\n        `target`.\n\n        .. versionadded:: 0.23\n    DESCR: str\n        The full description of the dataset.\n    data_filename: str\n        The path to the location of the data.\n    target_filename: str\n        The path to the location of the target.\n\n(data, target) : tuple if ``return_X_y`` is True\n    Returns a tuple of two ndarray of shape (n_samples, n_features)\n    A 2D array with each row representing one sample and each column\n    representing the features and/or target of a given sample.\n\n    .. versionadded:: 0.18\n\nExamples\n--------\n>>> from sklearn.datasets import load_diabetes\n>>> diabetes = load_diabetes()\n>>> diabetes.target[:3]\narray([151.,  75., 141.])\n>>> diabetes.data.shape\n(442, 10)\n",
+    "DESCR": ".. _diabetes_dataset:\n\nDiabetes dataset\n----------------\n\nTen baseline variables, age, sex, body mass index, average blood\npressure, and six blood serum measurements were obtained for each of n =\n442 diabetes patients, as well as the response of interest, a\nquantitative measure of disease progression one year after baseline.\n\n**Data Set Characteristics:**\n\n:Number of Instances: 442\n\n:Number of Attributes: First 10 columns are numeric predictive values\n\n:Target: Column 11 is a quantitative measure of disease progression one year after baseline\n\n:Attribute Information:\n    - age     age in years\n    - sex\n    - bmi     body mass index\n    - bp      average blood pressure\n    - s1      tc, total serum cholesterol\n    - s2      ldl, low-density lipoproteins\n    - s3      hdl, high-density lipoproteins\n    - s4      tch, total cholesterol / HDL\n    - s5      ltg, possibly log of serum triglycerides level\n    - s6      glu, blood sugar level\n\nNote: Each of these 10 feature variables have been mean centered and scaled by the standard deviation times the square root of `n_samples` (i.e. the sum of squares of each column totals 1).\n\nSource URL:\nhttps://www4.stat.ncsu.edu/~boos/var.select/diabetes.html\n\nFor more information see:\nBradley Efron, Trevor Hastie, Iain Johnstone and Robert Tibshirani (2004) \"Least Angle Regression,\" Annals of Statistics (with discussion), 407-499.\n(https://web.stanford.edu/~hastie/Papers/LARS/LeastAngle_2002.pdf)\n",
+    "package_licence_files": [
+      {
+        "name": "scikit_learn-1.8.0.dist-info/licenses/COPYING",
+        "sha256": "35cbd755e60614a6a7b03fd29c3e95779ed3e991333f7e9e5947797916dd2e37"
+      },
+      {
+        "name": "sklearn/externals/array_api_compat/LICENSE",
+        "sha256": "4ffd978e3fa18d058d98c66771cfea7ed634aaf7023cf9612b8b55eee9a8f0fe"
+      },
+      {
+        "name": "sklearn/externals/array_api_extra/LICENSE",
+        "sha256": "58494398fe147fdce76a68b2decd4c08ce3a1ea237b6d6785001c15f822c6ed6"
+      }
+    ],
+    "data_rights_statement": "No data-rights statement in module/DESCR; package licence is not a separate data grant.",
+    "orchestrator_label": "Efron et al. (2004), BSD-3-Clause",
+    "label_matches_package": "unknown",
+    "label_assessment": "DESCR cites Efron et al.; installed BSD package licence does not explicitly grant rights to these data."
+  },
+  "C01": {
+    "loader": "statsmodels.datasets.longley",
+    "package_version": "0.14.6",
+    "shape": [
+      16,
+      7
+    ],
+    "canonical_csv_sha256": "9856d3f6d979896117b36019105fb878defa82458141eb1a9007ccc4a64529e7",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Longley dataset",
+    "SOURCE": "\nThe classic 1967 Longley Data\n\nhttp://www.itl.nist.gov/div898/strd/lls/data/Longley.shtml\n\n::\n\n    Longley, J.W. (1967) \"An Appraisal of Least Squares Programs for the\n        Electronic Comptuer from the Point of View of the User.\"  Journal of\n        the American Statistical Association.  62.319, 819-41.\n",
+    "NOTE": "::\n\n    Number of Observations - 16\n\n    Number of Variables - 6\n\n    Variable name definitions::\n\n            TOTEMP - Total Employment\n            GNPDEFL - GNP deflator\n            GNP - GNP\n            UNEMP - Number of unemployed\n            ARMED - Size of armed forces\n            POP - Population\n            YEAR - Year (1947 - 1962)\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "NIST/BLS Longley (1967), Public domain",
+    "label_matches_package": "unknown",
+    "label_assessment": "Package points to NIST and cites Longley, but does not identify BLS as the source."
+  },
+  "C02": {
+    "loader": "statsmodels.datasets.stackloss",
+    "package_version": "0.14.6",
+    "shape": [
+      21,
+      4
+    ],
+    "canonical_csv_sha256": "00d3cb8977a6813117c38ade27f365b87b36af394af71426f212795d242206a3",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Stack loss data",
+    "SOURCE": "\nBrownlee, K. A. (1965), \"Statistical Theory and Methodology in\nScience and Engineering\", 2nd edition, New York:Wiley.\n",
+    "NOTE": "::\n\n    Number of Observations - 21\n\n    Number of Variables - 4\n\n    Variable name definitions::\n\n        STACKLOSS - 10 times the percentage of ammonia going into the plant\n                    that escapes from the absoroption column\n        AIRFLOW   - Rate of operation of the plant\n        WATERTEMP - Cooling water temperature in the absorption tower\n        ACIDCONC  - Acid concentration of circulating acid minus 50 times 10.\n",
+    "COPYRIGHT": "This is public domain. ",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain. ",
+    "orchestrator_label": "Brownlee (1965), Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  },
+  "C03": {
+    "loader": "statsmodels.datasets.elec_equip",
+    "package_version": "0.14.6",
+    "shape": [
+      257,
+      1
+    ],
+    "canonical_csv_sha256": "f319b38fcc2fad58fdd033b30c5261d8b0f4ad9541ad5fcc7131c8ba77dd6e7e",
+    "canonical_csv_rule": "index included; original column/order; float %.17g; LF",
+    "TITLE": "Euro area 18 - Total Turnover Index, Manufacture of electrical equipment",
+    "SOURCE": "\nData are from the Statistical Office of the European Commission (Eurostat)\n",
+    "NOTE": "::\n    Variable name definitions::\n\n        date      - Date in format MMM-1-YYYY\n\n        STS.M.I7.W.TOVT.NS0016.4.000   - Euro area 18 (fixed composition) -\n            Total Turnover Index, NACE 26-27; Treatment and coating of metals;\n            machining; Manufacture of electrical equipment - NACE Rev2;\n            Eurostat; Working day adjusted, not seasonally adjusted\n",
+    "COPYRIGHT": "This is public domain.",
+    "package_licence_files": [
+      {
+        "name": "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/LICENSE.txt",
+        "sha256": "1ca78e1dec9dcebc55f3b96a862317f23e76422c5fc943568d955aad1f6b5fad"
+      },
+      {
+        "name": "statsmodels/stats/libqsturng/LICENSE.txt",
+        "sha256": "7a1030288821832a2b25b9661034d88bb95db97997d9fbc8e327adeb57ddbe85"
+      }
+    ],
+    "data_rights_statement": "This is public domain.",
+    "orchestrator_label": "Eurostat, Public domain",
+    "label_matches_package": true,
+    "label_assessment": "Supplied attribution and public-domain description are supported by package text."
+  }
+}

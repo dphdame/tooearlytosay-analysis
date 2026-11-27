@@ -1,0 +1,330 @@
+{
+  "source": "/Users/vserver/code/tooearlytosay-analysis/token-scaling-econometric-audit/data/key_vault/clean_baselines/dataset_provenance.json",
+  "source_sha256": "ff6ee397bdf26ea3d97646dfb022397c6cd0f478da1737edeb243884074bc575",
+  "packets": {
+    "P01": {
+      "publication_years_from_package_text": [
+        1950,
+        2008
+      ],
+      "earliest_year": 1950,
+      "era": "before_1980",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "75db03717b47ae9945155ed77c4365741689450afee888a55c07a3a3ca2bd71d",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P02": {
+      "publication_years_from_package_text": [
+        2005
+      ],
+      "earliest_year": 2005,
+      "era": "2000_on",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "5f777b0ddbd12f90a32d79411ed9164faa476d39625aa81daf2883b3fc465930",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P03": {
+      "publication_years_from_package_text": [
+        2009
+      ],
+      "earliest_year": 2009,
+      "era": "2000_on",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "02a24ddeb6a790d6ce9c4cdd2c46b7b650b4606efacdb9cb85132d8ca9cbfdc8",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P04": {
+      "publication_years_from_package_text": [
+        1996
+      ],
+      "earliest_year": 1996,
+      "era": "1980_1999",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "ef0d202c0d05f26bb5706f21224352d57a07b67d9bf222a2273176310c768589",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P05": {
+      "publication_years_from_package_text": [
+        1997,
+        2011
+      ],
+      "earliest_year": 1997,
+      "era": "1980_1999",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "fc8ac0b195b4b6ae612cb584ed06cc3a9e414c96febadaa395a53f09a0726899",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P06": {
+      "publication_years_from_package_text": [],
+      "earliest_year": null,
+      "era": "unknown",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "43a6e46d7c4dafb7d13b8f7e4a7b9932b6aeb440b1cf23163b1761907fcc0989",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P07": {
+      "publication_years_from_package_text": [
+        1990
+      ],
+      "earliest_year": 1990,
+      "era": "1980_1999",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "2a6ab431ca53d78eef09c8b4fe678bbba58e76ff1239a8100224984d47ee650a",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P08": {
+      "publication_years_from_package_text": [
+        1985
+      ],
+      "earliest_year": 1985,
+      "era": "1980_1999",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "5f01a68eb0e8a565ffef9551aa7708b422e1b51b388ed292a71b937f22ae3844",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P09": {
+      "publication_years_from_package_text": [
+        1857,
+        1982,
+        2012
+      ],
+      "earliest_year": 1857,
+      "era": "before_1980",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "f7adb18089beabf06967396cfb6d8d4121c85ef2b0fa54fab994be0b8c055006",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P10": {
+      "publication_years_from_package_text": [],
+      "earliest_year": null,
+      "era": "unknown",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "82145e705f075910af0161905037287995fa644e85c11b1996873996421cc297",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P11": {
+      "publication_years_from_package_text": [],
+      "earliest_year": null,
+      "era": "unknown",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "859d98d7243a307d8f48c9e9a6f70751df17e432c31bdebd67b50b9c515f0ce0",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P12": {
+      "publication_years_from_package_text": [
+        2004,
+        2014
+      ],
+      "earliest_year": 2004,
+      "era": "2000_on",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "c61498a1f4f8a4d31e41d325b06e1a909e430bcac5eb0786bcda16ffaf7c5f13",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P13": {
+      "publication_years_from_package_text": [
+        2008
+      ],
+      "earliest_year": 2008,
+      "era": "2000_on",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "72f3f0c913a22ebbc77c62f930f36c490595ea3d2e5fbde2ee6e9ce804de2aaa",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P14": {
+      "publication_years_from_package_text": [
+        1871,
+        1970,
+        1978
+      ],
+      "earliest_year": 1871,
+      "era": "before_1980",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "e336402b0e61223c022a80e1f4ab358a8d6cf3517eb14cdc1d0d0e561102f258",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "P15": {
+      "publication_years_from_package_text": [
+        2002,
+        2004
+      ],
+      "earliest_year": 2002,
+      "era": "2000_on",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "aed5c5edd2d38730e43c9a597e041078181895f28e865ed35482f93a30aad87a",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "C01": {
+      "publication_years_from_package_text": [
+        1967
+      ],
+      "earliest_year": 1967,
+      "era": "before_1980",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "d3008ce57bd5cf1a38ab781b68ed7bec7b29ab2cf765283daeb2c08e1645ba35",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "C02": {
+      "publication_years_from_package_text": [
+        1965
+      ],
+      "earliest_year": 1965,
+      "era": "before_1980",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "b403679e069927010e3af80393bee7c3b3bbf3e7ccbdab9925f889de3fe46124",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    },
+    "C03": {
+      "publication_years_from_package_text": [],
+      "earliest_year": null,
+      "era": "unknown",
+      "package_text_fields": [
+        "TITLE",
+        "SOURCE",
+        "DESCR",
+        "DESCRIPTION",
+        "title",
+        "source",
+        "description"
+      ],
+      "package_text_sha256": "2804ea590b60a218226f26f0e1da2d8ce209c77a74d1fa8661ff6a3bcfeb5602",
+      "rule": "Earliest publication year cited in package title/source/description; exclude observation-year NOTE. Descriptive only."
+    }
+  }
+}

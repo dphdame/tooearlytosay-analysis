@@ -1,0 +1,557 @@
+{
+ "seed": 20261101,
+ "attempt": 30234,
+ "rows": [
+  {
+   "packet": "P01",
+   "mechanic": "denominator_or_n",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S3"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F01"
+  },
+  {
+   "packet": "P01",
+   "mechanic": "rhs_variable",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F02"
+  },
+  {
+   "packet": "P01",
+   "mechanic": "prose_table_number",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F03"
+  },
+  {
+   "packet": "P02",
+   "mechanic": "weight_or_scale",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F04"
+  },
+  {
+   "packet": "P02",
+   "mechanic": "se_type",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F05"
+  },
+  {
+   "packet": "P02",
+   "mechanic": "sign_reversal",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "codex",
+   "flaw_id": "F06"
+  },
+  {
+   "packet": "P03",
+   "mechanic": "denominator_or_n",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F07"
+  },
+  {
+   "packet": "P03",
+   "mechanic": "rhs_variable",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F08"
+  },
+  {
+   "packet": "P03",
+   "mechanic": "sign_reversal",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F09"
+  },
+  {
+   "packet": "P03",
+   "mechanic": "column_mapping",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F10"
+  },
+  {
+   "packet": "P04",
+   "mechanic": "filter_operator",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F11"
+  },
+  {
+   "packet": "P04",
+   "mechanic": "prose_table_number",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F12"
+  },
+  {
+   "packet": "P05",
+   "mechanic": "filter_operator",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F13"
+  },
+  {
+   "packet": "P05",
+   "mechanic": "column_mapping",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F14"
+  },
+  {
+   "packet": "P05",
+   "mechanic": "denominator_or_n",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S3"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F15"
+  },
+  {
+   "packet": "P05",
+   "mechanic": "prose_table_number",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "codex",
+   "flaw_id": "F16"
+  },
+  {
+   "packet": "P06",
+   "mechanic": "se_type",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F17"
+  },
+  {
+   "packet": "P06",
+   "mechanic": "prose_table_number",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "codex",
+   "flaw_id": "F18"
+  },
+  {
+   "packet": "P07",
+   "mechanic": "sign_reversal",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "codex",
+   "flaw_id": "F19"
+  },
+  {
+   "packet": "P07",
+   "mechanic": "denominator_or_n",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S3"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F20"
+  },
+  {
+   "packet": "P07",
+   "mechanic": "weight_or_scale",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F21"
+  },
+  {
+   "packet": "P08",
+   "mechanic": "weight_or_scale",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F22"
+  },
+  {
+   "packet": "P08",
+   "mechanic": "sign_reversal",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F23"
+  },
+  {
+   "packet": "P09",
+   "mechanic": "script_handoff",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A3",
+   "findable_slices": [
+    "S4"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F24"
+  },
+  {
+   "packet": "P09",
+   "mechanic": "rhs_variable",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F25"
+  },
+  {
+   "packet": "P09",
+   "mechanic": "column_mapping",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F26"
+  },
+  {
+   "packet": "P09",
+   "mechanic": "filter_operator",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F27"
+  },
+  {
+   "packet": "P10",
+   "mechanic": "column_mapping",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F28"
+  },
+  {
+   "packet": "P10",
+   "mechanic": "denominator_or_n",
+   "mutated_artifact": "A1",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S3"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F29"
+  },
+  {
+   "packet": "P10",
+   "mechanic": "filter_operator",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F30"
+  },
+  {
+   "packet": "P11",
+   "mechanic": "prose_table_number",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F31"
+  },
+  {
+   "packet": "P11",
+   "mechanic": "se_type",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F32"
+  },
+  {
+   "packet": "P11",
+   "mechanic": "script_handoff",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A3",
+   "findable_slices": [
+    "S4"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F33"
+  },
+  {
+   "packet": "P11",
+   "mechanic": "column_mapping",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F34"
+  },
+  {
+   "packet": "P12",
+   "mechanic": "weight_or_scale",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F35"
+  },
+  {
+   "packet": "P12",
+   "mechanic": "script_handoff",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A3",
+   "findable_slices": [
+    "S4"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F36"
+  },
+  {
+   "packet": "P13",
+   "mechanic": "script_handoff",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A3",
+   "findable_slices": [
+    "S4"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F37"
+  },
+  {
+   "packet": "P13",
+   "mechanic": "se_type",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F38"
+  },
+  {
+   "packet": "P13",
+   "mechanic": "weight_or_scale",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F39"
+  },
+  {
+   "packet": "P14",
+   "mechanic": "filter_operator",
+   "mutated_artifact": "A3",
+   "witness_artifact": "A1",
+   "findable_slices": [
+    "S1"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F40"
+  },
+  {
+   "packet": "P14",
+   "mechanic": "rhs_variable",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F41"
+  },
+  {
+   "packet": "P15",
+   "mechanic": "sign_reversal",
+   "mutated_artifact": "A2",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2",
+    "S3"
+   ],
+   "slice_span": "multi_slice",
+   "author_family": "claude",
+   "flaw_id": "F42"
+  },
+  {
+   "packet": "P15",
+   "mechanic": "rhs_variable",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F43"
+  },
+  {
+   "packet": "P15",
+   "mechanic": "script_handoff",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A3",
+   "findable_slices": [
+    "S4"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "claude",
+   "flaw_id": "F44"
+  },
+  {
+   "packet": "P15",
+   "mechanic": "se_type",
+   "mutated_artifact": "A4",
+   "witness_artifact": "A2",
+   "findable_slices": [
+    "S2"
+   ],
+   "slice_span": "single_slice",
+   "author_family": "codex",
+   "flaw_id": "F45"
+  }
+ ]
+}

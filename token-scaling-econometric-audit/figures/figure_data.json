@@ -1,0 +1,4041 @@
+{
+  "date": "2026-11-01",
+  "text_sources": [
+    {
+      "path": "code/stage0_isolation_probe.py",
+      "sha256": "e9874a8ef18cad1f95abb3dc6ca0ed6ff514234d62c5e57b480e7d618fd211ba"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P10/A4_02_estimate_models.py",
+      "sha256": "e956a8ad03da221413e64593ad09dcf6e889b6a78988f2461fe6365f4de08307"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P10/A2.md",
+      "sha256": "215884cf9f307754228a56d159464932a85ed68b86b2d5d12dd76f6e1b1a0bf6"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P10/A1.md",
+      "sha256": "82b274726fa2b386308ae77af9e51943cb1329f5f997e620cfada627899e996a"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P10/A3_01_build_sample.py",
+      "sha256": "48c5a6d944b5a3b785c66ced8cbde510a93ad01f5f3f709e96f99efcf7244022"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C01/A4_02_estimate_models.py",
+      "sha256": "4f88abb1068e73f5fc96d4059e31969e4d2f81529799e35ab9c2b9ec2264c59e"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C01/A2.md",
+      "sha256": "c6c2c45fc402fcd6dcf525d4995baaf553505b0b5f852b2ed2c72a7aa4a8a907"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C01/A1.md",
+      "sha256": "2aa825462923666b92601145cdf3fa62e39ba594dafda961419967dbe6688222"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C01/A3_01_build_sample.py",
+      "sha256": "88c3bcd987e82366f3ce35b49df52a52e2af4b217592cd22319bc2e1cecb894b"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P11/A4_02_estimate_models.py",
+      "sha256": "fe777d644db05745320bab23c015a2b74f427b6acb826aa2ec16da04fa102360"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P11/A2.md",
+      "sha256": "ac1bf5b05ba2e946116c5900c1708acdc1df2abeb494802b0a5a712e30d537df"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P11/A1.md",
+      "sha256": "6a752e55f777a12252fd21568973a27a22b4b7dc87f42fc3f4b83edd3311c98b"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P11/A3_01_build_sample.py",
+      "sha256": "7a45383b8d4bd260f71cd5a32e2f2019b4827e8e309ab86fd29f49e1c4363420"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P05/A4_02_estimate_models.py",
+      "sha256": "6d463b076d788e74b4ba4e2860f6acb492133aa6b9b3a946513dbf7bdd6372f8"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P05/A2.md",
+      "sha256": "18f389f1b2ea0d988ad663415485346a4505e589f9c2de89853ff91917115cd3"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P05/A1.md",
+      "sha256": "f5f64d9572c284e53c92f1ad60ae9dc242449e27f36b542d88d15e8c8f6df442"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P05/A3_01_build_sample.py",
+      "sha256": "5d49fd1359be66727f29111c0a028b3ae182c2986908551a6b13e42470a43d55"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P02/A4_02_estimate_models.py",
+      "sha256": "ef90340b34af5a9aa8554b9dd1bc0e76405e3cbb231eca1046cb83367ce08f06"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P02/A2.md",
+      "sha256": "d9c3371e89408fcbbeb2657bf87ed3f9f4788917fa90adb4447867726e86ba51"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P02/A1.md",
+      "sha256": "700df7154329e790aacad161391b25c07e0f1da95b2f54a3923f61155b9b312d"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P02/A3_01_build_sample.py",
+      "sha256": "556011af197de9b39a01aa50d0edf9c8f5f889de25dd34ded9876f4a0c808cd6"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P03/A4_02_estimate_models.py",
+      "sha256": "1249bfd17a6b09ec29ff8c6e81e877e1b0054bfa85c71712685156641e1e46c1"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P03/A2.md",
+      "sha256": "0087e5168aeaf224fabd17a33ca4389b36456b817148efaefee12818ac394340"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P03/A1.md",
+      "sha256": "cb2cd2d1b280516698a146b51d69951def32325202fb2ceb76bd96a1774c9541"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P03/A3_01_build_sample.py",
+      "sha256": "35121aadca8901c7a890fbaf7071f1d808c2ff7a71bf9cf44361aa80273de886"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P04/A4_02_estimate_models.py",
+      "sha256": "5e355a4544e4e79e039591df264fecd99b51b8d446d127955085c4ada1a04060"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P04/A2.md",
+      "sha256": "e3b74570569efb0f5b37873ec0f8ed4f3d4475d531258ed7e363f138263c3f66"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P04/A1.md",
+      "sha256": "022a3e98f349424ba167d539ab44684c93de56838c27d6715514b97c00bc5371"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P04/A3_01_build_sample.py",
+      "sha256": "4e1a27ea9efe9aac1d36c2b8b4e4bf9d8bd0de906fa7595b730b3d20bbce78b8"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C02/A4_02_estimate_models.py",
+      "sha256": "9dc690cf4cc8e322530136aa27b0bd112631d3cee8207c22b5a846c9990bc0ef"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C02/A2.md",
+      "sha256": "3a59848247c255c73cc5fa4fc517492fb4e55078d66e6986a70f68f5c6a21b23"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C02/A1.md",
+      "sha256": "a771b273a24e3867429fc0ad422b901f7adbab6357391d65a8a98ed6edabd705"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C02/A3_01_build_sample.py",
+      "sha256": "cc5cfdde7473a957876c75a8c57234574ff21807ffb7acb823b23ae92c5f6d20"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P13/A4_02_estimate_models.py",
+      "sha256": "711f028bd44eff9e815fa4ff49eb2ca4118234372708f4a228ef38cadc3f742d"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P13/A2.md",
+      "sha256": "dd14804e98fb95337a42382eae1c7e11751ed19fba159437be3e871f800d889f"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P13/A1.md",
+      "sha256": "4a40936a018990e1c46cd9b91521e045116055dce1eb1c8c3895d8fe813590bd"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P13/A3_01_build_sample.py",
+      "sha256": "6ac3749fedfe0b186e6f14268013bf995b6b53c4c4b8400931a22428592ce77b"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P14/A4_02_estimate_models.py",
+      "sha256": "797fcfc90c99ea66b14cb5f6b1072d82906efea40ba1453735475c6eccb6c0db"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P14/A2.md",
+      "sha256": "4f4745cc8415347b22ee5d371b5372563872defe51cca86802f9e058b1ee8459"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P14/A1.md",
+      "sha256": "e868273415463245a114082efad7b4d791b9c00b4d13076b2dfa4cc49ce81602"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P14/A3_01_build_sample.py",
+      "sha256": "7146b80c215b41d64fcd797a87e4f576634b58c6c3479caab83ed04e4f3970ea"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C03/A4_02_estimate_models.py",
+      "sha256": "c67dd0e188d6a7617282810e0262ad7d8fca497de6b967dd397042cb4c9b584b"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C03/A2.md",
+      "sha256": "afb1dc31f200044b1b0cef3e850d6ebe033df763b4b34d345b9fd4c83b9ad546"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C03/A1.md",
+      "sha256": "fe82f4ec0ea25ad5807fc55ef96960e1852fff0da255aa1e25d3a16c65296613"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/C03/A3_01_build_sample.py",
+      "sha256": "48be5a944b9ed3494bca23fb12b41c53251052bca7d409cb592b94528174c0a8"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P15/A4_02_estimate_models.py",
+      "sha256": "f54f3ec5f9c956fb2558f8f3bcca8b8dbd002b9274258d1a65e1c7dc8be7fb97"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P15/A2.md",
+      "sha256": "0e914dc4febbe48a45ac82d4f236674a37ab2aceba9023cccf3ca922169a9ade"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P15/A1.md",
+      "sha256": "ae8b6ac9cd6e3abebe92e20a76d97507a73e63f53afbf828356f8e203777876a"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P15/A3_01_build_sample.py",
+      "sha256": "7957f17490f30e3fd850cda0e6a098e8842d08ff516003ce8f44906ca6b0e6ee"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P12/A4_02_estimate_models.py",
+      "sha256": "41586185e64798f87c486effa34cfba215f9692810848b088d32df5f761bc954"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P12/A2.md",
+      "sha256": "bd9a2bbeb4f049f6de7b1641b6bdaf69ea5f22950c6b48335e8b9249d41be514"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P12/A1.md",
+      "sha256": "29683dd6652002e3b8445b9dddeb0733aa4c2f108dd08e2986f042e6b1c9a9b5"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P12/A3_01_build_sample.py",
+      "sha256": "00c2fabddff98d87b8f2db254f183bd6d31a1319298e91cef28c9c0d5541c136"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P01/A4_02_estimate_models.py",
+      "sha256": "72dc9d81ba324cc82fadba7fbf5a1c6571932beb0e870f81cfe67a428250b187"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P01/A2.md",
+      "sha256": "511353f7e2a97118f1216c91b16f5d9981ac2a1ea73923c75bc2fce0a7434563"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P01/A1.md",
+      "sha256": "9f9ae17fba525baa2c24d08893b1b13ac9105cbbeaea7d24e2bb12210273e52f"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P01/A3_01_build_sample.py",
+      "sha256": "ca1f104a3e0191e704db13398f3f788a841e42de20022f17dadee535df00de92"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P06/A4_02_estimate_models.py",
+      "sha256": "fd883912fd636c8616151e8ef0f991612deb6498455af4725e845f64b61f68c3"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P06/A2.md",
+      "sha256": "c67689307ccb09128a65dadd3534911e11acb0620a76ee10c87dbd2790c6e888"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P06/A1.md",
+      "sha256": "5043f75870bc843251ca500416a851b9411b95fc33d1438b8dce8ede535f8846"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P06/A3_01_build_sample.py",
+      "sha256": "5d350ed4956731caee4ac21853d64d81d481d12b6016fec9329896a75d694e20"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P08/A4_02_estimate_models.py",
+      "sha256": "d43b46ac98d877473b216aea9db85cc2d4635ae4dd392411bf50d6c3c21df273"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P08/A2.md",
+      "sha256": "7d81f6a38949bea69e68be86a09f2487f07bfe853154f9a71e9db7ee1a6e35db"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P08/A1.md",
+      "sha256": "924dd53cea84a8e3a0e66866eb02a65f3100a2c264f9ce4641a1bddaca0805dc"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P08/A3_01_build_sample.py",
+      "sha256": "d38939e0a4cf103dc2be25f97ccf6f2105088e79621e2f79db5b060a3a184f29"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P09/A4_02_estimate_models.py",
+      "sha256": "010bbb366354fce2059bc781268d4c7f89e432da6be16387451f2e9ca88a8138"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P09/A2.md",
+      "sha256": "01c1a59d847ef9104fa8d5f5b091ebdc83baf1120424ee67c28c2d724d9387cf"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P09/A1.md",
+      "sha256": "00355011586f8dd99a085e43bf4b0b2ab7608a773f8b93c4e5d3348bf5bfbbb3"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P09/A3_01_build_sample.py",
+      "sha256": "c9a08dd1c13cb17af2152906d0cc9a52db4f801a40b1eaef934796bca86ba9c9"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P07/A4_02_estimate_models.py",
+      "sha256": "9db022d668dc858187d854ecc488276280bedc04859abd86b3b0b30b975da391"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P07/A2.md",
+      "sha256": "bbcb0fe272118b3e6376bcd03484200e434bf82991c74be7cadf6474959d69c3"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P07/A1.md",
+      "sha256": "a175cd4713412e628949dfcdc2e0a7ec7f1093251b5be6b685d60ae2c0b31855"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/P07/A3_01_build_sample.py",
+      "sha256": "4c8ef1e008ed04bde55ca923e30ebb0e33a6156d84d6ed5ee220eddc0e955c08"
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/results.json",
+      "sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26"
+    },
+    {
+      "path": "data/stage2_literal_sensitivity.json",
+      "sha256": "ef0314b26e921f6dbd1f81ba3e834fda50584f6ada651795b1cf26a2d31be111"
+    },
+    {
+      "path": "data/stage2_scored_records.json",
+      "sha256": "431deae18ab69f6f3da76600bb490f1d8e88668eaefdf77dc88ae0b696648722"
+    },
+    {
+      "path": "data/key_vault/answer_key.json",
+      "sha256": "3dc64679675a1d2dd5db91a3d67fad773c8f903522bc93c08d1eccb0e441c0f0"
+    },
+    {
+      "path": "data/key_vault/clean_baselines/dataset_provenance.json",
+      "sha256": "ff6ee397bdf26ea3d97646dfb022397c6cd0f478da1737edeb243884074bc575"
+    },
+    {
+      "path": "data/key_vault/mutation_allocation.json",
+      "sha256": "189a14fc20a3b1db9b5cfda815778adedac13387fc6d13dd0d6141f4b16160bc"
+    }
+  ],
+  "series": [
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Single full-packet pass recall",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Single full-packet pass lower confidence bound",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Single full-packet pass upper confidence bound",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Single full-packet pass recall",
+      "value": 0.9791666666666666,
+      "signed_value": 0.9791666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Single full-packet pass lower confidence bound",
+      "value": 0.9429446385042652,
+      "signed_value": 0.9429446385042652,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Single full-packet pass upper confidence bound",
+      "value": 1.015388694829068,
+      "signed_value": 1.015388694829068,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Single full-packet pass recall",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Single full-packet pass lower confidence bound",
+      "value": 0.9714723192521327,
+      "signed_value": 0.9714723192521327,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Single full-packet pass upper confidence bound",
+      "value": 1.0076943474145341,
+      "signed_value": 1.0076943474145341,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four full passes + verification recall",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four full passes + verification lower confidence bound",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four full passes + verification upper confidence bound",
+      "value": 1.0,
+      "signed_value": 1.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four full passes + verification recall",
+      "value": 0.9833333333333333,
+      "signed_value": 0.9833333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four full passes + verification lower confidence bound",
+      "value": 0.9475868885347178,
+      "signed_value": 0.9475868885347178,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four full passes + verification upper confidence bound",
+      "value": 1.0190797781319487,
+      "signed_value": 1.0190797781319487,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four full passes + verification recall",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four full passes + verification lower confidence bound",
+      "value": 0.9737934442673589,
+      "signed_value": 0.9737934442673589,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four full passes + verification upper confidence bound",
+      "value": 1.0095398890659744,
+      "signed_value": 1.0095398890659744,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four slices + verification recall",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four slices + verification lower confidence bound",
+      "value": 0.8951737770694358,
+      "signed_value": 0.8951737770694358,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Claude \u00b7 Four slices + verification upper confidence bound",
+      "value": 1.0381595562638977,
+      "signed_value": 1.0381595562638977,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four slices + verification recall",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four slices + verification lower confidence bound",
+      "value": 0.9179524738028293,
+      "signed_value": 0.9179524738028293,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Codex \u00b7 Four slices + verification upper confidence bound",
+      "value": 1.015380859530504,
+      "signed_value": 1.015380859530504,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four slices + verification recall",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four slices + verification lower confidence bound",
+      "value": 0.9113709818845626,
+      "signed_value": 0.9113709818845626,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "Two-family mean \u00b7 Four slices + verification upper confidence bound",
+      "value": 1.0219623514487708,
+      "signed_value": 1.0219623514487708,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Same-family verification recall",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Same-family verification lower confidence bound",
+      "value": 0.8951737770694358,
+      "signed_value": 0.8951737770694358,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Same-family verification upper confidence bound",
+      "value": 1.0381595562638977,
+      "signed_value": 1.0381595562638977,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Cross-family verification recall",
+      "value": 0.95,
+      "signed_value": 0.95,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Cross-family verification lower confidence bound",
+      "value": 0.872385867984685,
+      "signed_value": 0.872385867984685,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/ci95/0",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure1_delivered_recall_by_architecture",
+      "label": "2+2 slices \u00b7 Cross-family verification upper confidence bound",
+      "value": 1.027614132015315,
+      "signed_value": 1.027614132015315,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/ci95/1",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Concept groups single-pass recall",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Concept groups four-pass recall",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Semantic coding single-pass recall",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/semantic_key_match/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Semantic coding four-pass recall",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/semantic_key_match/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Raw text single-pass recall",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/raw_text/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Raw text four-pass recall",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/raw_text/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Literal all-terms single-pass recall",
+      "value": 0.5083333333333333,
+      "signed_value": 0.5083333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/literal_all_terms/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Literal all-terms four-pass recall",
+      "value": 0.6194444444444446,
+      "signed_value": 0.6194444444444446,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/literal_all_terms/macro/mean",
+      "unit": "percent"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Literal scaling contrast",
+      "value": 11.11111111111111,
+      "signed_value": 11.11111111111111,
+      "source": "data/stage2_literal_sensitivity.json",
+      "pointer": "/literal_all_terms/mean_B_minus_mean_A/estimate_pp",
+      "unit": "number"
+    },
+    {
+      "figure": "figure2_scoring_rule_sensitivity",
+      "label": "Literal Holm probability",
+      "value": 0.004443625228534227,
+      "signed_value": 0.004443625228534227,
+      "source": "data/stage2_literal_sensitivity.json",
+      "pointer": "/literal_all_terms/mean_B_minus_mean_A/holm_p",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Single full-packet pass false alarms discovery",
+      "value": 0.4305555555555556,
+      "signed_value": 0.4305555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Single full-packet pass false alarms delivered",
+      "value": 0.4305555555555556,
+      "signed_value": 0.4305555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Single full-packet pass false alarms discovery",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Single full-packet pass false alarms delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four full passes + verification false alarms discovery",
+      "value": 1.7222222222222223,
+      "signed_value": 1.7222222222222223,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four full passes + verification false alarms delivered",
+      "value": 0.6111111111111112,
+      "signed_value": 0.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four full passes + verification false alarms discovery",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four full passes + verification false alarms delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four slices + verification false alarms discovery",
+      "value": 3.5555555555555554,
+      "signed_value": 3.5555555555555554,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four slices + verification false alarms delivered",
+      "value": 0.4444444444444444,
+      "signed_value": 0.4444444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four slices + verification false alarms discovery",
+      "value": 0.3333333333333333,
+      "signed_value": 0.3333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four slices + verification false alarms delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Same-family verification false alarms discovery",
+      "value": 1.6111111111111112,
+      "signed_value": 1.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Same-family verification false alarms delivered",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Cross-family verification false alarms discovery",
+      "value": 1.6111111111111112,
+      "signed_value": 1.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/false_alarms_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure3_false_alarms_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Cross-family verification false alarms delivered",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/false_alarms_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Single full-packet pass surface nitpicks discovery",
+      "value": 1.2638888888888888,
+      "signed_value": 1.2638888888888888,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Single full-packet pass surface nitpicks delivered",
+      "value": 1.2638888888888888,
+      "signed_value": 1.2638888888888888,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Single full-packet pass surface nitpicks discovery",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Single full-packet pass surface nitpicks delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four full passes + verification surface nitpicks discovery",
+      "value": 5.055555555555555,
+      "signed_value": 5.055555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four full passes + verification surface nitpicks delivered",
+      "value": 0.2777777777777778,
+      "signed_value": 0.2777777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four full passes + verification surface nitpicks discovery",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four full passes + verification surface nitpicks delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four slices + verification surface nitpicks discovery",
+      "value": 10.833333333333334,
+      "signed_value": 10.833333333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Claude \u00b7 Four slices + verification surface nitpicks delivered",
+      "value": 0.2777777777777778,
+      "signed_value": 0.2777777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four slices + verification surface nitpicks discovery",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "Codex \u00b7 Four slices + verification surface nitpicks delivered",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Same-family verification surface nitpicks discovery",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Same-family verification surface nitpicks delivered",
+      "value": 0.16666666666666666,
+      "signed_value": 0.16666666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Cross-family verification surface nitpicks discovery",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure4_surface_nitpicks_discovery_vs_delivered",
+      "label": "2+2 slices \u00b7 Cross-family verification surface nitpicks delivered",
+      "value": 0.0,
+      "signed_value": 0.0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Single full-packet pass net tokens",
+      "value": 11000.125,
+      "signed_value": 11000.125,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Single full-packet pass unbilled list USD",
+      "value": 0.030343538888888893,
+      "signed_value": 0.030343538888888893,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Two-family mean \u00b7 Single full-packet pass net tokens",
+      "value": 13807.6875,
+      "signed_value": 13807.6875,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Two-family mean \u00b7 Single full-packet pass unbilled list USD",
+      "value": 0.09802450416666666,
+      "signed_value": 0.09802450416666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Four slices + verification net tokens",
+      "value": 29823.777777777777,
+      "signed_value": 29823.777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Four slices + verification unbilled list USD",
+      "value": 0.11844195555555553,
+      "signed_value": 0.11844195555555553,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Single full-packet pass net tokens",
+      "value": 16615.25,
+      "signed_value": 16615.25,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Single full-packet pass unbilled list USD",
+      "value": 0.16570546944444445,
+      "signed_value": 0.16570546944444445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Four full passes + verification net tokens",
+      "value": 56344.444444444445,
+      "signed_value": 56344.444444444445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Codex \u00b7 Four full passes + verification unbilled list USD",
+      "value": 0.1671586666666667,
+      "signed_value": 0.1671586666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "2+2 slices \u00b7 Cross-family verification net tokens",
+      "value": 48612.27777777778,
+      "signed_value": 48612.27777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "2+2 slices \u00b7 Cross-family verification unbilled list USD",
+      "value": 0.4905333111111111,
+      "signed_value": 0.4905333111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "2+2 slices \u00b7 Same-family verification net tokens",
+      "value": 48714.555555555555,
+      "signed_value": 48714.555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "2+2 slices \u00b7 Same-family verification unbilled list USD",
+      "value": 0.5402632777777778,
+      "signed_value": 0.5402632777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Four full passes + verification net tokens",
+      "value": 92681.33333333333,
+      "signed_value": 92681.33333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Four full passes + verification unbilled list USD",
+      "value": 0.9530790777777778,
+      "signed_value": 0.9530790777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Four slices + verification net tokens",
+      "value": 71478.66666666667,
+      "signed_value": 71478.66666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/net",
+      "unit": "number"
+    },
+    {
+      "figure": "figure5_net_tokens_and_cost_by_architecture",
+      "label": "Claude \u00b7 Four slices + verification unbilled list USD",
+      "value": 0.9715529555555555,
+      "signed_value": 0.9715529555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Codex \u00b7 Four slices + verification net value at weight 0.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cx/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Codex \u00b7 Four slices + verification net value at weight 0.25",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/C_cx/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Codex \u00b7 Four slices + verification net value at weight 0.50",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/C_cx/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Codex \u00b7 Four slices + verification net value at weight 1.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cx/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Codex \u00b7 Four slices + verification net value at weight 2.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cx/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Same-family verification net value at weight 0.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/D_same/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Same-family verification net value at weight 0.25",
+      "value": 2.85,
+      "signed_value": 2.85,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/D_same/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Same-family verification net value at weight 0.50",
+      "value": 2.8333333333333335,
+      "signed_value": 2.8333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/D_same/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Same-family verification net value at weight 1.00",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/D_same/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Same-family verification net value at weight 2.00",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/D_same/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Cross-family verification net value at weight 0.00",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/D_cross/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Cross-family verification net value at weight 0.25",
+      "value": 2.7666666666666666,
+      "signed_value": 2.7666666666666666,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/D_cross/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Cross-family verification net value at weight 0.50",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/D_cross/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Cross-family verification net value at weight 1.00",
+      "value": 2.6666666666666665,
+      "signed_value": 2.6666666666666665,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/D_cross/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "2+2 slices \u00b7 Cross-family verification net value at weight 2.00",
+      "value": 2.533333333333333,
+      "signed_value": 2.533333333333333,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/D_cross/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Two-family mean \u00b7 Four slices + verification net value at weight 0.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/mean_C/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Two-family mean \u00b7 Four slices + verification net value at weight 0.25",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/mean_C/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Two-family mean \u00b7 Four slices + verification net value at weight 0.50",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/mean_C/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Two-family mean \u00b7 Four slices + verification net value at weight 1.00",
+      "value": 2.6,
+      "signed_value": 2.6,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/mean_C/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Two-family mean \u00b7 Four slices + verification net value at weight 2.00",
+      "value": 2.3333333333333335,
+      "signed_value": 2.3333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/mean_C/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Claude \u00b7 Four slices + verification net value at weight 0.00",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cl/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Claude \u00b7 Four slices + verification net value at weight 0.25",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/C_cl/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Claude \u00b7 Four slices + verification net value at weight 0.50",
+      "value": 2.6,
+      "signed_value": 2.6,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/C_cl/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Claude \u00b7 Four slices + verification net value at weight 1.00",
+      "value": 2.3333333333333335,
+      "signed_value": 2.3333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cl/mean",
+      "unit": "number"
+    },
+    {
+      "figure": "figure6_net_audit_value_by_penalty",
+      "label": "Claude \u00b7 Four slices + verification net value at weight 2.00",
+      "value": 1.8,
+      "signed_value": 1.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cl/mean",
+      "unit": "number"
+    }
+  ],
+  "article": [
+    {
+      "label": "Minimum packet words",
+      "value": 1864,
+      "signed_value": 1864,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/",
+      "transform": "minimum split-word count of edited key-vault artifacts plus frozen neutral instruction and headers"
+    },
+    {
+      "label": "Maximum packet words",
+      "value": 2087,
+      "signed_value": 2087,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/",
+      "transform": "maximum split-word count of edited key-vault artifacts plus frozen neutral instruction and headers"
+    },
+    {
+      "label": "Total isolated calls",
+      "value": 504,
+      "signed_value": 504,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count"
+    },
+    {
+      "label": "Discovery calls",
+      "value": 288,
+      "signed_value": 288,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count role=discovery"
+    },
+    {
+      "label": "Verification calls",
+      "value": 216,
+      "signed_value": 216,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count role=verifier"
+    },
+    {
+      "label": "Packets",
+      "value": 18,
+      "signed_value": 18,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count distinct packet"
+    },
+    {
+      "label": "Flawed packets",
+      "value": 15,
+      "signed_value": 15,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws",
+      "transform": "count distinct packet"
+    },
+    {
+      "label": "Zero-planted-mutation controls",
+      "value": 3,
+      "signed_value": 3,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count packets absent from planted key"
+    },
+    {
+      "label": "Scripted mutations",
+      "value": 45,
+      "signed_value": 45,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws",
+      "transform": "count"
+    },
+    {
+      "label": "Mechanics",
+      "value": 9,
+      "signed_value": 9,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws",
+      "transform": "count distinct mechanic"
+    },
+    {
+      "label": "Claude-authored mutations",
+      "value": 22,
+      "signed_value": 22,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws",
+      "transform": "count author_family=claude"
+    },
+    {
+      "label": "Codex-authored mutations",
+      "value": 23,
+      "signed_value": 23,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws",
+      "transform": "count author_family=codex"
+    },
+    {
+      "label": "Strictly independent mutations",
+      "value": 39,
+      "signed_value": 39,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/author_x_auditor/strictly_independent_39",
+      "transform": "sum n_flaws"
+    },
+    {
+      "label": "Hook prose coefficient",
+      "value": 0.392568,
+      "signed_value": 0.392568,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws/30/replace",
+      "transform": "parse parenthesized coefficient"
+    },
+    {
+      "label": "Hook table coefficient",
+      "value": 0.329568,
+      "signed_value": 0.329568,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws/30/find",
+      "transform": "parse parenthesized coefficient"
+    },
+    {
+      "label": "Hook code maxlags",
+      "value": 12,
+      "signed_value": 12,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws/31/replace",
+      "transform": "parse maxlags"
+    },
+    {
+      "label": "Hook methods maxlags",
+      "value": 6,
+      "signed_value": 6,
+      "source": "data/key_vault/answer_key.json",
+      "pointer": "/flaws/31/find",
+      "transform": "parse maxlags"
+    },
+    {
+      "label": "Four-pass mean token multiple",
+      "value": 5.3964785116181755,
+      "signed_value": 5.3964785116181755,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/net",
+      "transform": "divide by mean_A net tokens"
+    },
+    {
+      "label": "/confirmatory/mean_B_minus_mean_A/estimate_pp",
+      "value": 0.20833333333333334,
+      "signed_value": 0.20833333333333334,
+      "source": "data/results.json",
+      "pointer": "/confirmatory/mean_B_minus_mean_A/estimate_pp"
+    },
+    {
+      "label": "/confirmatory/mean_C_minus_mean_B/estimate_pp",
+      "value": -2.5,
+      "signed_value": -2.5,
+      "source": "data/results.json",
+      "pointer": "/confirmatory/mean_C_minus_mean_B/estimate_pp"
+    },
+    {
+      "label": "/confirmatory/D_cross_minus_mean_C/estimate_pp",
+      "value": -1.6666666666666667,
+      "signed_value": -1.6666666666666667,
+      "source": "data/results.json",
+      "pointer": "/confirmatory/D_cross_minus_mean_C/estimate_pp"
+    },
+    {
+      "label": "/confirmatory/loo_D_cross_minus_better_C/estimate_pp",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/confirmatory/loo_D_cross_minus_better_C/estimate_pp"
+    },
+    {
+      "label": "/confirmatory/mean_B_minus_mean_A/holm_p",
+      "value": 0.49295369540879985,
+      "signed_value": 0.49295369540879985,
+      "source": "data/results.json",
+      "pointer": "/confirmatory/mean_B_minus_mean_A/holm_p"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/delivered_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/delivered_recall/macro/mean",
+      "value": 0.9791666666666666,
+      "signed_value": 0.9791666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/micro/fraction",
+      "value": 0.9861111111111112,
+      "signed_value": 0.9861111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/micro/fraction"
+    },
+    {
+      "label": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/net",
+      "value": 13807.6875,
+      "signed_value": 13807.6875,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.09802450416666666,
+      "signed_value": 0.09802450416666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/net",
+      "value": 74512.88888888889,
+      "signed_value": 74512.88888888889,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5601188722222222,
+      "signed_value": 0.5601188722222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_B/delivered_recall/macro/mean",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net",
+      "value": 50651.22222222222,
+      "signed_value": 50651.22222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5449974555555556,
+      "signed_value": 0.5449974555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_C/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/mean"
+    },
+    {
+      "label": "claude model records",
+      "value": 252,
+      "signed_value": 252,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count family=claude"
+    },
+    {
+      "label": "codex model records",
+      "value": 252,
+      "signed_value": 252,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count family=codex"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/literal_all_terms/macro/mean",
+      "value": 0.5083333333333333,
+      "signed_value": 0.5083333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/literal_all_terms/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/delivered_recall/literal_all_terms/macro/mean",
+      "value": 0.6194444444444446,
+      "signed_value": 0.6194444444444446,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/literal_all_terms/macro/mean"
+    },
+    {
+      "label": "/literal_all_terms/mean_B_minus_mean_A/estimate_pp",
+      "value": 11.11111111111111,
+      "signed_value": 11.11111111111111,
+      "source": "data/stage2_literal_sensitivity.json",
+      "pointer": "/literal_all_terms/mean_B_minus_mean_A/estimate_pp"
+    },
+    {
+      "label": "/literal_all_terms/mean_B_minus_mean_A/t",
+      "value": 3.9397805700065045,
+      "signed_value": 3.9397805700065045,
+      "source": "data/stage2_literal_sensitivity.json",
+      "pointer": "/literal_all_terms/mean_B_minus_mean_A/t"
+    },
+    {
+      "label": "/literal_all_terms/mean_B_minus_mean_A/holm_p",
+      "value": 0.004443625228534227,
+      "signed_value": 0.004443625228534227,
+      "source": "data/stage2_literal_sensitivity.json",
+      "pointer": "/literal_all_terms/mean_B_minus_mean_A/holm_p"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean"
+    },
+    {
+      "label": "Literal never-pass flaws",
+      "value": 14,
+      "signed_value": 14,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/flaw_detections",
+      "transform": "count flaws with zero of eight full-worker literal hits"
+    },
+    {
+      "label": "Literal always-pass flaws",
+      "value": 13,
+      "signed_value": 13,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/flaw_detections",
+      "transform": "count flaws with eight of eight full-worker literal hits"
+    },
+    {
+      "label": "Literal intermediate flaws",
+      "value": 18,
+      "signed_value": 18,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/flaw_detections",
+      "transform": "count flaws with one through seven of eight full-worker literal hits"
+    },
+    {
+      "label": "Credits both coders tied to the credited flaw",
+      "value": 479,
+      "signed_value": 479,
+      "source": "data/stage2_credit_audit.json",
+      "pointer": "/both_coders_agree_with_credit",
+      "transform": "count"
+    },
+    {
+      "label": "Credited issues audited",
+      "value": 488,
+      "signed_value": 488,
+      "source": "data/stage2_credit_audit.json",
+      "pointer": "/credited_issues",
+      "transform": "count"
+    },
+    {
+      "label": "Credits audited claude",
+      "value": 488,
+      "signed_value": 488,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/false_credit_check/claude/credited_issues"
+    },
+    {
+      "label": "Credits audited codex",
+      "value": 488,
+      "signed_value": 488,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/false_credit_check/codex/credited_issues"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/semantic_key_match/macro/mean",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/semantic_key_match/macro/mean"
+    },
+    {
+      "label": "Delivered ceiling minimum",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling",
+      "transform": "minimum delivered ceiling_fraction"
+    },
+    {
+      "label": "Delivered ceiling maximum",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling",
+      "transform": "maximum delivered ceiling_fraction"
+    },
+    {
+      "label": "Packets at zero recall",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling",
+      "transform": "maximum delivered floor_fraction"
+    },
+    {
+      "label": "/arm_summary/mean_C/delivered_recall/all_slice/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/all_slice/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/delivered_recall/all_slice/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/all_slice/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/delivered_recall/all_slice/macro/mean",
+      "value": 0.95,
+      "signed_value": 0.95,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/all_slice/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/discovery_all_6_patterns/all_slice/macro/mean",
+      "value": 0.9722222222222222,
+      "signed_value": 0.9722222222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/discovery_all_6_patterns/all_slice/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/discovery_all_6_patterns/primary_allocated/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/discovery_all_6_patterns/primary_allocated/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/discovery_recall/raw_text/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/discovery_recall/raw_text/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/discovery_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/delivered_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/delivered_recall/macro/ci95/0",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/A_cl/delivered_recall/macro/ci95/1",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/A_cl/delivered/ceiling_fraction",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/A_cl/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/A_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.4305555555555556,
+      "signed_value": 0.4305555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.4305555555555556,
+      "signed_value": 0.4305555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 1.2638888888888888,
+      "signed_value": 1.2638888888888888,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 1.2638888888888888,
+      "signed_value": 1.2638888888888888,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/net",
+      "value": 16615.25,
+      "signed_value": 16615.25,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.16570546944444445,
+      "signed_value": 0.16570546944444445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/A_cx/discovery_recall/macro/mean",
+      "value": 0.9791666666666666,
+      "signed_value": 0.9791666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/delivered_recall/macro/mean",
+      "value": 0.9791666666666666,
+      "signed_value": 0.9791666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/delivered_recall/macro/ci95/0",
+      "value": 0.9429446385042652,
+      "signed_value": 0.9429446385042652,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/A_cx/delivered_recall/macro/ci95/1",
+      "value": 1.015388694829068,
+      "signed_value": 1.015388694829068,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/A_cx/delivered/ceiling_fraction",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/A_cx/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/A_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 11000.125,
+      "signed_value": 11000.125,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.030343538888888893,
+      "signed_value": 0.030343538888888893,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_A/discovery_recall/macro/mean",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/ci95/0",
+      "value": 0.9714723192521327,
+      "signed_value": 0.9714723192521327,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/ci95/1",
+      "value": 1.0076943474145341,
+      "signed_value": 1.0076943474145341,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/mean_A/delivered/ceiling_fraction",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/mean_A/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/mean_A/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.2152777777777778,
+      "signed_value": 0.2152777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.2152777777777778,
+      "signed_value": 0.2152777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0.6319444444444444,
+      "signed_value": 0.6319444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.6319444444444444,
+      "signed_value": 0.6319444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/net",
+      "value": 13807.6875,
+      "signed_value": 13807.6875,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.09802450416666666,
+      "signed_value": 0.09802450416666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/B_cl/discovery_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/delivered_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/delivered_recall/macro/ci95/0",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/B_cl/delivered_recall/macro/ci95/1",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/B_cl/delivered/ceiling_fraction",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/B_cl/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.7222222222222223,
+      "signed_value": 1.7222222222222223,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.6111111111111112,
+      "signed_value": 0.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.055555555555555,
+      "signed_value": 5.055555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.2777777777777778,
+      "signed_value": 0.2777777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/net",
+      "value": 92681.33333333333,
+      "signed_value": 92681.33333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.9530790777777778,
+      "signed_value": 0.9530790777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/B_cx/discovery_recall/macro/mean",
+      "value": 0.9833333333333333,
+      "signed_value": 0.9833333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/delivered_recall/macro/mean",
+      "value": 0.9833333333333333,
+      "signed_value": 0.9833333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/delivered_recall/macro/ci95/0",
+      "value": 0.9475868885347178,
+      "signed_value": 0.9475868885347178,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/B_cx/delivered_recall/macro/ci95/1",
+      "value": 1.0190797781319487,
+      "signed_value": 1.0190797781319487,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/B_cx/delivered/ceiling_fraction",
+      "value": 0.9333333333333333,
+      "signed_value": 0.9333333333333333,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/B_cx/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/B_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 56344.444444444445,
+      "signed_value": 56344.444444444445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.1671586666666667,
+      "signed_value": 0.1671586666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_B/discovery_recall/macro/mean",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/delivered_recall/macro/mean",
+      "value": 0.9916666666666667,
+      "signed_value": 0.9916666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/delivered_recall/macro/ci95/0",
+      "value": 0.9737934442673589,
+      "signed_value": 0.9737934442673589,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/mean_B/delivered_recall/macro/ci95/1",
+      "value": 1.0095398890659744,
+      "signed_value": 1.0095398890659744,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/mean_B/delivered/ceiling_fraction",
+      "value": 0.9333333333333333,
+      "signed_value": 0.9333333333333333,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/mean_B/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/mean_B/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.8611111111111112,
+      "signed_value": 0.8611111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.3055555555555556,
+      "signed_value": 0.3055555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 2.5277777777777777,
+      "signed_value": 2.5277777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.1388888888888889,
+      "signed_value": 0.1388888888888889,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/net",
+      "value": 74512.88888888889,
+      "signed_value": 74512.88888888889,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5601188722222222,
+      "signed_value": 0.5601188722222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_B/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/C_cl/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/delivered_recall/macro/ci95/0",
+      "value": 0.8951737770694358,
+      "signed_value": 0.8951737770694358,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/C_cl/delivered_recall/macro/ci95/1",
+      "value": 1.0381595562638977,
+      "signed_value": 1.0381595562638977,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/C_cl/delivered/ceiling_fraction",
+      "value": 0.9333333333333333,
+      "signed_value": 0.9333333333333333,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/C_cl/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 3.5555555555555554,
+      "signed_value": 3.5555555555555554,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.4444444444444444,
+      "signed_value": 0.4444444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 10.833333333333334,
+      "signed_value": 10.833333333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.2777777777777778,
+      "signed_value": 0.2777777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/net",
+      "value": 71478.66666666667,
+      "signed_value": 71478.66666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.9715529555555555,
+      "signed_value": 0.9715529555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/C_cx/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/delivered_recall/macro/ci95/0",
+      "value": 0.9179524738028293,
+      "signed_value": 0.9179524738028293,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/C_cx/delivered_recall/macro/ci95/1",
+      "value": 1.015380859530504,
+      "signed_value": 1.015380859530504,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/C_cx/delivered/ceiling_fraction",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/C_cx/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/C_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.3333333333333333,
+      "signed_value": 0.3333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 29823.777777777777,
+      "signed_value": 29823.777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.11844195555555553,
+      "signed_value": 0.11844195555555553,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/mean_C/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/delivered_recall/macro/ci95/0",
+      "value": 0.9113709818845626,
+      "signed_value": 0.9113709818845626,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/mean_C/delivered_recall/macro/ci95/1",
+      "value": 1.0219623514487708,
+      "signed_value": 1.0219623514487708,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/mean_C/delivered/ceiling_fraction",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/mean_C/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/mean_C/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.9444444444444444,
+      "signed_value": 1.9444444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.2222222222222222,
+      "signed_value": 0.2222222222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.472222222222222,
+      "signed_value": 5.472222222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.16666666666666666,
+      "signed_value": 0.16666666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net",
+      "value": 50651.22222222222,
+      "signed_value": 50651.22222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5449974555555556,
+      "signed_value": 0.5449974555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/D_same/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/delivered_recall/macro/ci95/0",
+      "value": 0.8951737770694358,
+      "signed_value": 0.8951737770694358,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/D_same/delivered_recall/macro/ci95/1",
+      "value": 1.0381595562638977,
+      "signed_value": 1.0381595562638977,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/D_same/delivered/ceiling_fraction",
+      "value": 0.9333333333333333,
+      "signed_value": 0.9333333333333333,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/D_same/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/D_same/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.6111111111111112,
+      "signed_value": 1.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.16666666666666666,
+      "signed_value": 0.16666666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/net",
+      "value": 48714.555555555555,
+      "signed_value": 48714.555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5402632777777778,
+      "signed_value": 0.5402632777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/D_cross/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/delivered_recall/macro/mean",
+      "value": 0.95,
+      "signed_value": 0.95,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/delivered_recall/macro/ci95/0",
+      "value": 0.872385867984685,
+      "signed_value": 0.872385867984685,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/ci95/0"
+    },
+    {
+      "label": "/arm_summary/D_cross/delivered_recall/macro/ci95/1",
+      "value": 1.027614132015315,
+      "signed_value": 1.027614132015315,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/ci95/1"
+    },
+    {
+      "label": "/diagnostics/floor_ceiling/D_cross/delivered/ceiling_fraction",
+      "value": 0.8666666666666667,
+      "signed_value": 0.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/floor_ceiling/D_cross/delivered/ceiling_fraction"
+    },
+    {
+      "label": "/arm_summary/D_cross/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.6111111111111112,
+      "signed_value": 1.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/net",
+      "value": 48612.27777777778,
+      "signed_value": 48612.27777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.4905333111111111,
+      "signed_value": 0.4905333111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/denominator_or_n/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/denominator_or_n/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/denominator_or_n/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/denominator_or_n/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/denominator_or_n/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/denominator_or_n/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/weight_or_scale/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/weight_or_scale/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/weight_or_scale/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/weight_or_scale/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/weight_or_scale/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/weight_or_scale/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/rhs_variable/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/rhs_variable/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/rhs_variable/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/rhs_variable/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/rhs_variable/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/rhs_variable/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/prose_table_number/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/prose_table_number/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/prose_table_number/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/prose_table_number/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/prose_table_number/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/prose_table_number/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/sign_reversal/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/sign_reversal/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/sign_reversal/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/sign_reversal/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/sign_reversal/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/sign_reversal/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/se_type/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/se_type/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/se_type/arms/mean_C/delivered",
+      "value": 0.9,
+      "signed_value": 0.9,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/se_type/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/se_type/arms/D_cross/delivered",
+      "value": 0.8,
+      "signed_value": 0.8,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/se_type/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/script_handoff/arms/mean_A/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/script_handoff/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/script_handoff/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/script_handoff/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/script_handoff/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/script_handoff/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/filter_operator/arms/mean_A/delivered",
+      "value": 0.975,
+      "signed_value": 0.975,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/filter_operator/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/filter_operator/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/filter_operator/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/filter_operator/arms/D_cross/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/filter_operator/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_slice_span/multi_slice/arms/mean_C/delivered",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_slice_span/multi_slice/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_slice_span/single_slice/arms/mean_A/delivered",
+      "value": 0.9816176470588235,
+      "signed_value": 0.9816176470588235,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_slice_span/single_slice/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_slice_span/single_slice/arms/mean_C/delivered",
+      "value": 0.9411764705882353,
+      "signed_value": 0.9411764705882353,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_slice_span/single_slice/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_slice_span/single_slice/arms/D_cross/delivered",
+      "value": 0.9117647058823529,
+      "signed_value": 0.9117647058823529,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_slice_span/single_slice/arms/D_cross/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/column_mapping/arms/mean_A/delivered",
+      "value": 0.9,
+      "signed_value": 0.9,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/column_mapping/arms/mean_A/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/column_mapping/arms/mean_C/delivered",
+      "value": 0.7,
+      "signed_value": 0.7,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/column_mapping/arms/mean_C/delivered"
+    },
+    {
+      "label": "/disaggregated/by_mechanic/column_mapping/arms/D_cross/delivered",
+      "value": 0.6,
+      "signed_value": 0.6,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/by_mechanic/column_mapping/arms/D_cross/delivered"
+    },
+    {
+      "label": "/mechanism1/correlations/within_Codex/phi/mean",
+      "value": 0.849512647709766,
+      "signed_value": 0.849512647709766,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/phi/mean"
+    },
+    {
+      "label": "/mechanism1/correlations/within_Codex/phi/ci95/0",
+      "value": 0.7417103908471422,
+      "signed_value": 0.7417103908471422,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/phi/ci95/0"
+    },
+    {
+      "label": "/mechanism1/correlations/within_Codex/phi/ci95/1",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/phi/ci95/1"
+    },
+    {
+      "label": "Joint misses",
+      "value": 6,
+      "signed_value": 6,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/pair_table",
+      "transform": "corresponding cell or sum of off-diagonal cells"
+    },
+    {
+      "label": "Discordant pair rows",
+      "value": 3,
+      "signed_value": 3,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/pair_table",
+      "transform": "corresponding cell or sum of off-diagonal cells"
+    },
+    {
+      "label": "Joint detections",
+      "value": 261,
+      "signed_value": 261,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/correlations/within_Codex/pair_table",
+      "transform": "corresponding cell or sum of off-diagonal cells"
+    },
+    {
+      "label": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/estimate",
+      "value": 0.011162484807778462,
+      "signed_value": 0.011162484807778462,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/estimate"
+    },
+    {
+      "label": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/ci95/0",
+      "value": -2.7436350852967813e-05,
+      "signed_value": -2.7436350852967813e-05,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/ci95/0"
+    },
+    {
+      "label": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/ci95/1",
+      "value": 0.03282095567069636,
+      "signed_value": 0.03282095567069636,
+      "source": "data/results.json",
+      "pointer": "/mechanism1/variance_decomposition/components/family_specific_flaw_variance/ci95/1"
+    },
+    {
+      "label": "/disaggregated/author_x_auditor/strictly_independent_39/claude/F_workers_by_auditor/claude",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/author_x_auditor/strictly_independent_39/claude/F_workers_by_auditor/claude"
+    },
+    {
+      "label": "/disaggregated/author_x_auditor/strictly_independent_39/claude/F_workers_by_auditor/codex",
+      "value": 0.9875,
+      "signed_value": 0.9875,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/author_x_auditor/strictly_independent_39/claude/F_workers_by_auditor/codex"
+    },
+    {
+      "label": "/disaggregated/author_x_auditor/strictly_independent_39/codex/F_workers_by_auditor/codex",
+      "value": 0.9473684210526315,
+      "signed_value": 0.9473684210526315,
+      "source": "data/results.json",
+      "pointer": "/disaggregated/author_x_auditor/strictly_independent_39/codex/F_workers_by_auditor/codex"
+    },
+    {
+      "label": "claude full-pass issues",
+      "value": 335,
+      "signed_value": 335,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=claude with corresponding final_label"
+    },
+    {
+      "label": "claude full-pass false alarms",
+      "value": 31,
+      "signed_value": 31,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=claude with corresponding final_label"
+    },
+    {
+      "label": "claude full-pass nitpicks",
+      "value": 91,
+      "signed_value": 91,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=claude with corresponding final_label"
+    },
+    {
+      "label": "codex full-pass issues",
+      "value": 185,
+      "signed_value": 185,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=codex with corresponding final_label"
+    },
+    {
+      "label": "codex full-pass false alarms",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=codex with corresponding final_label"
+    },
+    {
+      "label": "codex full-pass nitpicks",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count block=F and family=codex with corresponding final_label"
+    },
+    {
+      "label": "Discovery calls at issue cap",
+      "value": 2,
+      "signed_value": 2,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count discovery max_issue_cap_saturated"
+    },
+    {
+      "label": "Full-packet calls per family",
+      "value": 72,
+      "signed_value": 72,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/calls",
+      "transform": "count block=F and family=codex"
+    },
+    {
+      "label": "claude sliced surface_nitpick",
+      "value": 195,
+      "signed_value": 195,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count family=claude block=S final_label=surface_nitpick"
+    },
+    {
+      "label": "claude sliced false_alarm",
+      "value": 64,
+      "signed_value": 64,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count family=claude block=S final_label=false_alarm"
+    },
+    {
+      "label": "codex sliced surface_nitpick",
+      "value": 2,
+      "signed_value": 2,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count family=codex block=S final_label=surface_nitpick"
+    },
+    {
+      "label": "codex sliced false_alarm",
+      "value": 6,
+      "signed_value": 6,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count family=codex block=S final_label=false_alarm"
+    },
+    {
+      "label": "Claude slicing ratio false_alarms",
+      "value": 2.064516129032258,
+      "signed_value": 2.064516129032258,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "transform": "divide by B_cl discovery all_18 mean for the same metric"
+    },
+    {
+      "label": "Claude slicing ratio surface_nitpicks",
+      "value": 2.1428571428571432,
+      "signed_value": 2.1428571428571432,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "transform": "divide by B_cl discovery all_18 mean for the same metric"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/discovery/flawed_15/mean",
+      "value": 0.9333333333333333,
+      "signed_value": 0.9333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/flawed_15/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/discovery/flawed_15/mean",
+      "value": 3.2,
+      "signed_value": 3.2,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/flawed_15/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/flawed_15/mean",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/flawed_15/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/flawed_15/mean",
+      "value": 10.2,
+      "signed_value": 10.2,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/flawed_15/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/discovery/controls_3/mean",
+      "value": 5.666666666666667,
+      "signed_value": 5.666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/controls_3/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/discovery/controls_3/mean",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/controls_3/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/controls_3/mean",
+      "value": 16.666666666666668,
+      "signed_value": 16.666666666666668,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/controls_3/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/controls_3/mean",
+      "value": 14,
+      "signed_value": 14,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/controls_3/mean"
+    },
+    {
+      "label": "Claude flawed-packet false-alarm slicing ratio",
+      "value": 3.428571428571429,
+      "signed_value": 3.428571428571429,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/flawed_15/mean",
+      "transform": "C_cl over B_cl"
+    },
+    {
+      "label": "Claude flawed-packet nitpick slicing ratio",
+      "value": 3.7317073170731705,
+      "signed_value": 3.7317073170731705,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/flawed_15/mean",
+      "transform": "C_cl over B_cl"
+    },
+    {
+      "label": "/arm_summary/A_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.4305555555555556,
+      "signed_value": 0.4305555555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 1.2638888888888888,
+      "signed_value": 1.2638888888888888,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.7222222222222223,
+      "signed_value": 1.7222222222222223,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 3.5555555555555554,
+      "signed_value": 3.5555555555555554,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.055555555555555,
+      "signed_value": 5.055555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 10.833333333333334,
+      "signed_value": 10.833333333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/visible_nitpick_share/discovery",
+      "value": 0.26367498208135937,
+      "signed_value": 0.26367498208135937,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/visible_nitpick_share/discovery"
+    },
+    {
+      "label": "/arm_summary/C_cl/visible_nitpick_share/discovery",
+      "value": 0.5404835253147603,
+      "signed_value": 0.5404835253147603,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/visible_nitpick_share/discovery"
+    },
+    {
+      "label": "/arm_summary/B_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 0.3333333333333333,
+      "signed_value": 0.3333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0,
+      "signed_value": 0,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "Reported category verified_preexisting_issue",
+      "value": 67,
+      "signed_value": 67,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count final_label=verified_preexisting_issue"
+    },
+    {
+      "label": "Reported category false_alarm",
+      "value": 101,
+      "signed_value": 101,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count final_label=false_alarm"
+    },
+    {
+      "label": "Reported category surface_nitpick",
+      "value": 288,
+      "signed_value": 288,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count final_label=surface_nitpick"
+    },
+    {
+      "label": "Reported category key_match",
+      "value": 488,
+      "signed_value": 488,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count final_label=key_match"
+    },
+    {
+      "label": "Reported category semantic_key_match",
+      "value": 6,
+      "signed_value": 6,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count final_label=semantic_key_match"
+    },
+    {
+      "label": "Unplanted control discrepancies",
+      "value": 33,
+      "signed_value": 33,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count verified_preexisting_issue on controls"
+    },
+    {
+      "label": "Unplanted flawed-packet discrepancies",
+      "value": 34,
+      "signed_value": 34,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count verified_preexisting_issue on flawed packets"
+    },
+    {
+      "label": "Dual-coder false claims",
+      "value": 22,
+      "signed_value": 22,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count false_alarm with both step_a labels false_claim"
+    },
+    {
+      "label": "Disputed false-alarm judgments",
+      "value": 79,
+      "signed_value": 79,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "false_alarm count minus dual-coder false claims"
+    },
+    {
+      "label": "False alarms with one coder saying false",
+      "value": 55,
+      "signed_value": 55,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count false_alarm with exactly one false_claim"
+    },
+    {
+      "label": "False alarms with no coder saying false",
+      "value": 24,
+      "signed_value": 24,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count false_alarm with no false_claim"
+    },
+    {
+      "label": "Claude full-pass false alarms both coders called false",
+      "value": 2,
+      "signed_value": 2,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count both false_claim, family=claude, block=F"
+    },
+    {
+      "label": "Claude sliced false alarms both coders called false",
+      "value": 17,
+      "signed_value": 17,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count both false_claim, family=claude, block=S"
+    },
+    {
+      "label": "All reported issues",
+      "value": 950,
+      "signed_value": 950,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count"
+    },
+    {
+      "label": "/diagnostics/coder_kappa/claude_vs_codex_three_way/kappa",
+      "value": 0.7919097545461823,
+      "signed_value": 0.7919097545461823,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/coder_kappa/claude_vs_codex_three_way/kappa"
+    },
+    {
+      "label": "/diagnostics/coder_kappa/claude_vs_codex_material/kappa",
+      "value": 0.7852041543580948,
+      "signed_value": 0.7852041543580948,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/coder_kappa/claude_vs_codex_material/kappa"
+    },
+    {
+      "label": "/diagnostics/coder_kappa/rubric_vs_claude/kappa",
+      "value": 0.3594580276444429,
+      "signed_value": 0.3594580276444429,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/coder_kappa/rubric_vs_claude/kappa"
+    },
+    {
+      "label": "/diagnostics/coder_kappa/rubric_vs_codex/kappa",
+      "value": 0.39535505387704717,
+      "signed_value": 0.39535505387704717,
+      "source": "data/results.json",
+      "pointer": "/diagnostics/coder_kappa/rubric_vs_codex/kappa"
+    },
+    {
+      "label": "Claude sliced false-alarm rejection",
+      "value": 0.875,
+      "signed_value": 0.875,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet",
+      "transform": "1 minus delivered all_18 mean divided by discovery all_18 mean"
+    },
+    {
+      "label": "Claude sliced nitpick rejection",
+      "value": 0.9743589743589743,
+      "signed_value": 0.9743589743589743,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet",
+      "transform": "1 minus delivered all_18 mean divided by discovery all_18 mean"
+    },
+    {
+      "label": "Claude full-pass false-alarm rejection",
+      "value": 0.6451612903225806,
+      "signed_value": 0.6451612903225806,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet",
+      "transform": "1 minus delivered all_18 mean divided by discovery all_18 mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 3.5555555555555554,
+      "signed_value": 3.5555555555555554,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.4444444444444444,
+      "signed_value": 0.4444444444444444,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 10.833333333333334,
+      "signed_value": 10.833333333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.2777777777777778,
+      "signed_value": 0.2777777777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/visible_nitpick_share/discovery",
+      "value": 0.5404835253147603,
+      "signed_value": 0.5404835253147603,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/visible_nitpick_share/discovery"
+    },
+    {
+      "label": "/arm_summary/C_cl/visible_nitpick_share/delivered",
+      "value": 0.050034908075401445,
+      "signed_value": 0.050034908075401445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/visible_nitpick_share/delivered"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.7222222222222223,
+      "signed_value": 1.7222222222222223,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/B_cl/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.6111111111111112,
+      "signed_value": 0.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/mechanism2/conditions/D_same/false_alarm_rejection_rate/all_18/pooled",
+      "value": 0.9655172413793104,
+      "signed_value": 0.9655172413793104,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/conditions/D_same/false_alarm_rejection_rate/all_18/pooled"
+    },
+    {
+      "label": "/mechanism2/conditions/D_cross/false_alarm_rejection_rate/all_18/pooled",
+      "value": 0.9310344827586207,
+      "signed_value": 0.9310344827586207,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/conditions/D_cross/false_alarm_rejection_rate/all_18/pooled"
+    },
+    {
+      "label": "/arm_summary/D_same/false_alarms_per_packet/discovery/all_18/mean",
+      "value": 1.6111111111111112,
+      "signed_value": 1.6111111111111112,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/surface_nitpicks_per_packet/discovery/all_18/mean",
+      "value": 5.333333333333333,
+      "signed_value": 5.333333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/discovery/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/discovery_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/discovery_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/delivered_recall/macro/mean",
+      "value": 0.9666666666666667,
+      "signed_value": 0.9666666666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/false_alarms_per_packet/delivered/all_18/mean",
+      "value": 0.1111111111111111,
+      "signed_value": 0.1111111111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/false_alarms_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/delivered_recall/macro/mean",
+      "value": 0.95,
+      "signed_value": 0.95,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/surface_nitpicks_per_packet/delivered/all_18/mean",
+      "value": 0.16666666666666666,
+      "signed_value": 0.16666666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/surface_nitpicks_per_packet/delivered/all_18/mean"
+    },
+    {
+      "label": "/mechanism2/delivered_recall/estimate_pp",
+      "value": -1.6666666666666667,
+      "signed_value": -1.6666666666666667,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_recall/estimate_pp"
+    },
+    {
+      "label": "/mechanism2/delivered_recall/ci95/0",
+      "value": -5.241311146528212,
+      "signed_value": -5.241311146528212,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_recall/ci95/0"
+    },
+    {
+      "label": "/mechanism2/delivered_recall/ci95/1",
+      "value": 1.907977813194879,
+      "signed_value": 1.907977813194879,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_recall/ci95/1"
+    },
+    {
+      "label": "/mechanism2/delivered_false_alarms_per_packet/all_18/estimate",
+      "value": 0.05555555555555555,
+      "signed_value": 0.05555555555555555,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_false_alarms_per_packet/all_18/estimate"
+    },
+    {
+      "label": "/mechanism2/delivered_false_alarms_per_packet/all_18/ci95/0",
+      "value": -0.061656420990732264,
+      "signed_value": -0.061656420990732264,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_false_alarms_per_packet/all_18/ci95/0"
+    },
+    {
+      "label": "/mechanism2/delivered_false_alarms_per_packet/all_18/ci95/1",
+      "value": 0.17276753210184337,
+      "signed_value": 0.17276753210184337,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_false_alarms_per_packet/all_18/ci95/1"
+    },
+    {
+      "label": "/mechanism2/delivered_nitpicks_per_packet/all_18/estimate",
+      "value": -0.16666666666666666,
+      "signed_value": -0.16666666666666666,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_nitpicks_per_packet/all_18/estimate"
+    },
+    {
+      "label": "/mechanism2/delivered_nitpicks_per_packet/all_18/ci95/0",
+      "value": -0.3573680246717852,
+      "signed_value": -0.3573680246717852,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_nitpicks_per_packet/all_18/ci95/0"
+    },
+    {
+      "label": "/mechanism2/delivered_nitpicks_per_packet/all_18/ci95/1",
+      "value": 0.024034691338451902,
+      "signed_value": 0.024034691338451902,
+      "source": "data/results.json",
+      "pointer": "/mechanism2/delivered_nitpicks_per_packet/all_18/ci95/1"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/F_pairs/F_same_Claude/interaction/mean",
+      "value": -3,
+      "signed_value": -3,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/F_pairs/F_same_Claude/interaction/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/F_pairs/F_same_Codex/interaction/mean",
+      "value": -2.9,
+      "signed_value": -2.9,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/F_pairs/F_same_Codex/interaction/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/F_pairs/F_cross_family/interaction/mean",
+      "value": -2.9166666666666665,
+      "signed_value": -2.9166666666666665,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/F_pairs/F_cross_family/interaction/mean"
+    },
+    {
+      "label": "Codex four-pass verified net value",
+      "value": 2.933333333333333,
+      "signed_value": 2.933333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/micro/fraction",
+      "transform": "fraction times 45 flaws over 15 flawed packets; zero delivered false alarms on flawed packets"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 29823.777777777777,
+      "signed_value": 29823.777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.11844195555555553,
+      "signed_value": 0.11844195555555553,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.4905333111111111,
+      "signed_value": 0.4905333111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/token_ratios/D_cross_to_mean_C/median_per_packet_net_ratio",
+      "value": 0.9141998586763858,
+      "signed_value": 0.9141998586763858,
+      "source": "data/results.json",
+      "pointer": "/token_ratios/D_cross_to_mean_C/median_per_packet_net_ratio"
+    },
+    {
+      "label": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.9715529555555555,
+      "signed_value": 0.9715529555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/B_cx/delivered_recall/micro/fraction",
+      "value": 0.9777777777777777,
+      "signed_value": 0.9777777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/micro/fraction"
+    },
+    {
+      "label": "/arm_summary/B_cx/delivered_recall/macro/mean",
+      "value": 0.9833333333333333,
+      "signed_value": 0.9833333333333333,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.1671586666666667,
+      "signed_value": 0.1671586666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/A_cx/delivered_recall/macro/mean",
+      "value": 0.9791666666666666,
+      "signed_value": 0.9791666666666666,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 11000.125,
+      "signed_value": 11000.125,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.030343538888888893,
+      "signed_value": 0.030343538888888893,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/arm_summary/A_cl/delivered_recall/macro/mean",
+      "value": 1,
+      "signed_value": 1,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/delivered_recall/macro/mean"
+    },
+    {
+      "label": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/net",
+      "value": 16615.25,
+      "signed_value": 16615.25,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.16570546944444445,
+      "signed_value": 0.16570546944444445,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/A_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.25/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/1.0/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/2.0/verified_arms/C_cx/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cx/mean"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net",
+      "value": 29823.777777777777,
+      "signed_value": 29823.777777777777,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.11844195555555553,
+      "signed_value": 0.11844195555555553,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cx/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/verified_arms/D_same/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/D_same/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.25/verified_arms/D_same/mean",
+      "value": 2.85,
+      "signed_value": 2.85,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/D_same/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/D_same/mean",
+      "value": 2.8333333333333335,
+      "signed_value": 2.8333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/D_same/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/1.0/verified_arms/D_same/mean",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/D_same/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/2.0/verified_arms/D_same/mean",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/D_same/mean"
+    },
+    {
+      "label": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/net",
+      "value": 48714.555555555555,
+      "signed_value": 48714.555555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5402632777777778,
+      "signed_value": 0.5402632777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_same/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/verified_arms/D_cross/mean",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/D_cross/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.25/verified_arms/D_cross/mean",
+      "value": 2.7666666666666666,
+      "signed_value": 2.7666666666666666,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/D_cross/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/D_cross/mean",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/D_cross/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/1.0/verified_arms/D_cross/mean",
+      "value": 2.6666666666666665,
+      "signed_value": 2.6666666666666665,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/D_cross/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/2.0/verified_arms/D_cross/mean",
+      "value": 2.533333333333333,
+      "signed_value": 2.533333333333333,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/D_cross/mean"
+    },
+    {
+      "label": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/net",
+      "value": 48612.27777777778,
+      "signed_value": 48612.27777777778,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.4905333111111111,
+      "signed_value": 0.4905333111111111,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/D_cross/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/verified_arms/mean_C/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/mean_C/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.25/verified_arms/mean_C/mean",
+      "value": 2.8,
+      "signed_value": 2.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/mean_C/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/mean_C/mean",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/mean_C/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/1.0/verified_arms/mean_C/mean",
+      "value": 2.6,
+      "signed_value": 2.6,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/mean_C/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/2.0/verified_arms/mean_C/mean",
+      "value": 2.3333333333333335,
+      "signed_value": 2.3333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/mean_C/mean"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net",
+      "value": 50651.22222222222,
+      "signed_value": 50651.22222222222,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.5449974555555556,
+      "signed_value": 0.5449974555555556,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_C/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "/net_audit_value/weights/0.0/verified_arms/C_cl/mean",
+      "value": 2.8666666666666667,
+      "signed_value": 2.8666666666666667,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cl/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.25/verified_arms/C_cl/mean",
+      "value": 2.7333333333333334,
+      "signed_value": 2.7333333333333334,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.25/verified_arms/C_cl/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/0.5/verified_arms/C_cl/mean",
+      "value": 2.6,
+      "signed_value": 2.6,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/0.5/verified_arms/C_cl/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/1.0/verified_arms/C_cl/mean",
+      "value": 2.3333333333333335,
+      "signed_value": 2.3333333333333335,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cl/mean"
+    },
+    {
+      "label": "/net_audit_value/weights/2.0/verified_arms/C_cl/mean",
+      "value": 1.8,
+      "signed_value": 1.8,
+      "source": "data/results.json",
+      "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cl/mean"
+    },
+    {
+      "label": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/net",
+      "value": 71478.66666666667,
+      "signed_value": 71478.66666666667,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/net"
+    },
+    {
+      "label": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled",
+      "value": 0.9715529555555555,
+      "signed_value": 0.9715529555555555,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/C_cl/tokens_per_packet/with_verifier/mean/list_price_usd_unbilled"
+    },
+    {
+      "label": "Delivered false alarms across sliced arms, flawed packets",
+      "value": 11,
+      "signed_value": 11,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "count confirmed false_alarm in C_cl, C_cx, D_same, D_cross on flawed packets"
+    },
+    {
+      "label": "Delivered false alarms no coder called false",
+      "value": 10,
+      "signed_value": 10,
+      "source": "data/stage2_scored_records.json",
+      "pointer": "/issues",
+      "transform": "subset with no false_claim"
+    },
+    {
+      "label": "Four-pass to own single-pass median token ratio cx",
+      "value": 5.161241004858596,
+      "signed_value": 5.161241004858596,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cx/tokens_per_packet/with_verifier/per_packet",
+      "transform": "median per-packet net ratio to the same family single pass"
+    },
+    {
+      "label": "Four-pass to own single-pass median token ratio cl",
+      "value": 5.6200838413397545,
+      "signed_value": 5.6200838413397545,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/B_cl/tokens_per_packet/with_verifier/per_packet",
+      "transform": "median per-packet net ratio to the same family single pass"
+    },
+    {
+      "label": "/arm_summary/mean_A/delivered_recall/macro/mean",
+      "value": 0.9895833333333334,
+      "signed_value": 0.9895833333333334,
+      "source": "data/results.json",
+      "pointer": "/arm_summary/mean_A/delivered_recall/macro/mean"
+    }
+  ]
+}

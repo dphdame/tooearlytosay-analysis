@@ -1,0 +1,45 @@
+{
+  "article_level_indices": 73,
+  "coverage_script_exists": false,
+  "dedicated_assessment": "Manual title/context inspection of literal-search hits: primary hits cite media slant, adjacent hits mean complementary methods. No dedicated bundle-demand page located within this census; literal searches do not establish conceptual novelty or remote deployment.",
+  "dedicated_bundle_demand_articles": 0,
+  "html_files": 76,
+  "root": "/Users/vserver/code/tooearlytosay-work/public/research/methodology",
+  "searches": {
+    "adjacent": {
+      "command": [
+        "rg",
+        "-i",
+        "-o",
+        "--count-matches",
+        "--glob",
+        "*.html",
+        "complement|correlated preferences|correlated tastes|unobserved heterogeneity|simulated (maximum )?likelihood|Halton|mixed logit|state dependence",
+        "/Users/vserver/code/tooearlytosay-work/public/research/methodology"
+      ],
+      "files": 2,
+      "occurrences": 2,
+      "per_file": {
+        "grocery-tier-validation/index.html": 1,
+        "medicaid-fraud-classifier/index.html": 1
+      }
+    },
+    "primary": {
+      "command": [
+        "rg",
+        "-i",
+        "-o",
+        "--count-matches",
+        "--glob",
+        "*.html",
+        "multihoming|complementarity|Gentzkow|bundle choice|discrete choice|substitutability",
+        "/Users/vserver/code/tooearlytosay-work/public/research/methodology"
+      ],
+      "files": 1,
+      "occurrences": 2,
+      "per_file": {
+        "cycling-through-bad-ideas-faster/index.html": 2
+      }
+    }
+  }
+}

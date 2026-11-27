@@ -1,0 +1,66 @@
+{
+  "scope": "Additive post-Gate-3 calculation at frozen rounded Table 3 utility parameters; integration precision only, not parameter uncertainty, empirical acceptance, a re-estimation, or a replacement of frozen results.",
+  "seed": 20261031,
+  "draws": 4000000,
+  "chunk_size": 200000,
+  "source_sha256": {
+    "code/verify_scale_complementarity.py": "69aebf41759086b387524974f169bb495ef8ab4eda144b6f5a691bbf19b96c39",
+    "code/verify_encompassing_robustness.py": "10c0a9a81b5117daa5c363207f69276e1e8d4074025396e730ead147ce01b6bb",
+    "data/results.json": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27",
+    "data/results_robustness.json": "515e6795a40ce4ed39e1171dbdc5a4b232d086abd075ebca311cd09dca4a1a61"
+  },
+  "start_quarter": "2024Q2",
+  "end_quarter": "2026Q1",
+  "definitions": {
+    "conditional": "P(OpenAI given Anthropic) = E[P(Anthropic/OpenAI)] / E[P(Anthropic adoption)] in the eleven-choice model.",
+    "decline": "1 - end_conditional/start_conditional; same theta/gamma draws in all scenarios; delta fixed at 2024Q2.",
+    "mcse": "Same paired iid delta-method influence function as paper_checks: sample SD of -IF_end/start + end*IF_start/start**2, ddof=1, divided by sqrt(draws).",
+    "budget": "Fixed four million draws from the harness seed; first 200000 reproduce the frozen block exactly; no outcome-dependent stopping or seed selection."
+  },
+  "baseline_reproduction": {
+    "exact_match": true,
+    "draws": 200000,
+    "start_conditional": 0.5837426214321852,
+    "comparisons": [
+      {
+        "name": "paper.conditional_decline_all_Gamma",
+        "computed": 0.5384693154414426,
+        "mcse": 0.02910960023905628,
+        "target": 0.83,
+        "gap_to_target_points": 29.153068455855735,
+        "end_conditional": 0.26941513167560327,
+        "definition": "Reading: fix all delta at 2024Q2, keep the same theta/gamma draws and distributions, replace all six mean interactions by 2026Q1."
+      },
+      {
+        "name": "paper.conditional_decline_only_OA_Gamma",
+        "computed": 0.44058976645499426,
+        "mcse": 0.031103209855913402,
+        "target": 0.83,
+        "gap_to_target_points": 38.94102335450057,
+        "end_conditional": 0.32655159618555263,
+        "definition": "Alternate reading: only the Anthropic/OpenAI interaction changes."
+      }
+    ]
+  },
+  "start_conditional": 0.6277899328099741,
+  "comparisons": [
+    {
+      "name": "paper.conditional_decline_all_Gamma",
+      "computed": 0.47072256361212783,
+      "mcse": 0.0063128184264304886,
+      "target": 0.83,
+      "gap_to_target_points": 35.92774363878721,
+      "end_conditional": 0.3322750462277776,
+      "definition": "Reading: fix all delta at 2024Q2, keep the same theta/gamma draws and distributions, replace all six mean interactions by 2026Q1."
+    },
+    {
+      "name": "paper.conditional_decline_only_OA_Gamma",
+      "computed": 0.3643856462418886,
+      "mcse": 0.006209603714027199,
+      "target": 0.83,
+      "gap_to_target_points": 46.561435375811136,
+      "end_conditional": 0.39903229243885985,
+      "definition": "Alternate reading: only the Anthropic/OpenAI interaction changes."
+    }
+  ]
+}
