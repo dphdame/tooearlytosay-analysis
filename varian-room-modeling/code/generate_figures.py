@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Generate one-panel figures from the verified empirical results sidecar.
+"""Generate one-panel figures from the verified summary sidecar (`data/results.json`).
 
-Every data graphic summarizes verified public-study estimates stored in
-`data/results.json`. Every matplotlib figure is checked for artist overlap via
-`code/figure_overlap_check.py` before saving. The conceptual schematic carries
-no numerical claim.
+This script is part of a summary-and-figure reproduction package
+(`SUMMARY_AND_FIGURE_REPRODUCTION`). Figures 3-5 summarize public-study
+empirical and demand-model results; Figures 2 and 6 summarize the 504-call
+mutated-packet benchmark and are labeled `SOFTWARE_TEST` software demonstrations
+(not empirical practitioner workshop data). Every matplotlib figure is checked
+for artist overlap via `code/figure_overlap_check.py` before saving.
 """
 from __future__ import annotations
 
@@ -180,7 +182,7 @@ def penalty_separation(data: dict[str, object]) -> None:
     y = np.arange(5)
     fig, ax = plt.subplots(figsize=(8.2, 4.6))
     fig.subplots_adjust(left=0.28, right=0.97, bottom=0.17, top=0.79)
-    decorate(ax, "Zero false-alarm cost ties four setups; positive cost separates them")
+    decorate(ax, "SOFTWARE_TEST: positive false-alarm cost separates tied setups")
     ax.hlines(y, w2, w0, color="#B9C6C5", linewidth=2.2, zorder=1)
     ax.scatter(w0, y, s=110, color=CORAL, zorder=3)
     ax.scatter(w2, y, s=48, color=TEAL, zorder=4)
@@ -188,7 +190,7 @@ def penalty_separation(data: dict[str, object]) -> None:
     ax.invert_yaxis()
     ax.set_xlim(1.5, 3.1)
     ax.set_xticks([1.6, 2.0, 2.4, 2.8], ["1.6", "2.0", "2.4", "2.8"])
-    ax.set_xlabel("Net audit value per flawed packet (V = TP - w * FA)", fontsize=12.5, color=NAVY)
+    ax.set_xlabel("Net audit value per scripted packet (V = TP - w * FA)", fontsize=12.5, color=NAVY)
     fig.text(0.28, 0.855, "Coral: zero false-alarm penalty (w = 0.00)", fontsize=11.5, color=CORAL)
     fig.text(0.28, 0.815, "Teal: two-unit false-alarm penalty (w = 2.00)", fontsize=11.5, color=TEAL)
     save_checked(fig, "figure2_penalty_separation.png")
@@ -252,16 +254,16 @@ def recall(data: dict[str, object]) -> None:
     y = np.arange(2)
     fig, ax = plt.subplots(figsize=(8.2, 4.6))
     fig.subplots_adjust(left=0.25, right=0.97, bottom=0.17, top=0.79)
-    decorate(ax, "Scoring rule changes the apparent value of repeated passes")
+    decorate(ax, "SOFTWARE_TEST: scoring rule changes repeated-pass recall")
     ax.barh(y - 0.16, np.array(first) * 100, height=0.28, color=NAVY, zorder=2)
     ax.barh(y + 0.16, np.array(fourth) * 100, height=0.28, color=TEAL, zorder=2)
     ax.set_yticks(y, groups)
     ax.invert_yaxis()
     ax.set_xlim(0, 105)
     ax.set_xticks(range(0, 101, 20), [f"{i}%" for i in range(0, 101, 20)])
-    ax.set_xlabel("Two-family macro recall", fontsize=12.5, color=NAVY)
-    fig.text(0.25, 0.855, "Deep slate: single full-packet pass", fontsize=11.5, color=NAVY)
-    fig.text(0.25, 0.815, "Teal: four passes plus verification", fontsize=11.5, color=TEAL)
+    ax.set_xlabel("Two-family macro recall on 15 scripted packets", fontsize=12.5, color=NAVY)
+    fig.text(0.25, 0.855, "Deep slate: single full-packet pass (software demonstration)", fontsize=11.5, color=NAVY)
+    fig.text(0.25, 0.815, "Teal: four passes plus verification (not workshop data)", fontsize=11.5, color=TEAL)
     save_checked(fig, "figure6_recall_scoring.png")
 
 

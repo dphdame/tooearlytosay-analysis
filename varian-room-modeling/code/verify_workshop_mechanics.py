@@ -1,10 +1,21 @@
 #!/usr/bin/env python3
-"""Build and verify the empirical results sidecar for varian-room-modeling.
+"""Verify pinned upstream summary artifacts and build the results sidecar.
 
-This script reads the four tracked upstream public-study artifacts in
-`data/upstream/`, verifies their SHA-256 digests and exact JSON/CSV pointers,
-and writes `data/results.json` with the plotted scalar bindings used by
-`code/generate_figures.py` and the published article.
+This script is a summary-and-figure reproduction verifier
+(`SUMMARY_AND_FIGURE_REPRODUCTION`). It does not re-estimate the underlying
+regressions or benchmark calls from raw primary microdata; instead, it verifies
+the four bundled upstream summary artifacts in `data/upstream/` against their
+pinned immutable upstream identifiers, expected SHA-256 digests, and byte sizes
+in `data/upstream/UPSTREAM_MANIFEST.json` (and cross-checks sibling study paths
+when present in a full `tooearlytosay-analysis` checkout).
+
+Evidence classification is preserved strictly:
+- Checks 1-3 (`regime_shifts`, `fraud_triage`, `ai_complementarity`) are
+  `PUBLIC_STUDY_SUMMARY_ARTIFACT` summaries from published empirical and
+  demand-model studies.
+- Checks 4-5 (`concept_equivalence_audit`, `penalty_separation_audit`) come from
+  the 504-call mutated-packet benchmark and are labeled
+  `SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA` throughout.
 """
 from __future__ import annotations
 
@@ -18,11 +29,51 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = ROOT / "data" / "upstream"
+MANIFEST_PATH = UPSTREAM / "UPSTREAM_MANIFEST.json"
 
-PH = UPSTREAM / "regime_comparison_summary.csv"
-MCRR = UPSTREAM / "mcrr_key_numbers.json"
-AI_LOCAL = UPSTREAM / "scale_dependent_complementarity_results.json"
-AUDIT_LOCAL = UPSTREAM / "token_scaling_audit_results.json"
+PINNED_UPSTREAM_ARTIFACTS: dict[str, dict[str, object]] = {
+    "regime_shifts": {
+        "upstream_study_id": "tooearlytosay:public-health-spending-regime-shifts:2026-10-27",
+        "upstream_article_url": "https://tooearlytosay.com/research/health-policy/public-health-spending-regime-shifts/",
+        "upstream_repo_path": "public-health-regime-shifts/data/regime_comparison_summary.csv",
+        "bundled_path": "data/upstream/regime_comparison_summary.csv",
+        "expected_sha256": "27c428f00299f685561986e0bcc088120fca230eaf21b86b1ea490fcf95f1c46",
+        "expected_bytes": 5913,
+        "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+    },
+    "fraud_triage": {
+        "upstream_study_id": "tooearlytosay:medicaid-managed-care-fraud-triage:2026-11-15",
+        "upstream_article_url": "https://tooearlytosay.com/research/health-policy/medicaid-managed-care-fraud-triage/",
+        "upstream_repo_path": "medicaid-managed-care-fraud-triage/outputs/tables/mcrr_key_numbers.json",
+        "bundled_path": "data/upstream/mcrr_key_numbers.json",
+        "expected_sha256": "ac274762600dddebd8480edb4f9c73b760bd46e231a109cc35d38143a7534935",
+        "expected_bytes": 3220,
+        "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+    },
+    "ai_complementarity": {
+        "upstream_study_id": "tooearlytosay:scale-dependent-complementarity-ai:2026-11-01",
+        "upstream_article_url": "https://tooearlytosay.com/research/methodology/scale-dependent-complementarity-ai/",
+        "upstream_repo_path": "scale-dependent-complementarity-ai/data/results.json",
+        "bundled_path": "data/upstream/scale_dependent_complementarity_results.json",
+        "expected_sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27",
+        "expected_bytes": 3760410,
+        "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+    },
+    "token_scaling_audit": {
+        "upstream_study_id": "tooearlytosay:token-scaling-econometric-audit:2026-11-01:SOFTWARE_TEST",
+        "upstream_article_url": "https://tooearlytosay.com/research/methodology/token-scaling-econometric-audit/",
+        "upstream_repo_path": "token-scaling-econometric-audit/data/results.json",
+        "bundled_path": "data/upstream/token_scaling_audit_results.json",
+        "expected_sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26",
+        "expected_bytes": 907756,
+        "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
+    },
+}
+
+PH = ROOT / str(PINNED_UPSTREAM_ARTIFACTS["regime_shifts"]["bundled_path"])
+MCRR = ROOT / str(PINNED_UPSTREAM_ARTIFACTS["fraud_triage"]["bundled_path"])
+AI_LOCAL = ROOT / str(PINNED_UPSTREAM_ARTIFACTS["ai_complementarity"]["bundled_path"])
+AUDIT_LOCAL = ROOT / str(PINNED_UPSTREAM_ARTIFACTS["token_scaling_audit"]["bundled_path"])
 
 
 def sha256(path: Path) -> str:
@@ -45,16 +96,71 @@ def require_close(label: str, got: float, expected: float, tol: float = 1e-12) -
         raise RuntimeError(f"Source check failed for {label}: {got!r} != {expected!r}")
 
 
-def source_record(path: Path, evidence_status: str, selected: dict[str, object]) -> dict[str, object]:
-    return {
-        "path": rel_path(path),
-        "sha256": sha256(path),
-        "evidence_status": evidence_status,
-        "selected": selected,
-    }
+def verify_pinned_manifest() -> dict[str, dict[str, object]]:
+    if not MANIFEST_PATH.exists():
+        raise RuntimeError(f"Missing upstream manifest: {rel_path(MANIFEST_PATH)}")
+    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    if manifest.get("package_scope") != "SUMMARY_AND_FIGURE_REPRODUCTION":
+        raise RuntimeError(f"Unexpected package_scope in manifest: {manifest.get('package_scope')!r}")
+    artifacts = manifest.get("artifacts", {})
+    if set(artifacts.keys()) != set(PINNED_UPSTREAM_ARTIFACTS.keys()):
+        raise RuntimeError("Manifest artifact keys do not match pinned upstream artifact table")
+
+    verified_records: dict[str, dict[str, object]] = {}
+    for key, pinned in PINNED_UPSTREAM_ARTIFACTS.items():
+        entry = artifacts[key]
+        for field in (
+            "upstream_study_id",
+            "upstream_article_url",
+            "upstream_repo_path",
+            "bundled_path",
+            "expected_sha256",
+            "expected_bytes",
+            "evidence_status",
+        ):
+            if entry.get(field) != pinned[field]:
+                raise RuntimeError(f"Manifest mismatch for {key}.{field}: {entry.get(field)!r} != {pinned[field]!r}")
+
+        bundled_file = ROOT / str(pinned["bundled_path"])
+        if not bundled_file.exists():
+            raise RuntimeError(f"Missing bundled upstream artifact: {pinned['bundled_path']}")
+        actual_bytes = bundled_file.stat().st_size
+        if actual_bytes != int(pinned["expected_bytes"]):
+            raise RuntimeError(
+                f"Byte size mismatch for {pinned['bundled_path']}: {actual_bytes} != {pinned['expected_bytes']}"
+            )
+        actual_sha = sha256(bundled_file)
+        if actual_sha != str(pinned["expected_sha256"]):
+            raise RuntimeError(
+                f"SHA-256 mismatch for {pinned['bundled_path']}: {actual_sha} != {pinned['expected_sha256']}"
+            )
+
+        sibling_file = ROOT.parent / str(pinned["upstream_repo_path"])
+        sibling_verified = False
+        if sibling_file.exists():
+            sibling_sha = sha256(sibling_file)
+            if sibling_sha != str(pinned["expected_sha256"]):
+                raise RuntimeError(
+                    f"Sibling upstream file drifted from pinned SHA-256 for {key}: {sibling_sha} != {pinned['expected_sha256']}"
+                )
+            sibling_verified = True
+
+        verified_records[key] = {
+            "upstream_study_id": pinned["upstream_study_id"],
+            "upstream_article_url": pinned["upstream_article_url"],
+            "upstream_repo_path": pinned["upstream_repo_path"],
+            "path": str(pinned["bundled_path"]),
+            "expected_sha256": pinned["expected_sha256"],
+            "sha256": actual_sha,
+            "sha256_verified": True,
+            "byte_size": actual_bytes,
+            "sibling_checkout_verified": sibling_verified,
+            "evidence_status": pinned["evidence_status"],
+        }
+    return verified_records
 
 
-def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
+def load_upstream(verified_records: dict[str, dict[str, object]]) -> tuple[dict[str, object], list[dict[str, object]]]:
     with PH.open(encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     selected_rows = {
@@ -219,32 +325,29 @@ def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
         )
 
     sources = [
-        source_record(
-            PH,
-            "PUBLIC_STUDY_DATA",
-            {"selected_rows": {k: {"csv_specification": v["specification"]} for k, v in regime.items()}},
-        ),
-        source_record(
-            MCRR,
-            "PUBLIC_STUDY_DATA",
-            {"twfe": {"pointer": "/twfe_tot_comp"}, "decomposition": {"pointers": ["/decomp_50_all", "/decomp_50_fraud"]}},
-        ),
-        source_record(
-            AI_LOCAL,
-            "PUBLIC_STUDY_DATA",
-            {k: {"pointer": p, "raw_value": ai_values[k]} for k, p in ai_pointers.items()},
-        ),
-        source_record(
-            AUDIT_LOCAL,
-            "PUBLIC_STUDY_DATA",
-            {
+        {
+            **verified_records["regime_shifts"],
+            "selected": {"selected_rows": {k: {"csv_specification": v["specification"]} for k, v in regime.items()}},
+        },
+        {
+            **verified_records["fraud_triage"],
+            "selected": {"twfe": {"pointer": "/twfe_tot_comp"}, "decomposition": {"pointers": ["/decomp_50_all", "/decomp_50_fraud"]}},
+        },
+        {
+            **verified_records["ai_complementarity"],
+            "selected": {k: {"pointer": p, "raw_value": ai_values[k]} for k, p in ai_pointers.items()},
+        },
+        {
+            **verified_records["token_scaling_audit"],
+            "selected": {
                 **{k: {"pointer": p, "raw_value": audit_values[k]} for k, p in audit_pointers.items()},
                 **{k: {"pointer": p, "raw_value": penalty_values[k]} for k, p in penalty_pointers.items()},
             },
-        ),
+        },
     ]
     return {
         "regime_shifts": {
+            "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
             **regime,
             "scope_context": {
                 "county_count": 57,
@@ -252,6 +355,7 @@ def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
             },
         },
         "fraud_triage": {
+            "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
             "twfe_total_convictions_per_staff": mcrr["twfe_tot_comp"],
             "variance_decomposition_pct": decomp,
             "scope_context": {
@@ -261,8 +365,12 @@ def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
                 "period_label": "2016-2024",
             },
         },
-        "ai_complementarity": {"values": ai_values},
+        "ai_complementarity": {
+            "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+            "values": ai_values,
+        },
         "concept_equivalence_audit": {
+            "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
             "flawed_evaluation_packets": pointer(audit, "/arm_summary/mean_A/delivered_recall/macro/n"),
             "actual_deterministic_mutations": len(audit["diagnostics"]["per_flaw_detection_counts_by_block"]),
             "values": audit_values,
@@ -270,6 +378,7 @@ def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
             "concept_difference_pp": (audit_values["concept_four_pass"] - audit_values["concept_single_pass"]) * 100,
         },
         "penalty_separation_audit": {
+            "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
             "flawed_packets": 15,
             "planted_mutations": 45,
             "all_packets": 18,
@@ -280,11 +389,14 @@ def load_upstream() -> tuple[dict[str, object], list[dict[str, object]]]:
 
 
 def main() -> int:
-    upstream, sources = load_upstream()
+    verified_records = verify_pinned_manifest()
+    upstream, sources = load_upstream(verified_records)
     penalty = upstream["penalty_separation_audit"]["values"]
     output: dict[str, object] = {
-        "schema_version": "varian-room-modeling-empirical-v2",
-        "evidence_status": "VERIFIED_PUBLIC_STUDY_SCALARS",
+        "schema_version": "varian-room-modeling-summary-v3",
+        "package_scope": "SUMMARY_AND_FIGURE_REPRODUCTION",
+        "evidence_status": "PUBLIC_STUDY_SUMMARIES_CHECKS_1_TO_3_AND_SOFTWARE_TEST_DEMONSTRATIONS_CHECKS_4_TO_5",
+        "upstream_manifest": rel_path(MANIFEST_PATH),
         "upstream": upstream,
         "sources": sources,
         "plotted": [],
@@ -329,7 +441,10 @@ def main() -> int:
         public_dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(target, public_dir / "results.json")
 
-    print(f"Wrote {rel_path(target)} from 4 tracked upstream empirical study inputs.")
+    print(
+        f"Verified 4 pinned upstream SHA-256 artifacts via {rel_path(MANIFEST_PATH)} "
+        f"and wrote {rel_path(target)} (SUMMARY_AND_FIGURE_REPRODUCTION)."
+    )
     return 0
 
 

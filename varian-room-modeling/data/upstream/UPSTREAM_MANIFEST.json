@@ -1,0 +1,43 @@
+{
+  "manifest_version": "1.0.0",
+  "package_scope": "SUMMARY_AND_FIGURE_REPRODUCTION",
+  "description": "Immutable upstream artifact manifest for varian-room-modeling. Pins expected SHA-256 digests, byte sizes, upstream study identifiers, and evidence classifications for the four bundled upstream summary files.",
+  "artifacts": {
+    "regime_shifts": {
+      "upstream_study_id": "tooearlytosay:public-health-spending-regime-shifts:2026-10-27",
+      "upstream_article_url": "https://tooearlytosay.com/research/health-policy/public-health-spending-regime-shifts/",
+      "upstream_repo_path": "public-health-regime-shifts/data/regime_comparison_summary.csv",
+      "bundled_path": "data/upstream/regime_comparison_summary.csv",
+      "expected_sha256": "27c428f00299f685561986e0bcc088120fca230eaf21b86b1ea490fcf95f1c46",
+      "expected_bytes": 5913,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT"
+    },
+    "fraud_triage": {
+      "upstream_study_id": "tooearlytosay:medicaid-managed-care-fraud-triage:2026-11-15",
+      "upstream_article_url": "https://tooearlytosay.com/research/health-policy/medicaid-managed-care-fraud-triage/",
+      "upstream_repo_path": "medicaid-managed-care-fraud-triage/outputs/tables/mcrr_key_numbers.json",
+      "bundled_path": "data/upstream/mcrr_key_numbers.json",
+      "expected_sha256": "ac274762600dddebd8480edb4f9c73b760bd46e231a109cc35d38143a7534935",
+      "expected_bytes": 3220,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT"
+    },
+    "ai_complementarity": {
+      "upstream_study_id": "tooearlytosay:scale-dependent-complementarity-ai:2026-11-01",
+      "upstream_article_url": "https://tooearlytosay.com/research/methodology/scale-dependent-complementarity-ai/",
+      "upstream_repo_path": "scale-dependent-complementarity-ai/data/results.json",
+      "bundled_path": "data/upstream/scale_dependent_complementarity_results.json",
+      "expected_sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27",
+      "expected_bytes": 3760410,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT"
+    },
+    "token_scaling_audit": {
+      "upstream_study_id": "tooearlytosay:token-scaling-econometric-audit:2026-11-01:SOFTWARE_TEST",
+      "upstream_article_url": "https://tooearlytosay.com/research/methodology/token-scaling-econometric-audit/",
+      "upstream_repo_path": "token-scaling-econometric-audit/data/results.json",
+      "bundled_path": "data/upstream/token_scaling_audit_results.json",
+      "expected_sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26",
+      "expected_bytes": 907756,
+      "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA"
+    }
+  }
+}

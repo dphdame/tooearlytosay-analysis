@@ -1,5 +1,6 @@
 {
-  "evidence_status": "VERIFIED_PUBLIC_STUDY_SCALARS",
+  "evidence_status": "PUBLIC_STUDY_SUMMARIES_CHECKS_1_TO_3_AND_SOFTWARE_TEST_DEMONSTRATIONS_CHECKS_4_TO_5",
+  "package_scope": "SUMMARY_AND_FIGURE_REPRODUCTION",
   "plotted": [
     {
       "label": "Zero-penalty net value Codex slices",
@@ -134,10 +135,12 @@
   "plotted_019": 24.6,
   "plotted_020": 75.4,
   "plotted_021": -0.0,
-  "schema_version": "varian-room-modeling-empirical-v2",
+  "schema_version": "varian-room-modeling-summary-v3",
   "sources": [
     {
-      "evidence_status": "PUBLIC_STUDY_DATA",
+      "byte_size": 5913,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+      "expected_sha256": "27c428f00299f685561986e0bcc088120fca230eaf21b86b1ea490fcf95f1c46",
       "path": "data/upstream/regime_comparison_summary.csv",
       "selected": {
         "selected_rows": {
@@ -152,10 +155,17 @@
           }
         }
       },
-      "sha256": "27c428f00299f685561986e0bcc088120fca230eaf21b86b1ea490fcf95f1c46"
+      "sha256": "27c428f00299f685561986e0bcc088120fca230eaf21b86b1ea490fcf95f1c46",
+      "sha256_verified": true,
+      "sibling_checkout_verified": true,
+      "upstream_article_url": "https://tooearlytosay.com/research/health-policy/public-health-spending-regime-shifts/",
+      "upstream_repo_path": "public-health-regime-shifts/data/regime_comparison_summary.csv",
+      "upstream_study_id": "tooearlytosay:public-health-spending-regime-shifts:2026-10-27"
     },
     {
-      "evidence_status": "PUBLIC_STUDY_DATA",
+      "byte_size": 3220,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+      "expected_sha256": "ac274762600dddebd8480edb4f9c73b760bd46e231a109cc35d38143a7534935",
       "path": "data/upstream/mcrr_key_numbers.json",
       "selected": {
         "decomposition": {
@@ -168,10 +178,17 @@
           "pointer": "/twfe_tot_comp"
         }
       },
-      "sha256": "ac274762600dddebd8480edb4f9c73b760bd46e231a109cc35d38143a7534935"
+      "sha256": "ac274762600dddebd8480edb4f9c73b760bd46e231a109cc35d38143a7534935",
+      "sha256_verified": true,
+      "sibling_checkout_verified": true,
+      "upstream_article_url": "https://tooearlytosay.com/research/health-policy/medicaid-managed-care-fraud-triage/",
+      "upstream_repo_path": "medicaid-managed-care-fraud-triage/outputs/tables/mcrr_key_numbers.json",
+      "upstream_study_id": "tooearlytosay:medicaid-managed-care-fraud-triage:2026-11-15"
     },
     {
-      "evidence_status": "PUBLIC_STUDY_DATA",
+      "byte_size": 3760410,
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
+      "expected_sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27",
       "path": "data/upstream/scale_dependent_complementarity_results.json",
       "selected": {
         "eleven_choice_interaction": {
@@ -203,10 +220,17 @@
           "raw_value": -6.44
         }
       },
-      "sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27"
+      "sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27",
+      "sha256_verified": true,
+      "sibling_checkout_verified": true,
+      "upstream_article_url": "https://tooearlytosay.com/research/methodology/scale-dependent-complementarity-ai/",
+      "upstream_repo_path": "scale-dependent-complementarity-ai/data/results.json",
+      "upstream_study_id": "tooearlytosay:scale-dependent-complementarity-ai:2026-11-01"
     },
     {
-      "evidence_status": "PUBLIC_STUDY_DATA",
+      "byte_size": 907756,
+      "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
+      "expected_sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26",
       "path": "data/upstream/token_scaling_audit_results.json",
       "selected": {
         "claude_sliced_fa_delivered_18": {
@@ -334,11 +358,17 @@
           "raw_value": 2.3333333333333335
         }
       },
-      "sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26"
+      "sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26",
+      "sha256_verified": true,
+      "sibling_checkout_verified": true,
+      "upstream_article_url": "https://tooearlytosay.com/research/methodology/token-scaling-econometric-audit/",
+      "upstream_repo_path": "token-scaling-econometric-audit/data/results.json",
+      "upstream_study_id": "tooearlytosay:token-scaling-econometric-audit:2026-11-01:SOFTWARE_TEST"
     }
   ],
   "upstream": {
     "ai_complementarity": {
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
       "values": {
         "eleven_choice_interaction": 2.7673299796079474,
         "eleven_choice_interaction_mcse": 0.16033320162375686,
@@ -352,6 +382,7 @@
     "concept_equivalence_audit": {
       "actual_deterministic_mutations": 45,
       "concept_difference_pp": 0.2083333333333326,
+      "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
       "flawed_evaluation_packets": 15,
       "literal_apparent_gain_pp": 11.111111111111127,
       "values": {
@@ -370,6 +401,7 @@
       }
     },
     "fraud_triage": {
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
       "scope_context": {
         "decomposition_units": 50,
         "period_label": "2016-2024",
@@ -401,6 +433,7 @@
     },
     "penalty_separation_audit": {
       "all_packets": 18,
+      "evidence_status": "SOFTWARE_TEST_DEMONSTRATION_NOT_EMPIRICAL_WORKSHOP_DATA",
       "flawed_packet_false_alarms_per_packet": {
         "claude_slices": 0.5333333333333333,
         "codex_slices": 0.0,
@@ -442,6 +475,7 @@
         "specification": "9. 2020-2023 COVID-19 Emergency Grant Era Only (Nominal USD)",
         "years": "2020-2023"
       },
+      "evidence_status": "PUBLIC_STUDY_SUMMARY_ARTIFACT",
       "pooled": {
         "N": 1163,
         "counties": "57",
@@ -465,5 +499,6 @@
         "county_count": 57
       }
     }
-  }
+  },
+  "upstream_manifest": "data/upstream/UPSTREAM_MANIFEST.json"
 }
