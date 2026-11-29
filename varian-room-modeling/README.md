@@ -1,6 +1,6 @@
-# Checking Economic Model Assumptions With Practitioners Before Writing Code
+# From Polite Consensus to Useful Disagreement: Testing Economic Model Assumptions With Practitioners
 
-Replication materials for ["Checking Economic Model Assumptions With Practitioners Before Writing Code"](https://tooearlytosay.com/research/methodology/varian-room-modeling/).
+Replication materials for ["From Polite Consensus to Useful Disagreement: Testing Economic Model Assumptions With Practitioners"](https://tooearlytosay.com/research/methodology/varian-room-modeling/).
 
 ## What it shows
 

@@ -6,7 +6,7 @@ Replication materials for research published on [Too Early to Say](https://tooea
 
 | Project | Blog Post | Description |
 |---------|-----------|-------------|
-| [varian-room-modeling](./varian-room-modeling/) | [Checking Economic Model Assumptions With Practitioners Before Writing Code](https://tooearlytosay.com/research/methodology/varian-room-modeling/) | Monte Carlo elicitation simulations (`SOFTWARE_TEST_MONTE_CARLO`), cross-study provenance reconciliations, and five pre-estimation specification checks |
+| [varian-room-modeling](./varian-room-modeling/) | [From Polite Consensus to Useful Disagreement: Testing Economic Model Assumptions With Practitioners](https://tooearlytosay.com/research/methodology/varian-room-modeling/) | Monte Carlo elicitation simulations (`SOFTWARE_TEST_MONTE_CARLO`), cross-study provenance reconciliations, and five pre-estimation specification checks |
 | [medicaid-managed-care-fraud-triage](./medicaid-managed-care-fraud-triage/) | [Medicaid Managed Care and Fraud Enforcement](https://tooearlytosay.com/research/health-policy/medicaid-managed-care-fraud-triage/) | 51-unit OIG/CMS panel (FY 2010–2024) and three-stage investigative triage log-variance decomposition |
 | [chw-spatial-financing](./chw-spatial-financing/) | [Why Flat Medi-Cal Rates Underfund Community Health Care](https://tooearlytosay.com/research/health-policy/chw-spatial-financing-medi-cal/) | 58-county and 9,039-tract spatial-fiscal accounting for Medi-Cal CHW reimbursement |
 | [pfl-expansion-incidence](./pfl-expansion-incidence/) | [California Paid Family Leave at 12 Weeks](https://tooearlytosay.com/research/health-policy/pfl-expansion-gross-vs-net-incidence/) | Multi-year SDI solvency, employer crowd-out, and wage-tier incidence microsimulation |
