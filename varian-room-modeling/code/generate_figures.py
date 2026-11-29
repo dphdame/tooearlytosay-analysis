@@ -67,13 +67,13 @@ def schematic() -> None:
     ax.set_axis_off()
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
-    fig.text(0.02, 0.965, "From a solo model to a room check", ha="left", va="top", fontsize=14.5, weight="bold", color=NAVY)
+    fig.text(0.02, 0.965, "Checking model assumptions with practitioners before estimation", ha="left", va="top", fontsize=14.5, weight="bold", color=NAVY)
     nodes = [
         (0.04, 0.66, 0.25, 0.18, "Desk toy\nmodel", NAVY),
         (0.37, 0.66, 0.25, 0.18, "Commit\nspecification", NAVY),
         (0.70, 0.66, 0.25, 0.18, "Explain to a\nnon-economist", NAVY),
         (0.04, 0.20, 0.25, 0.18, "Field\nobservation", TEAL),
-        (0.37, 0.20, 0.25, 0.18, "Five room\nchecks", CORAL),
+        (0.37, 0.20, 0.25, 0.18, "Five worksheet\nchecks", CORAL),
         (0.70, 0.20, 0.25, 0.18, "Revise\nspecification", TEAL),
     ]
     for x, y, w, h, label, color in nodes:
@@ -86,7 +86,7 @@ def schematic() -> None:
         ax.add_patch(FancyArrowPatch((0.29, y), (0.37, y), arrowstyle="->", mutation_scale=15, linewidth=1.8, color=color, shrinkA=5, shrinkB=5))
         ax.add_patch(FancyArrowPatch((0.62, y), (0.70, y), arrowstyle="->", mutation_scale=15, linewidth=1.8, color=color, shrinkA=5, shrinkB=5))
     ax.text(0.04, 0.91, "Simplified desk-first sequence", fontsize=12.5, color=NAVY, weight="bold")
-    ax.text(0.04, 0.45, "Inverted room sequence", fontsize=12.5, color=TEAL, weight="bold")
+    ax.text(0.04, 0.45, "Pre-estimation practitioner sequence", fontsize=12.5, color=TEAL, weight="bold")
     save_checked(fig, "figure1_varian_inversion_schematic.png")
 
 

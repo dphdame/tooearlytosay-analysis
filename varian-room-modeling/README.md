@@ -1,6 +1,6 @@
-# Inverting Varian: Five Room Checks That Catch Model Misspecification Before Code
+# Checking Economic Model Assumptions With Practitioners Before Writing Code
 
-Replication materials for ["Inverting Varian: Five Room Checks That Catch Model Misspecification Before Code"](https://tooearlytosay.com/research/methodology/varian-room-modeling/).
+Replication materials for ["Checking Economic Model Assumptions With Practitioners Before Writing Code"](https://tooearlytosay.com/research/methodology/varian-room-modeling/).
 
 ## What it shows
 
