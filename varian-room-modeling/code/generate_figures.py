@@ -64,29 +64,65 @@ def decorate(ax: plt.Axes, heading: str) -> None:
 
 def schematic() -> None:
     fig, ax = plt.subplots(figsize=(8.2, 4.6))
+    fig.subplots_adjust(left=0.0, right=1.0, bottom=0.0, top=1.0)
     ax.set_axis_off()
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
-    fig.text(0.02, 0.965, "Checking model assumptions with practitioners before estimation", ha="left", va="top", fontsize=14.5, weight="bold", color=NAVY)
+    fig.text(0.03, 0.955, "Checking model assumptions with practitioners before estimation", ha="left", va="top", fontsize=14.5, weight="bold", color=NAVY)
+    pad = 0.015
+    w, h = 0.22, 0.17
+    xs = (0.045, 0.390, 0.735)
+    y_top, y_bot = 0.61, 0.16
     nodes = [
-        (0.04, 0.66, 0.25, 0.18, "Desk toy\nmodel", NAVY),
-        (0.37, 0.66, 0.25, 0.18, "Commit\nspecification", NAVY),
-        (0.70, 0.66, 0.25, 0.18, "Explain to a\nnon-economist", NAVY),
-        (0.04, 0.20, 0.25, 0.18, "Field\nobservation", TEAL),
-        (0.37, 0.20, 0.25, 0.18, "Five worksheet\nchecks", CORAL),
-        (0.70, 0.20, 0.25, 0.18, "Revise\nspecification", TEAL),
+        (xs[0], y_top, "Desk toy\nmodel", NAVY, "#F8FAFC"),
+        (xs[1], y_top, "Commit\nspecification", NAVY, "#F8FAFC"),
+        (xs[2], y_top, "Explain to a\nnon-economist", NAVY, "#F8FAFC"),
+        (xs[0], y_bot, "Field\nobservation", TEAL, "#F2F9F8"),
+        (xs[1], y_bot, "Five structured\nchecks", CORAL, "#FFF6F3"),
+        (xs[2], y_bot, "Revise\nspecification", TEAL, "#F2F9F8"),
     ]
-    for x, y, w, h, label, color in nodes:
-        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.025", linewidth=1.8,
-                                    edgecolor=color, facecolor="white"))
-        ax.text(x + w / 2, y + h / 2, label,
-                ha="center", va="center", fontsize=11.5, color=NAVY, wrap=True)
-    # Connect at the outer box edges so arrows never run through node labels.
-    for y, color in ((0.65, NAVY), (0.19, TEAL)):
-        ax.add_patch(FancyArrowPatch((0.29, y), (0.37, y), arrowstyle="->", mutation_scale=15, linewidth=1.8, color=color, shrinkA=5, shrinkB=5))
-        ax.add_patch(FancyArrowPatch((0.62, y), (0.70, y), arrowstyle="->", mutation_scale=15, linewidth=1.8, color=color, shrinkA=5, shrinkB=5))
-    ax.text(0.04, 0.91, "Simplified desk-first sequence", fontsize=12.5, color=NAVY, weight="bold")
-    ax.text(0.04, 0.45, "Pre-estimation practitioner sequence", fontsize=12.5, color=TEAL, weight="bold")
+    for x, y, label, edge_color, face_color in nodes:
+        ax.add_patch(
+            FancyBboxPatch(
+                (x, y),
+                w,
+                h,
+                boxstyle=f"round,pad={pad},rounding_size=0.022",
+                linewidth=2.0,
+                edgecolor=edge_color,
+                facecolor=face_color,
+                zorder=2,
+            )
+        )
+        ax.text(
+            x + w / 2,
+            y + h / 2,
+            label,
+            ha="center",
+            va="center",
+            fontsize=11.5,
+            weight="bold",
+            color=NAVY,
+            zorder=3,
+        )
+    # Connect horizontally at the exact vertical midpoint between outer padded box edges.
+    for y_row, color in ((y_top + h / 2, NAVY), (y_bot + h / 2, TEAL)):
+        for i in range(2):
+            x_start = xs[i] + w + pad + 0.012
+            x_end = xs[i + 1] - pad - 0.012
+            ax.add_patch(
+                FancyArrowPatch(
+                    (x_start, y_row),
+                    (x_end, y_row),
+                    arrowstyle="->",
+                    mutation_scale=16,
+                    linewidth=2.2,
+                    color=color,
+                    zorder=4,
+                )
+            )
+    ax.text(xs[0] - pad, y_top + h + pad + 0.035, "Simplified desk-first sequence", fontsize=12.5, color=NAVY, weight="bold")
+    ax.text(xs[0] - pad, y_bot + h + pad + 0.035, "Pre-estimation practitioner sequence", fontsize=12.5, color=TEAL, weight="bold")
     save_checked(fig, "figure1_varian_inversion_schematic.png")
 
 
