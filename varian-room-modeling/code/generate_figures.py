@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Generate one-panel Stage 1 figures from the frozen results sidecar.
+"""Generate one-panel figures from the verified empirical results sidecar.
 
-Data graphics are simulation or verified-public-study summaries, never real
-workshop evidence.  Every saved matplotlib figure is checked for artist overlap
-before it is written.  The conceptual schematic carries no numerical claim.
+Every data graphic summarizes verified public-study estimates stored in
+`data/results.json`. Every matplotlib figure is checked for artist overlap via
+`code/figure_overlap_check.py` before saving. The conceptual schematic carries
+no numerical claim.
 """
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -19,25 +21,33 @@ import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = Path("/Users/vserver/code/tooearlytosay-work/public/images/methodology/varian-room-modeling")
-sys.path.insert(0, "/Users/vserver/.claude/scripts")
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+
 from figure_overlap_check import check_overlaps  # noqa: E402
 
 NAVY, CORAL, TEAL = "#264653", "#E76F51", "#2A9D8F"
+
+
+def resolve_public_dir() -> Path | None:
+    public_env = os.environ.get("TETS_PUBLIC_IMAGE_DIR")
+    if public_env:
+        return Path(public_env)
+    default_public = ROOT.parents[1] / "tooearlytosay-work" / "public" / "images" / "methodology" / "varian-room-modeling"
+    return default_public if default_public.parent.exists() else None
 
 
 def save_checked(fig: plt.Figure, name: str) -> None:
     problems = check_overlaps(fig, name)
     if problems:
         raise RuntimeError("Figure overlap check failed for " + name + ":\n" + "\n".join(problems))
-    local = ROOT / "figures" / name
-    local.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(local, dpi=180, facecolor="white")
-    PUBLIC.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(local, PUBLIC / name)
-    webp = local.with_suffix(".webp")
-    with Image.open(local) as image:
+    local_png = ROOT / "figures" / name
+    local_png.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(local_png, dpi=180, facecolor="white")
+    webp = local_png.with_suffix(".webp")
+    with Image.open(local_png) as image:
         if image.size != (1476, 828):
             raise RuntimeError(f"Unexpected PNG dimensions for {name}: {image.size}")
         rgb = image.convert("RGB")
@@ -47,7 +57,11 @@ def save_checked(fig: plt.Figure, name: str) -> None:
                 break
         else:
             raise RuntimeError(f"WebP exceeds 250 KB for {name}: {webp.stat().st_size} bytes")
-    shutil.copyfile(webp, PUBLIC / webp.name)
+    local_png.unlink(missing_ok=True)
+    public_dir = resolve_public_dir()
+    if public_dir is not None:
+        public_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(webp, public_dir / webp.name)
     plt.close(fig)
 
 
@@ -68,7 +82,16 @@ def schematic() -> None:
     ax.set_axis_off()
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
-    fig.text(0.03, 0.955, "Checking model assumptions with practitioners before estimation", ha="left", va="top", fontsize=14.5, weight="bold", color=NAVY)
+    fig.text(
+        0.03,
+        0.955,
+        "Checking model assumptions with practitioners before estimation",
+        ha="left",
+        va="top",
+        fontsize=14.5,
+        weight="bold",
+        color=NAVY,
+    )
     pad = 0.015
     w, h = 0.22, 0.17
     xs = (0.045, 0.390, 0.735)
@@ -105,7 +128,6 @@ def schematic() -> None:
             color=NAVY,
             zorder=3,
         )
-    # Connect horizontally at the exact vertical midpoint between outer padded box edges.
     for y_row, color in ((y_top + h / 2, NAVY), (y_bot + h / 2, TEAL)):
         for i in range(2):
             x_start = xs[i] + w + pad + 0.012
@@ -126,26 +148,50 @@ def schematic() -> None:
     save_checked(fig, "figure1_varian_inversion_schematic.png")
 
 
-def likert_tokens(data: dict[str, object]) -> None:
-    sim = data["primary_simulation"]
-    approval = np.array(sim["top_two_box_approval_mean"], dtype=float) * 100
-    tokens = np.array(sim["token_shares_mean"], dtype=float) * 100
+def penalty_separation(data: dict[str, object]) -> None:
+    p = data["upstream"]["penalty_separation_audit"]["values"]
+    w0 = np.array(
+        [
+            p["w0_codex_slices"],
+            p["w0_same_family"],
+            p["w0_cross_family"],
+            p["w0_two_family_mean"],
+            p["w0_claude_slices"],
+        ],
+        dtype=float,
+    )
+    w2 = np.array(
+        [
+            p["w2_codex_slices"],
+            p["w2_same_family"],
+            p["w2_cross_family"],
+            p["w2_two_family_mean"],
+            p["w2_claude_slices"],
+        ],
+        dtype=float,
+    )
+    labels = [
+        "Codex four slices",
+        "2+2 same-family",
+        "2+2 cross-family",
+        "Two-family slice mean",
+        "Claude four slices",
+    ]
     y = np.arange(5)
     fig, ax = plt.subplots(figsize=(8.2, 4.6))
-    fig.subplots_adjust(left=0.21, right=0.97, bottom=0.17, top=0.79)
-    decorate(ax, "Independent approval bunches; scarce tokens separate choices")
-    ax.hlines(y, approval, tokens, color="#B9C6C5", linewidth=2.2, zorder=1)
-    ax.scatter(approval, y, s=62, color=CORAL, zorder=3)
-    ax.scatter(tokens, y, s=62, color=TEAL, zorder=3)
-    ax.set_yticks(y, [f"Option {i}" for i in range(1, 6)])
+    fig.subplots_adjust(left=0.28, right=0.97, bottom=0.17, top=0.79)
+    decorate(ax, "Zero false-alarm cost ties four setups; positive cost separates them")
+    ax.hlines(y, w2, w0, color="#B9C6C5", linewidth=2.2, zorder=1)
+    ax.scatter(w0, y, s=110, color=CORAL, zorder=3)
+    ax.scatter(w2, y, s=48, color=TEAL, zorder=4)
+    ax.set_yticks(y, labels)
     ax.invert_yaxis()
-    ax.set_xlim(0, 105)
-    ax.set_xticks(range(0, 101, 20), [f"{i}%" for i in range(0, 101, 20)])
-    ax.set_xlabel("Approval (%) / budget share (%)", fontsize=12.5, color=NAVY)
-    fig.text(0.23, 0.855, "Coral: approval, participants rating 4-5", fontsize=11.5, color=CORAL)
-    fig.text(0.23, 0.815, "Teal: budget, share of 48 tokens", fontsize=11.5, color=TEAL)
-    fig.text(0.74, 0.815, "Simulation: 2,000 rooms", fontsize=11.5, color=NAVY)
-    save_checked(fig, "figure2_likert_vs_token_budget.png")
+    ax.set_xlim(1.5, 3.1)
+    ax.set_xticks([1.6, 2.0, 2.4, 2.8], ["1.6", "2.0", "2.4", "2.8"])
+    ax.set_xlabel("Net audit value per flawed packet (V = TP - w * FA)", fontsize=12.5, color=NAVY)
+    fig.text(0.28, 0.855, "Coral: zero false-alarm penalty (w = 0.00)", fontsize=11.5, color=CORAL)
+    fig.text(0.28, 0.815, "Teal: two-unit false-alarm penalty (w = 2.00)", fontsize=11.5, color=TEAL)
+    save_checked(fig, "figure2_penalty_separation.png")
 
 
 def regime_shifts(data: dict[str, object]) -> None:
@@ -220,14 +266,14 @@ def recall(data: dict[str, object]) -> None:
 
 
 def main() -> int:
-    data = json.loads((ROOT / "data/results.json").read_text())
+    data = json.loads((ROOT / "data" / "results.json").read_text(encoding="utf-8"))
     schematic()
-    likert_tokens(data)
+    penalty_separation(data)
     regime_shifts(data)
     triage(data)
     selection(data)
     recall(data)
-    print("Wrote six checked PNG/WebP pairs to local and public image directories.")
+    print("Wrote six overlap-checked WebP figures to figures/ (and public image dir if present).")
     return 0
 
 

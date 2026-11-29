@@ -8,6 +8,9 @@ import re
 import sys
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
+WORK_ROOT = ROOT.parents[1] / "tooearlytosay-work"
+
 FORBIDDEN_PATTERNS = [
     (r"\bCHWs?\b", "CHW token"),
     (r"\bCHW/P\b", "CHW/P token"),
@@ -30,15 +33,21 @@ FORBIDDEN_PATTERNS = [
 ]
 
 SCAN_DIRS = [
-    Path("/Users/vserver/code/tooearlytosay-analysis/varian-room-modeling"),
-    Path("/Users/vserver/code/tooearlytosay-work/public/research/methodology/varian-room-modeling"),
-    Path("/Users/vserver/code/tooearlytosay-work/public/images/methodology/varian-room-modeling"),
+    ROOT,
+    WORK_ROOT / "public" / "research" / "methodology" / "varian-room-modeling",
+    WORK_ROOT / "public" / "images" / "methodology" / "varian-room-modeling",
 ]
 EXTRA_FILES = [
-    Path("/Users/vserver/code/tooearlytosay-work/drafts/varian-room-modeling.md"),
+    WORK_ROOT / "drafts" / "varian-room-modeling.md",
 ]
 
-SKIP_NAMES = {"check_scope_fence.py", "SPEC_VARIAN_ROOM_MODELING.md", "STAGE1_HANDOFF_CONTRACT.md", "STAGE2_HANDOFF_CONTRACT.md", "STAGE2_COMPLETION_CONTRACT.md"}
+SKIP_NAMES = {
+    "check_scope_fence.py",
+    "SPEC_VARIAN_ROOM_MODELING.md",
+    "STAGE1_HANDOFF_CONTRACT.md",
+    "STAGE2_HANDOFF_CONTRACT.md",
+    "STAGE2_COMPLETION_CONTRACT.md",
+}
 TEXT_EXTS = {".md", ".html", ".py", ".json", ".txt", ".csv"}
 
 
@@ -56,7 +65,8 @@ def main() -> int:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         for pattern, label in FORBIDDEN_PATTERNS:
-            for m in re.finditer(pattern, text, flags=re.IGNORECASE if "CHW" not in pattern and "PFL" not in pattern and "SDI" not in pattern else 0):
+            flags = re.IGNORECASE if "CHW" not in pattern and "PFL" not in pattern and "SDI" not in pattern else 0
+            for m in re.finditer(pattern, text, flags=flags):
                 line_no = text[: m.start()].count("\n") + 1
                 violations.append(f"{path}:{line_no}: forbidden {label} ({m.group(0)!r})")
 

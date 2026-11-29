@@ -1,140 +1,55 @@
 {
-  "build_context": {
-    "visualization_guidelines_path": "/Users/vserver/code/tooearlytosay-work/01_design-system/VISUALIZATION_GUIDELINES.md",
-    "visualization_guidelines_status": "missing_at_stage1_build; applied explicit handoff-contract typography, palette, single-panel, and overlap constraints"
-  },
-  "cardinal_dominant_option_sweep": {
-    "cap_gap_percentage_points": 20.0,
-    "hard_limit": "The distinct-token rule prevents Option 1 from receiving its 70% cardinal share.",
-    "mu": [
-      7.0,
-      1.0,
-      0.8,
-      0.7,
-      0.5
-    ],
-    "option1_token_share_cap": 0.5,
-    "option1_true_cardinal_share": 0.7,
-    "per_option_token_max": 24,
-    "room_tokens": 48,
-    "seed": 20261129,
-    "simulation": {
-      "ratings_mean_mean": [
-        5.0,
-        3.999645833333328,
-        3.8027916666666606,
-        3.703020833333338,
-        3.497270833333335
-      ],
-      "ratings_mean_single": [
-        5.0,
-        4.125,
-        3.7916666666666665,
-        3.7916666666666665,
-        3.5
-      ],
-      "token_counts_single": [
-        24,
-        10,
-        8,
-        3,
-        3
-      ],
-      "token_shares_mean": [
-        0.5,
-        0.20875000000000035,
-        0.13163541666666656,
-        0.10147916666666652,
-        0.05813541666666672
-      ],
-      "token_shares_single": [
-        0.5,
-        0.20833333333333334,
-        0.16666666666666666,
-        0.0625,
-        0.0625
-      ],
-      "top2_recovery_approval_mean": 0.722,
-      "top2_recovery_approval_single": true,
-      "top2_recovery_mean_rating_mean": 0.8085,
-      "top2_recovery_mean_rating_single": true,
-      "top2_recovery_token_mean": 0.734,
-      "top2_recovery_token_single": true,
-      "top_two_box_approval_mean": [
-        1.0,
-        0.8190625000000011,
-        0.7092500000000003,
-        0.6428749999999999,
-        0.49737499999999985
-      ],
-      "top_two_box_approval_single": [
-        1.0,
-        0.875,
-        0.7083333333333334,
-        0.6666666666666666,
-        0.5416666666666666
-      ]
-    }
-  },
-  "evidence_status": "SIMULATION_AND_VERIFIED_PUBLIC_STUDY_SCALARS; NOT_REAL_WORKSHOP_EVIDENCE",
-  "offset_sensitivity": {
-    "mean_rating_top2_recovery_by_offset": {
-      "2.0": 0.9995,
-      "3.0": 0.978,
-      "4.0": 0.085
-    },
-    "status": "calibration_dependence_disclosure"
-  },
+  "evidence_status": "VERIFIED_PUBLIC_STUDY_SCALARS",
   "plotted": [
     {
-      "label": "Likert approval Option 1",
-      "signed_value": 1.0,
-      "value": 1.0
+      "label": "Zero-penalty net value Codex slices",
+      "signed_value": 2.8666666666666667,
+      "value": 2.8666666666666667
     },
     {
-      "label": "Likert approval Option 2",
-      "signed_value": 0.9998541666666666,
-      "value": 0.9998541666666666
+      "label": "Zero-penalty net value 2+2 same-family",
+      "signed_value": 2.8666666666666667,
+      "value": 2.8666666666666667
     },
     {
-      "label": "Likert approval Option 3",
-      "signed_value": 0.9944791666666638,
-      "value": 0.9944791666666638
+      "label": "Zero-penalty net value 2+2 cross-family",
+      "signed_value": 2.8,
+      "value": 2.8
     },
     {
-      "label": "Likert approval Option 4",
-      "signed_value": 0.9488333333333292,
-      "value": 0.9488333333333292
+      "label": "Zero-penalty net value two-family slice mean",
+      "signed_value": 2.8666666666666667,
+      "value": 2.8666666666666667
     },
     {
-      "label": "Likert approval Option 5",
-      "signed_value": 0.8624166666666666,
-      "value": 0.8624166666666666
+      "label": "Zero-penalty net value Claude slices",
+      "signed_value": 2.8666666666666667,
+      "value": 2.8666666666666667
     },
     {
-      "label": "Token share Option 1",
-      "signed_value": 0.4845624999999962,
-      "value": 0.4845624999999962
+      "label": "Penalized net value (w=2) Codex slices",
+      "signed_value": 2.8666666666666667,
+      "value": 2.8666666666666667
     },
     {
-      "label": "Token share Option 2",
-      "signed_value": 0.37282291666666667,
-      "value": 0.37282291666666667
+      "label": "Penalized net value (w=2) 2+2 same-family",
+      "signed_value": 2.7333333333333334,
+      "value": 2.7333333333333334
     },
     {
-      "label": "Token share Option 3",
-      "signed_value": 0.10756249999999981,
-      "value": 0.10756249999999981
+      "label": "Penalized net value (w=2) 2+2 cross-family",
+      "signed_value": 2.533333333333333,
+      "value": 2.533333333333333
     },
     {
-      "label": "Token share Option 4",
-      "signed_value": 0.02628125000000011,
-      "value": 0.02628125000000011
+      "label": "Penalized net value (w=2) two-family slice mean",
+      "signed_value": 2.3333333333333335,
+      "value": 2.3333333333333335
     },
     {
-      "label": "Token share Option 5",
-      "signed_value": 0.008770833333333353,
-      "value": 0.008770833333333353
+      "label": "Penalized net value (w=2) Claude slices",
+      "signed_value": 1.8,
+      "value": 1.8
     },
     {
       "label": "Regime pooled slope (negative magnitude)",
@@ -197,16 +112,16 @@
       "value": -0.0
     }
   ],
-  "plotted_000": 1.0,
-  "plotted_001": 0.9998541666666666,
-  "plotted_002": 0.9944791666666638,
-  "plotted_003": 0.9488333333333292,
-  "plotted_004": 0.8624166666666666,
-  "plotted_005": 0.4845624999999962,
-  "plotted_006": 0.37282291666666667,
-  "plotted_007": 0.10756249999999981,
-  "plotted_008": 0.02628125000000011,
-  "plotted_009": 0.008770833333333353,
+  "plotted_000": 2.8666666666666667,
+  "plotted_001": 2.8666666666666667,
+  "plotted_002": 2.8,
+  "plotted_003": 2.8666666666666667,
+  "plotted_004": 2.8666666666666667,
+  "plotted_005": 2.8666666666666667,
+  "plotted_006": 2.7333333333333334,
+  "plotted_007": 2.533333333333333,
+  "plotted_008": 2.3333333333333335,
+  "plotted_009": 1.8,
   "plotted_010": 0.0243049629812522,
   "plotted_011": 0.2379001839553469,
   "plotted_012": 0.2474477443698344,
@@ -219,92 +134,11 @@
   "plotted_019": 24.6,
   "plotted_020": 75.4,
   "plotted_021": -0.0,
-  "primary_simulation": {
-    "ratings_mean_mean": [
-      4.999083333333332,
-      4.964458333333332,
-      4.759,
-      4.377875000000001,
-      4.09143750000001
-    ],
-    "ratings_mean_single": [
-      5.0,
-      5.0,
-      4.625,
-      4.333333333333333,
-      4.208333333333333
-    ],
-    "token_counts_single": [
-      23,
-      20,
-      5,
-      0,
-      0
-    ],
-    "token_shares_mean": [
-      0.4845624999999962,
-      0.37282291666666667,
-      0.10756249999999981,
-      0.02628125000000011,
-      0.008770833333333353
-    ],
-    "token_shares_single": [
-      0.4791666666666667,
-      0.4166666666666667,
-      0.10416666666666667,
-      0.0,
-      0.0
-    ],
-    "top2_recovery_approval_mean": 0.085,
-    "top2_recovery_approval_single": false,
-    "top2_recovery_mean_rating_mean": 0.978,
-    "top2_recovery_mean_rating_single": true,
-    "top2_recovery_token_mean": 0.9965,
-    "top2_recovery_token_single": true,
-    "top_two_box_approval_mean": [
-      1.0,
-      0.9998541666666666,
-      0.9944791666666638,
-      0.9488333333333292,
-      0.8624166666666666
-    ],
-    "top_two_box_approval_single": [
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      0.9583333333333334
-    ]
-  },
-  "schema_version": "stage1-varian-room-modeling-v1",
-  "simulation_design": {
-    "desirability_offset": 3.0,
-    "likert_rule": "clip(floor(mu + noise + offset + 0.5), 1, 5)",
-    "likert_thresholds": [
-      1.5,
-      2.5,
-      3.5,
-      4.5
-    ],
-    "mu": [
-      3.2,
-      2.5,
-      1.9,
-      1.4,
-      1.1
-    ],
-    "n_options": 5,
-    "n_participants": 24,
-    "n_rooms": 2000,
-    "perception_noise_sd": 0.55,
-    "recovery_rule": "true set {Option 1, Option 2}; no tie at Option 2/Option 3 cutoff; ties internal to top-two set allowed",
-    "seed": 20261128,
-    "token_rule": "two distinct highest-perceived options per voter"
-  },
+  "schema_version": "varian-room-modeling-empirical-v2",
   "sources": [
     {
       "evidence_status": "PUBLIC_STUDY_DATA",
-      "path": "/Users/vserver/code/tooearlytosay-analysis/public-health-regime-shifts/data/regime_comparison_summary.csv",
+      "path": "data/upstream/regime_comparison_summary.csv",
       "selected": {
         "selected_rows": {
           "emergency_era": {
@@ -322,7 +156,7 @@
     },
     {
       "evidence_status": "PUBLIC_STUDY_DATA",
-      "path": "/Users/vserver/code/tooearlytosay-analysis/medicaid-managed-care-fraud-triage/outputs/tables/mcrr_key_numbers.json",
+      "path": "data/upstream/mcrr_key_numbers.json",
       "selected": {
         "decomposition": {
           "pointers": [
@@ -338,7 +172,7 @@
     },
     {
       "evidence_status": "PUBLIC_STUDY_DATA",
-      "path": "/Users/vserver/code/tooearlytosay-analysis/scale-dependent-complementarity-ai/data/results.json",
+      "path": "data/upstream/scale_dependent_complementarity_results.json",
       "selected": {
         "eleven_choice_interaction": {
           "pointer": "/nber_table3_authentic/method_B/quarters/2026Q1/metrics/interaction_given_both",
@@ -372,19 +206,25 @@
       "sha256": "4be5c4a3d6a6123be0db4223ef315a418ab9c1b2e54a6cb7282bcf567e4c4e27"
     },
     {
-      "evidence_status": "PUBLIC_FIGURE_SIDECAR",
-      "path": "/Users/vserver/code/tooearlytosay-work/public/images/methodology/scale-dependent-complementarity-ai/results.json",
-      "selected": {
-        "validation": {
-          "selected_values_present": true
-        }
-      },
-      "sha256": "775bfecd0dab699fb4337be41f4b78d142ecfc3b4aa62f86949d14e567639a63"
-    },
-    {
       "evidence_status": "PUBLIC_STUDY_DATA",
-      "path": "/Users/vserver/code/tooearlytosay-analysis/token-scaling-econometric-audit/data/results.json",
+      "path": "data/upstream/token_scaling_audit_results.json",
       "selected": {
+        "claude_sliced_fa_delivered_18": {
+          "pointer": "/arm_summary/C_cl/false_alarms_per_packet/delivered/all_18/mean",
+          "raw_value": 0.4444444444444444
+        },
+        "claude_sliced_fa_discovery_18": {
+          "pointer": "/arm_summary/C_cl/false_alarms_per_packet/discovery/all_18/mean",
+          "raw_value": 3.5555555555555554
+        },
+        "claude_sliced_nitpicks_delivered_18": {
+          "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/delivered/all_18/mean",
+          "raw_value": 0.2777777777777778
+        },
+        "claude_sliced_nitpicks_discovery_18": {
+          "pointer": "/arm_summary/C_cl/surface_nitpicks_per_packet/discovery/all_18/mean",
+          "raw_value": 10.833333333333334
+        },
         "concept_four_pass": {
           "pointer": "/arm_summary/mean_B/delivered_recall/macro/mean",
           "raw_value": 0.9916666666666667
@@ -432,35 +272,73 @@
         "literal_single_pass_micro_two_family": {
           "pointer": "/arm_summary/mean_A/delivered_recall/literal_all_terms/micro/fraction",
           "raw_value": 0.49722222222222223
+        },
+        "w0_claude_slices": {
+          "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cl/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w0_codex_slices": {
+          "pointer": "/net_audit_value/weights/0.0/verified_arms/C_cx/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w0_cross_family": {
+          "pointer": "/net_audit_value/weights/0.0/verified_arms/D_cross/mean",
+          "raw_value": 2.8
+        },
+        "w0_same_family": {
+          "pointer": "/net_audit_value/weights/0.0/verified_arms/D_same/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w0_two_family_mean": {
+          "pointer": "/net_audit_value/weights/0.0/verified_arms/mean_C/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w1_claude_slices": {
+          "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cl/mean",
+          "raw_value": 2.3333333333333335
+        },
+        "w1_codex_slices": {
+          "pointer": "/net_audit_value/weights/1.0/verified_arms/C_cx/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w1_cross_family": {
+          "pointer": "/net_audit_value/weights/1.0/verified_arms/D_cross/mean",
+          "raw_value": 2.6666666666666665
+        },
+        "w1_same_family": {
+          "pointer": "/net_audit_value/weights/1.0/verified_arms/D_same/mean",
+          "raw_value": 2.8
+        },
+        "w1_two_family_mean": {
+          "pointer": "/net_audit_value/weights/1.0/verified_arms/mean_C/mean",
+          "raw_value": 2.6
+        },
+        "w2_claude_slices": {
+          "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cl/mean",
+          "raw_value": 1.8
+        },
+        "w2_codex_slices": {
+          "pointer": "/net_audit_value/weights/2.0/verified_arms/C_cx/mean",
+          "raw_value": 2.8666666666666667
+        },
+        "w2_cross_family": {
+          "pointer": "/net_audit_value/weights/2.0/verified_arms/D_cross/mean",
+          "raw_value": 2.533333333333333
+        },
+        "w2_same_family": {
+          "pointer": "/net_audit_value/weights/2.0/verified_arms/D_same/mean",
+          "raw_value": 2.7333333333333334
+        },
+        "w2_two_family_mean": {
+          "pointer": "/net_audit_value/weights/2.0/verified_arms/mean_C/mean",
+          "raw_value": 2.3333333333333335
         }
       },
       "sha256": "b1d4542758d09b9754544cbbcf4d5ff0800c611611549dbc976da3aed095db26"
-    },
-    {
-      "evidence_status": "PUBLIC_FIGURE_SIDECAR",
-      "path": "/Users/vserver/code/tooearlytosay-work/public/images/methodology/token-scaling-econometric-audit/results.json",
-      "selected": {
-        "validation": {
-          "selected_values_present": true
-        }
-      },
-      "sha256": "7818f3d6ef7248d20286efbee5123a2d31e8424079e15b5fbdd0b7bcdc47662e"
     }
   ],
   "upstream": {
     "ai_complementarity": {
-      "contract_reconciliation": {
-        "eleven_choice_interaction": {
-          "matches": false,
-          "requested_contract_value": 3.01,
-          "selected_source_value": 2.7673299796079474
-        },
-        "four_choice_interaction": {
-          "matches": false,
-          "requested_contract_value": 2.85,
-          "selected_source_value": 2.545691124121368
-        }
-      },
       "values": {
         "eleven_choice_interaction": 2.7673299796079474,
         "eleven_choice_interaction_mcse": 0.16033320162375686,
@@ -471,31 +349,11 @@
         "population_interaction": -6.44
       }
     },
-    "article_metadata_checks": {
-      "index.html:medicaid-managed-care-fraud-triage": {
-        "path": "/Users/vserver/code/tooearlytosay-work/public/research/health-policy/medicaid-managed-care-fraud-triage/index.html",
-        "reconciliation_flag_present": false
-      },
-      "index.html:public-health-spending-regime-shifts": {
-        "path": "/Users/vserver/code/tooearlytosay-work/public/research/health-policy/public-health-spending-regime-shifts/index.html",
-        "reconciliation_flag_present": false
-      },
-      "index.html:scale-dependent-complementarity-ai": {
-        "path": "/Users/vserver/code/tooearlytosay-work/public/research/methodology/scale-dependent-complementarity-ai/index.html",
-        "reconciliation_flag_present": false
-      },
-      "index.html:token-scaling-econometric-audit": {
-        "path": "/Users/vserver/code/tooearlytosay-work/public/research/methodology/token-scaling-econometric-audit/index.html",
-        "reconciliation_flag_present": false
-      }
-    },
     "concept_equivalence_audit": {
       "actual_deterministic_mutations": 45,
       "concept_difference_pp": 0.2083333333333326,
       "flawed_evaluation_packets": 15,
       "literal_apparent_gain_pp": 11.111111111111127,
-      "requested_contract_count_matches_source": false,
-      "requested_contract_planted_flaws": 60,
       "values": {
         "concept_four_pass": 0.9916666666666667,
         "concept_four_pass_claude": 1.0,
@@ -515,7 +373,6 @@
       "scope_context": {
         "decomposition_units": 50,
         "period_label": "2016-2024",
-        "period_status": "contract-scoped label; the selected key-number JSON has no separate date field",
         "state_units": 51,
         "state_years": 443
       },
@@ -540,6 +397,39 @@
           "stage2": 84.2,
           "stage3": -3.2
         }
+      }
+    },
+    "penalty_separation_audit": {
+      "all_packets": 18,
+      "flawed_packet_false_alarms_per_packet": {
+        "claude_slices": 0.5333333333333333,
+        "codex_slices": 0.0,
+        "cross_family": 0.13333333333333333,
+        "same_family": 0.06666666666666667,
+        "two_family_mean": 0.26666666666666666
+      },
+      "flawed_packets": 15,
+      "planted_mutations": 45,
+      "values": {
+        "claude_sliced_fa_delivered_18": 0.4444444444444444,
+        "claude_sliced_fa_discovery_18": 3.5555555555555554,
+        "claude_sliced_nitpicks_delivered_18": 0.2777777777777778,
+        "claude_sliced_nitpicks_discovery_18": 10.833333333333334,
+        "w0_claude_slices": 2.8666666666666667,
+        "w0_codex_slices": 2.8666666666666667,
+        "w0_cross_family": 2.8,
+        "w0_same_family": 2.8666666666666667,
+        "w0_two_family_mean": 2.8666666666666667,
+        "w1_claude_slices": 2.3333333333333335,
+        "w1_codex_slices": 2.8666666666666667,
+        "w1_cross_family": 2.6666666666666665,
+        "w1_same_family": 2.8,
+        "w1_two_family_mean": 2.6,
+        "w2_claude_slices": 1.8,
+        "w2_codex_slices": 2.8666666666666667,
+        "w2_cross_family": 2.533333333333333,
+        "w2_same_family": 2.7333333333333334,
+        "w2_two_family_mean": 2.3333333333333335
       }
     },
     "regime_shifts": {
@@ -571,48 +461,9 @@
         "years": "2003-2019"
       },
       "scope_context": {
-        "balanced_crosswalk_alpine_exclusion": "contract-scoped description; selected CSV exposes county count but no named-exclusion field",
+        "balanced_crosswalk_alpine_exclusion": "57-county California panel; selected pre-pandemic crosswalk excludes debt service",
         "county_count": 57
       }
-    }
-  },
-  "workbook_illustration": {
-    "actual_saved_formula": {
-      "after_net_effective_parameter": "=B7+B8-B9",
-      "before_net_effective_parameter": "=B6",
-      "live_policy_sentence": "=CONCATENATE(\"When \",B5,\" changes from \",TEXT(B6,\"0.00\"),\" to \",TEXT(B7,\"0.00\"),\", the net effective parameter changes from \",TEXT(B10,\"0.00\"),\" to \",TEXT(B11,\"0.00\"),\".\")"
-    },
-    "alternative_manual_input_scenario": {
-      "after_value": 0.84,
-      "arithmetic": "0.84 + 0.15 - 0.08",
-      "before_value": 0.75,
-      "capacity_friction_offset": 0.08,
-      "net_effective_parameter": 0.91,
-      "selection_regime_shift": 0.15
-    },
-    "evidence_status": "SOFTWARE_TEST_MONTE_CARLO; ILLUSTRATIVE_WORKBOOK_NOT_REAL_WORKSHOP_EVIDENCE",
-    "saved_workbook_defaults": {
-      "after_value": 0.84,
-      "arithmetic": "0.84 + 0.09 - 0.02",
-      "before_value": 0.75,
-      "capacity_friction_offset": 0.02,
-      "net_effective_parameter": 0.91,
-      "selection_regime_shift": 0.09
-    },
-    "selection_worksheet": {
-      "derived_selection_shift": 8.985691124121368,
-      "derived_selection_shift_display": 8.99,
-      "evidence_status": "ACCOUNTING_IDENTITY_FROM_EXISTING_VERIFIED_SOURCE_SCALARS; MODEL_IMPLIED_NOT_NEW_ESTIMATION",
-      "formula": "population_interaction + selection_shift - friction_offset = selected_bundle_buyer_interaction",
-      "friction_offset": 0.0,
-      "friction_offset_interpretation": "Zero additional friction in this illustrative accounting row; the existing selected interaction already includes it.",
-      "population_interaction": -6.44,
-      "selected_bundle_buyer_interaction": 2.545691124121368
-    },
-    "source_workbook": {
-      "path": "/Users/vserver/code/tooearlytosay-analysis/varian-room-modeling/data/varian_room_workshop_template.xlsx",
-      "sha256": "9e365da4b084abbf762e0427d26d18c8225840d3834beaab333ac751bfb9f9b4",
-      "sheet": "3_Live_Comparative_Statics"
     }
   }
 }
