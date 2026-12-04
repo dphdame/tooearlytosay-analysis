@@ -1,0 +1,15 @@
+{
+  "oracle_plugin": 1.002,
+  "oracle_mc_se": 0.003,
+  "naive": 0.784,
+  "naive_mc_se": 0.006,
+  "dml": 0.943,
+  "dml_mc_se": 0.004,
+  "dml_omitted_confounder": 1.44,
+  "dml_omitted_mc_se": 0.003,
+  "planted_truth": 1.0,
+  "tolerance_band": [
+    0.9,
+    1.1
+  ]
+}
